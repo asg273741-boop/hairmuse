@@ -169,3 +169,5 @@ Set curls until completely cool before dressing them, build updos on a pinned an
 ## Final Thoughts
 
 Pick the style that suits your dress and your dancing plans, not the most complicated one on your feed. Prom photos are taken in the first hour, but your memories are made in the last — the right hairstyle is the one that's still working in both. Trial it once, pack the mini kit, and then forget about your hair and enjoy the night.
+
+Graduating this year too? Our [graduation hairstyles](/hairstyles/occasion-hairstyles/graduation-hairstyles/) guide covers twelve styles chosen specifically to work with a mortarboard cap — and how to keep the cap on without ruining them.

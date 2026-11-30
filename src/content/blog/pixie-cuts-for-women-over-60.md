@@ -128,3 +128,5 @@ That is purely personal, but the pixie makes the transition easier than almost a
 ## Final Thoughts
 
 The right pixie after 60 is not a compromise — for fine, greying, or simply low-patience hair, it is frequently the best-engineered option available: volume where you want it, softness where it flatters, and mornings back in your own hands. Start longer if you are unsure, keep the edges soft, and let the shape do the work.
+
+For the decade before this one, our guide to [hairstyles for women over 40](/hairstyles/haircuts/hairstyles-for-women-over-40/) covers twelve styles across every length, including what actually changes in hair after 40 and what helps.

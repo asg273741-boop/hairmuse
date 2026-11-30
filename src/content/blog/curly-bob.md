@@ -145,3 +145,5 @@ Yes — coils (around 4a) hold cropped and rounded bob shapes particularly well,
 ### How do I refresh a curly bob on day two?
 
 Mist lightly with water — a spray bottle with a little leave-in conditioner mixed in works well — then smooth or re-twist only the curls that have flattened or frizzed, and let them dry undisturbed for a few minutes. Full rewetting is rarely needed; the bob's short length means most of the shape revives in under five minutes.
+
+If you are weighing the bob against the full range of cropped curl options, our guide to [short curly hairstyles](/hairstyles/waves-curls/short-curly-hairstyles/) compares twelve of them by curl pattern and upkeep.

@@ -127,3 +127,5 @@ They use lightener, so they are not damage-free — but only the woven strands a
 ## Final Thoughts
 
 Choose the placement first — full head for transformation, babylights for softness, money piece for impact on a budget — then the exact caramel by your base colour and skin tone, and treat the gloss appointments as part of the colour rather than an optional extra. Do that, and caramel highlights give you the warmest, most even dimension in the brunette family. And if the painted, gradient version is what you pictured all along, the [brunette balayage](/hairstyles/hair-color/brunette-balayage/) page is this one's low-maintenance sibling.
+
+Going darker instead of lighter? The full shade family is covered in our [dark brown hair color](/hairstyles/hair-color/dark-brown-hair-color/) guide — twelve shades from espresso to dark ash brown, matched to skin tone and undertone.
