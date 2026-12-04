@@ -140,6 +140,8 @@ Yes, and short cuts often make fine curls look fuller than long hair does. Choos
 
 A curly fringe works well as long as it is cut dry and left longer than the target length to allow for shrinkage. Curtain bangs are the most forgiving option because they blend into the sides as they grow. Expect a minute or two of daily refreshing with water and your fingers.
 
+For the full map of options at every length, start with our complete guide to [curly hairstyles](/hairstyles/waves-curls/curly-hairstyles/), which organizes cuts by length and curl pattern.
+
 ## Final Thoughts
 
 The best short curly hairstyle is the one designed around your actual curls, not against them. Pick a silhouette that suits your face, confirm the plan with a stylist who cuts curls dry, and keep the routine simple. Start with one of the twelve cuts above, and let your curl pattern make it yours.

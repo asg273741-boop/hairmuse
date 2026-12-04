@@ -321,6 +321,8 @@ Two close relatives are worth knowing before you book: the [bixie cut](/hairstyl
 
 For an edgier finish on the same short shape, [undercut pixie cuts](/hairstyles/bangs-bobs/undercut-pixie-cuts/) shave the sides and keep the softness on top.
 
+Want the same softness with a little more edge? A [textured pixie cut](/hairstyles/bangs-bobs/textured-pixie-cuts/) swaps the polished finish for choppy, separated ends.
+
 ## Frequently Asked Questions
 
 ### What is the most feminine pixie cut?

@@ -104,6 +104,8 @@ Let the clipped sections grow while keeping the top trimmed into shape; once the
 ### What should I ask my stylist for?
 Name the panel (sides, one side, or nape), the clipper length you want (for example a number 2 or 3 guard, or a soft fade), and whether the disconnect should be sharp or blended into the top. Bringing a photo of the exact contrast level settles most of it — pick the closest match from this list.
 
+If you love the clipped sides but want the top to do more of the talking, a [textured pixie cut](/hairstyles/bangs-bobs/textured-pixie-cuts/) keeps a similar structure and adds choppy, piecey movement through the lengths.
+
 ## Final Thoughts
 
 An undercut pixie is really two haircuts in one: the clipped architecture underneath and the style it lets the top become. Choose your contrast level honestly — hidden panels and one-sided cuts deliver most of the benefit with the least commitment, while full shaved sides are a look worth maintaining properly. If the contrast idea appeals but you want length instead, a [long pixie](/hairstyles/bangs-bobs/long-pixie-cuts/) with a nape undercut is the halfway house many stylists suggest first.

@@ -120,6 +120,8 @@ For the full catalogue of bob shapes beyond curls — including the straight and
 
 ---
 
+This bob is one stop on a bigger map: our guide to [curly hairstyles](/hairstyles/waves-curls/curly-hairstyles/) rounds up ideas for every length, from pixies to long layers.
+
 ## Frequently Asked Questions
 
 ### Should a curly bob be cut wet or dry?
