@@ -512,6 +512,8 @@ A layered lob keeps a more recognizable long-bob outline, while medium layered h
 
 ---
 
+Prefer one defined length instead of layers through the mid-lengths? These [shoulder-length hairstyles](/hairstyles/haircuts/shoulder-length-hairstyles/) cover the same in-between zone with twelve different finishes.
+
 ## Final Thoughts
 
 A medium length haircut with layers can be as subtle or as noticeable as you want. If you want just a little movement, start with:

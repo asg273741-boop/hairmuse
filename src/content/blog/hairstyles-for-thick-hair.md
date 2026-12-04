@@ -138,6 +138,8 @@ Start before the dryer: blot with a microfiber towel, apply leave-in, and let it
 
 No, as long as it stays hidden or confined to the nape. The top layers fall over it and still read as full, thick hair; you just lose the hidden mass that was pushing everything outward. It is the most effective change for very dense hair.
 
+Working with the opposite problem? These [hairstyles for thin hair](/hairstyles/haircuts/hairstyles-for-thin-hair/) use blunt ends and perimeter weight to make fine strands look fuller.
+
 ## Final Thoughts
 
 Thick hair does not need to be fought or flattened. It needs a cut that puts the weight where it flatters you and removes it where it does not. Pick the style above that matches your length and drying budget, bring your stylist the debulking vocabulary, and you will finally get the version of thick hair everyone else thinks you have.

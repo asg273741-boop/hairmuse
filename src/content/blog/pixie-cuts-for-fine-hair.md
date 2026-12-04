@@ -86,6 +86,8 @@ A short, blunt micro fringe is a smart fine-hair move: it uses very little hair,
 
 And one product rule: reach for mousses, root sprays and dry texture sprays, and go easy on oils and heavy serums, which separate fine strands and undo the cut's work. Stylists who specialise in fine hair will say all of this unprompted — if yours reaches for the razor first, that is your cue to discuss technique before the cut starts.
 
+For cuts at every length built on the same thickness principles, see our guide to [hairstyles for thin hair](/hairstyles/haircuts/hairstyles-for-thin-hair/).
+
 ## Frequently Asked Questions
 
 ### Is a pixie cut good for fine hair?
