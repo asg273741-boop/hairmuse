@@ -140,6 +140,8 @@ A lob and shoulder-length bob, yes. A jaw-length bob, mostly — expect the nape
 
 Length, only. A lob ("long bob") is a bob whose ends reach roughly the collarbone; a classic bob ends around the jaw. Everything else — layering, fringe, texture — can be identical between the two.
 
+Two shapes deserve their own deep dives: the sharp one-length [blunt bob](/hairstyles/bangs-bobs/blunt-bob/) and the fringe-led [bob with bangs](/hairstyles/bangs-bobs/bob-with-bangs/).
+
 ## Final Thoughts
 
 Start with length, then layers, then fringe — that order turns fourteen options into one or two. The bob has lasted a century because the family keeps absorbing new variations without losing its foundation: a clean perimeter at a deliberate length. Once you know which member of the family you want, the dedicated guides — [French bob](/hairstyles/bangs-bobs/french-bob-comeback/), [fine-hair bobs](/hairstyles/bangs-bobs/bob-haircuts-for-fine-hair/), [pixie bob](/hairstyles/bangs-bobs/pixie-bob-haircuts/) — go deeper on each.

@@ -144,6 +144,8 @@ It can suit a round face very well if you keep height on top and avoid width at 
 
 A matte styling paste or wax is the main tool — it separates ends without shine or stiffness. Texturizing spray gives a lighter, airier version and suits fine hair better; styling cream gives soft separation with a little shine. Use less than you think: a pea-sized amount is enough for pixie-length hair.
 
+If you want to go shorter still, our [short pixie cuts](/hairstyles/bangs-bobs/short-pixie-cuts/) guide covers the cropped, tapered end of the pixie family.
+
 ## Final Thoughts
 
 A textured pixie cut is the rare short style that is both a statement and a shortcut: two minutes of styling, endless variation, and a grow-out that forgives a busy schedule. Pick the version that matches your hair type and your appetite for upkeep, bring photos to your stylist, and let the texture do the work.

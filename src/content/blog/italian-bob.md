@@ -137,3 +137,5 @@ Only if it suits your face and routine. A full fringe gives longer faces balance
 ## The Bottom Line
 
 The Italian bob is the choice when you want a short cut that looks finished: full ends, real volume and a blow-dry that turns the whole shape glossy. Pick the classic if you want the full effect, the grown-out length if you are easing in, and the fine-hair rules — blunt ends, minimal layers, chin length — if density is your goal. Whichever version you choose, book the trim for six to eight weeks and learn the flipped-ends blow-dry; those two habits are the entire maintenance plan.
+
+If you love the polish but want an even cleaner edge, the [blunt bob](/hairstyles/bangs-bobs/blunt-bob/) drops the flipped ends for a razor-straight one-length line.

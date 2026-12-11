@@ -125,6 +125,8 @@ Every 4–6 weeks keeps a classic pixie crisp; longer pixies and pixie bobs stre
 
 That is purely personal, but the pixie makes the transition easier than almost any cut: the short length means the old colour grows out and is cut away within a few months, and silver hair in a sharp pixie shape is a genuinely striking combination. A few lowlights during transition can blend the line while it passes.
 
+For the shortest, lowest-maintenance versions at any age, browse [short pixie cuts](/hairstyles/bangs-bobs/short-pixie-cuts/).
+
 ## Final Thoughts
 
 The right pixie after 60 is not a compromise — for fine, greying, or simply low-patience hair, it is frequently the best-engineered option available: volume where you want it, softness where it flatters, and mornings back in your own hands. Start longer if you are unsure, keep the edges soft, and let the shape do the work.
