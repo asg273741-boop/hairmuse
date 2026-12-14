@@ -1,8 +1,9 @@
 ---
-title: "Stacked Bob: 12 Graduated Styles That Build Volume at the Back"
+title: "Stacked Bob Haircut: 12 Graduated Styles for Volume at the Back"
 seoTitle: "Stacked Bob Haircut: 12 Styles, Plus Stacked vs A-Line Explained"
-description: "Stacked bob haircut ideas: 12 graduated styles that build volume at the back, plus stacked vs A-line explained, who it suits and how to style the stack."
+description: "Stacked bob haircut ideas that fix flat hair: 12 graduated styles with volume built into the back, stacked vs A-line explained, and honest upkeep notes."
 pubDate: 2026-11-23
+updatedDate: 2026-12-14
 category: "Bangs & Bobs"
 subcategory: "Bob Haircuts"
 articleType: "Haircut Ideas Guide"
@@ -16,7 +17,7 @@ draft: false
 
 Most bobs are judged from the front. The stacked bob is judged from the back. "Stacked" describes how the hair is cut at the nape: short graduated layers are stacked one on top of another, each layer sitting on the one below it, which builds a rounded, full shape at the back of the head. The front is left longer and angled forward, so the silhouette slopes down from a lifted back to longer front points.
 
-If your hair falls flat at the crown and back no matter what you do, this is the bob built to fix exactly that — the volume is cut into the shape rather than styled on top of it. Below are twelve stacked bob styles, an honest explanation of how a stacked bob differs from an A-line or inverted bob, and what the upkeep actually involves.
+If your hair falls flat at the crown and back no matter what you do, this is the bob built to fix exactly that — the volume is cut into the shape rather than styled on top of it. Below are twelve stacked bob styles, an honest explanation of how a stacked bob differs from an A-line or inverted bob, and what the upkeep actually involves. Prefer a one-length edge with no graduation at all? The [blunt bob](/hairstyles/bangs-bobs/blunt-bob/) is the opposite construction, and our [chin length bob](/hairstyles/bangs-bobs/chin-length-bob/) guide covers the same length without the stack.
 
 ## 1. What Makes a Bob "Stacked"
 
@@ -130,6 +131,12 @@ The honest cost is upkeep. The nape graduation is a precise shape, and as it gro
 The cut does most of the work, but the blow-dry direction decides whether the stack reads as volume or as a bump. Dry the back sections downward and slightly under, following the curve of the head — lifting the back straight up with a dryer fights the graduation and makes it stick out.
 
 A small round brush at the back is the main tool: catch each section, roll it under following the stack's curve, and let it cool before moving on. The front sections just need smoothing in their natural forward direction. Finish by shaking the back gently with your fingers rather than brushing it flat — you want the layers to stay sitting on each other.
+
+## How Often a Stacked Bob Needs Trimming
+
+The stack is the first thing to grow out. As the nape layers lengthen, the graduation softens, the back loses its lift, and the silhouette starts to look like an ordinary bob with a heavy bottom. Most stacked bobs hold their shape for 5 to 7 weeks; fine hair shows the growth sooner because there is less density hiding it, while thick hair can stretch to 8 weeks.
+
+Between appointments, the front points are what you see in the mirror, so keep them tidy with a flat iron angled slightly under. If the back starts to flip outward instead of curving under, that is the graduation asking for a trim, not a styling failure — no amount of product restores a stack that has grown past its shape.
 
 ## Frequently Asked Questions
 
