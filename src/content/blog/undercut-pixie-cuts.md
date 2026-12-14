@@ -20,6 +20,8 @@ The ten versions below run from genuinely subtle (a hidden undercut nobody sees 
 
 ---
 
+Pairing the undercut with a spiky, lifted top? Our [spiky pixie cuts](/hairstyles/bangs-bobs/spiky-pixie-cuts/) guide shows how the two combine.
+
 ## 1. Classic Undercut Pixie
 
 <figure class="article-image"><img src="/images/articles/undercut-pixie-cuts/hero-classic-undercut-pixie.webp" alt="Classic pixie cut with shaved undercut sides and longer top" width="896" height="1200" loading="lazy" decoding="async" /></figure>

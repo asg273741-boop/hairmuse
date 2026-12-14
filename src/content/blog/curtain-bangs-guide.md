@@ -122,3 +122,5 @@ Usually one of three causes: the hair is being parted before it is fully dry, so
 ### Do curtain bangs work on curly hair?
 
 Yes, provided they are cut dry or with the curl pattern in mind, and cut longer than the target length — curls spring up as they dry, sometimes by several centimetres. Curly curtain bangs are styled by defining the front curls with a little leave-in conditioner and letting them air-dry rather than brushing them out; expect a softer, more face-framing effect than the sleek blown-out version, and a fringe that looks slightly different every day.
+
+Pairing them with a bob? Our [bob with bangs](/hairstyles/bangs-bobs/bob-with-bangs/) guide compares curtain, wispy, blunt and micro fringe versions side by side.

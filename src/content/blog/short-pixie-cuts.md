@@ -18,6 +18,8 @@ Short pixie cuts sit at the cropped end of the pixie family. The back and sides 
 
 That closeness is also what makes the cut so flattering. With nothing hiding your features, cheekbones, eyes and jawline do the talking, and earrings and makeup suddenly have room to show. If you want more length to play with, [long pixie cuts](/hairstyles/bangs-bobs/long-pixie-cuts/) keep the pixie spirit with extra inches on top; the twelve styles below are for women who want it properly short.
 
+Want the top piecey and lifted instead of cropped flat? [Spiky pixie cuts](/hairstyles/bangs-bobs/spiky-pixie-cuts/) are the textured branch of the family.
+
 ## 1. Classic Cropped Pixie
 
 <figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-01.webp" alt="Classic short pixie cut cropped close with a tapered nape on dark brown hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>

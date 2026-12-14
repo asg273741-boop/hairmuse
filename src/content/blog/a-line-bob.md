@@ -158,3 +158,5 @@ A subtle or moderate A-line typically needs a trim every six to eight weeks to k
 ### Is an A-line bob hard to style?
 
 No, it is one of the simpler bobs to style, because the one-length cut falls into shape with a straightforward blow-dry in a forward, downward direction. A flat iron sharpens the line when you want it sleek. The main thing to avoid is tucking the front points behind your ears, which breaks the angled line the cut is built around.
+
+Want the same clean perimeter without the angle? The [blunt bob](/hairstyles/bangs-bobs/blunt-bob/) keeps one length all the way around.

@@ -18,6 +18,8 @@ A textured pixie cut is a classic pixie with the polish deliberately roughed up.
 
 Texture is also forgiving. On fine hair, choppy layers fake thickness and stop hair lying flat. On thick hair, the same technique removes bulk so the shape stays light. And because the texture can be dialed up or down — soft and wispy, or heavily choppy — it suits most ages and face shapes. If you like a bolder contrast, [undercut pixie cuts](/hairstyles/bangs-bobs/undercut-pixie-cuts/) take the short-sides idea further; below, texture stays the main event.
 
+For maximum piecey lift on top, see [spiky pixie cuts](/hairstyles/bangs-bobs/spiky-pixie-cuts/).
+
 ## 1. Classic Textured Pixie
 
 <figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-01.webp" alt="Classic textured pixie cut with choppy layers and piecey ends on dark brown hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
