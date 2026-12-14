@@ -18,6 +18,8 @@ A bob with bangs is really two decisions disguised as one haircut: the length an
 
 There is a version for almost every face shape, hair texture and tolerance for upkeep, from a sharp full fringe trimmed every three weeks to soft curtain bangs you can pin back and forget. The twelve combinations below are organised by bang type, so start with the fringe you are drawn to and see what it asks of you. Still deciding on the bob itself? Our [bob haircuts guide](/hairstyles/bangs-bobs/bob-haircuts/) compares the wider family first.
 
+Wearing the bob at chin length? The [chin length bob](/hairstyles/bangs-bobs/chin-length-bob/) guide pairs that length with every fringe type.
+
 ## 1. Bob With Full Blunt Bangs
 
 <figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-01.webp" alt="Woman with a chin-length bob with bangs, full blunt fringe skimming her eyebrows and glossy straight ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>

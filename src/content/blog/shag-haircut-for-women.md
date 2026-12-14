@@ -20,6 +20,8 @@ That evenness is what makes the shag so wearable. Because the layering is distri
 
 ---
 
+Wearing your shag with natural curls? The [curly shag haircut](/hairstyles/waves-curls/curly-shag-haircut/) guide is scoped entirely to curl patterns and dry cutting.
+
 ## 1. Short Shag
 
 <figure class="article-image"><img src="/images/articles/shag-haircut-for-women/shag-haircut-for-women-01.webp" alt="Woman with a short shag haircut with feathered layers and a wispy fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>

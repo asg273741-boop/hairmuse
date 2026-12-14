@@ -18,6 +18,8 @@ Curly hair doesn't behave like straight hair, and it was never meant to. A curl 
 
 This guide organizes 18 curly hairstyles by length — short, medium, and long — so you can start from the length you actually want and find the shapes that suit your pattern, whether you're a loose 2B wave or a tight 4A coil. If you're leaning toward going shorter, our guide to [short curly hairstyles](/hairstyles/waves-curls/short-curly-hairstyles/) goes deeper on cropped cuts. Otherwise, find your curl pattern below, then jump to your length.
 
+For shaggy, layered volume built around natural curls, see our [curly shag haircut](/hairstyles/waves-curls/curly-shag-haircut/) guide.
+
 ## How to Use This Guide: Start With Your Curl Pattern
 
 Curl patterns run from 2A to 4C, and knowing yours tells you what a cut needs to do for you. **Wavy hair (2A–2C)** has an S-shape with little natural volume at the root; it needs cuts that encourage the wave without weighing it down, and it's the pattern most easily pulled straight by heavy products or too much length. **Curly hair (3A–3C)** forms defined spirals and ringlets; it wants layers that prevent the dreaded triangle shape — wide at the bottom, flat at the top — and enough length or weight distribution to let each curl sit where it belongs. **Coily hair (4A–4C)** has tight coils with the most shrinkage and the most fragility; it needs shape built in with the hair dry, protective length at the crown, and cuts that respect how much the hair springs up once it's cut.

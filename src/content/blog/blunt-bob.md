@@ -18,6 +18,8 @@ The blunt bob is the sharpest haircut in the bob family: one length, one clean l
 
 It is more versatile than its strict reputation suggests, and the twelve styles below run from the classic chin-length original to wavy, curly, fine-hair and over-50 versions, all built on the same one-length edge. If you love the precision but want more volume and flipped-under ends, compare it with the [Italian bob](/hairstyles/bangs-bobs/italian-bob/) before you book.
 
+If chin length is exactly where you want the edge to land, our [chin length bob](/hairstyles/bangs-bobs/chin-length-bob/) guide breaks the length down by fringe, texture and face shape.
+
 ## What Is a Blunt Bob?
 
 A blunt bob is cut to a single length with a straight, even perimeter — no visible layers through the back or sides, and ends finished with a clean horizontal line rather than point-cut, razored or texturised. The length usually sits between the jaw and the shoulders, but the defining feature is the edge, not the exact stopping point.

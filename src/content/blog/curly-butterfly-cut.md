@@ -27,6 +27,8 @@ Rather than treating the trend as one fixed haircut, these 11 versions show the 
 
 ---
 
+Prefer a shaggier, more undone layer pattern? Our [curly shag haircut](/hairstyles/waves-curls/curly-shag-haircut/) guide covers the curly version of the shag.
+
 ## 1. Classic Long Curly Butterfly Cut
 
 ![Classic Long Curly Butterfly Cut keeping flowing length underneath with bouncy crown layers](/images/articles/curly-butterfly-cut/long-classic-curly-butterfly.webp)
