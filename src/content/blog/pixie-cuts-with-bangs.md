@@ -143,3 +143,5 @@ About a minute for most types. The trick is to style the fringe first, while the
 ### Can fine hair pull off bangs with a pixie?
 
 Yes — wispy, choppy and side-swept fringes are made for fine hair, because they do not ask for density the hair does not have. The mistake is a thick blunt fringe, which borrows hair from the top and sides and leaves the rest looking sparser. A stylist cutting fine hair should take the fringe from a shallow section close to the hairline, not a deep one. The [pixie cuts for fine hair](/hairstyles/bangs-bobs/pixie-cuts-for-fine-hair/) guide covers the density rules in full.
+
+Growing the sides out? A [bob with bangs](/hairstyles/bangs-bobs/bob-with-bangs/) keeps the fringe while adding chin-length swing.

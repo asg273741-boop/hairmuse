@@ -74,7 +74,7 @@ It is also the rescue style for hair that is too short or too layered for a full
 
 Braid the tail and the ponytail gains texture, length illusion, and staying power — a braid does not tangle or frizz the way a loose tail does over a long day. Anchor the base first, wrap it, then braid the full tail in a classic three-strand or a fishtail and secure the end with a small clear elastic. Pancake the braid gently — pulling each loop slightly wider — if you want it to read fuller.
 
-For a fuller treatment of plaited tails, see our [braided ponytail hairstyles](/hairstyles/updos-buns/braided-ponytail-hairstyles/) guide; the [rope braid ponytail](/hairstyles/braids/rope-braid-ponytail/) is the fastest variant, made from two twisted sections when a full braid is too slow.
+For a fuller treatment of plaited tails, see our [braided ponytail hairstyles](/hairstyles/updos-buns/braided-ponytail-hairstyles/) guide; the [rope braid ponytail](/hairstyles/updos-buns/rope-braid-ponytail/) is the fastest variant, made from two twisted sections when a full braid is too slow.
 
 ## 8. The Bubble High Ponytail
 
@@ -141,3 +141,5 @@ A full one, only if the shortest layers can reach the crown — for most bobs an
 ### How do you make a high ponytail look thicker?
 
 Start with texture: a tail that is waved, curled, or second-day has more body than freshly straightened hair. The bubble version borrows width from the length and makes medium hair look dramatically fuller, and a braided tail that has been gently pancaked reads thicker than a loose one. At the base, the wrapped-cuff finish adds visual weight where the eye lands first.
+
+Want the drama lower and softer? [Side ponytail hairstyles](/hairstyles/updos-buns/side-ponytail-hairstyles/) sweep the tail over one shoulder instead.

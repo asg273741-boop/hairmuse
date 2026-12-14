@@ -134,6 +134,8 @@ Typically two to four weeks, depending on how fast your hair grows and how well 
 
 ---
 
+A braid worn over one shoulder is one of our favourite [side ponytail hairstyles](/hairstyles/updos-buns/side-ponytail-hairstyles/) — the full guide covers sleek, wavy and ribbon versions too.
+
 ## Final Thoughts
 
 Twelve styles, but really only three skills: a French or Dutch braid along the scalp, a plait through a tied tail, and the small finishes — a wrapped base, a puffed bubble, a loosened loop — that change the register. Learn the classic first, then vary the placement: higher, lower, sideways, doubled. The ponytail you already wear most days is one braid away from looking like you meant it.
