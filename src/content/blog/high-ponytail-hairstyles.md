@@ -74,7 +74,7 @@ It is also the rescue style for hair that is too short or too layered for a full
 
 Braid the tail and the ponytail gains texture, length illusion, and staying power — a braid does not tangle or frizz the way a loose tail does over a long day. Anchor the base first, wrap it, then braid the full tail in a classic three-strand or a fishtail and secure the end with a small clear elastic. Pancake the braid gently — pulling each loop slightly wider — if you want it to read fuller.
 
-For a fuller treatment of plaited tails, see our [braided ponytail hairstyles](/hairstyles/updos-buns/braided-ponytail-hairstyles/) guide; the [rope braid ponytail](/hairstyles/updos-buns/rope-braid-ponytail/) is the fastest variant, made from two twisted sections when a full braid is too slow.
+For a fuller treatment of plaited tails, see our [braided ponytail hairstyles](/hairstyles/updos-buns/braided-ponytail-hairstyles/) guide; the [rope braid ponytail](/hairstyles/braids/rope-braid-ponytail/) is the fastest variant, made from two twisted sections when a full braid is too slow.
 
 ## 8. The Bubble High Ponytail
 

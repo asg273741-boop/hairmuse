@@ -1,7 +1,7 @@
 ---
 title: "Pixie Cuts for Round Faces: 10 Styles That Add Length"
-seoTitle: "Pixie Cuts for Round Faces: 10 Slimming, Lengthening Styles"
-description: "10 pixie cuts that flatter a round face — height on top, tapered sides, diagonal fringes and asymmetry that add length — plus the shapes to avoid and styling tips."
+seoTitle: "10 Pixie Cuts for Round Faces (With Photos)"
+description: "Compare photos of 10 pixie cuts for round faces. See how side-swept bangs, tapered sides and crown height change the shape, and what to ask your stylist for."
 pubDate: 2026-11-06
 category: "Bangs & Bobs"
 subcategory: "Pixie Cuts"

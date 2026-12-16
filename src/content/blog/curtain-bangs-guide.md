@@ -1,6 +1,7 @@
 ---
 title: "Curtain Bangs 101: Styling, Face Shapes & Daily Maintenance"
-description: "A practical guide to curtain bangs: what to discuss with your stylist, how to use a round brush or rollers, and how to manage the fringe between trims."
+seoTitle: "Curtain Bangs by Face Shape and 3 Ways to Style Them"
+description: "Find the right curtain bang length for your face shape, then learn how to style your bangs with a round brush, a no-heat roller or a flat iron."
 pubDate: 2026-09-18
 category: "Bangs & Bobs"
 image: "/images/pins/curtain-bangs-guide-v3.jpg"

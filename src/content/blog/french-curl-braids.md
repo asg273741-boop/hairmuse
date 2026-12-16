@@ -1,7 +1,7 @@
 ---
 title: "8 French Curl Braids Hairstyles With Soft, Flowing Ends"
-seoTitle: "French Curl Braids: 8 Beautiful Styles for Every Length"
-description: "Discover 8 French curl braids hairstyles, from long and medium braids to bob-length styles, side parts, half-up looks, ponytails, and two-tone colors."
+seoTitle: "French Curl Braids: 8 Long, Medium and Bob Styles"
+description: "See long French curl braids, shoulder-length styles and a curly bob in 8 photos. Compare braid sizes, curl placement and weight before choosing a length."
 pubDate: 2026-12-09
 category: "Braids"
 subcategory: "Braids"

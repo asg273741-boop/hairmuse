@@ -100,7 +100,7 @@ Tease the crown lightly, sweep hair to one side keeping the front soft, and secu
 
 Fine hair benefits from the side placement: over one shoulder, the tail reads fuller from the front than down the back, and the diagonal sweep creates an illusion of density. The counter-moves are crown volume, texture in the tail, and never pulling tight, which exposes the scalp and flattens everything.
 
-Start with dry shampoo or volumizing powder at the roots, tease the crown lightly, and gather loosely to one side. Wave the tail, or choose the bubble version (style 6), which manufactures volume section by section. A wrapped base hides a thin elastic, and a [rope braid ponytail](/hairstyles/updos-buns/rope-braid-ponytail/) twist makes fine strands look twice as thick.
+Start with dry shampoo or volumizing powder at the roots, tease the crown lightly, and gather loosely to one side. Wave the tail, or choose the bubble version (style 6), which manufactures volume section by section. A wrapped base hides a thin elastic, and a [rope braid ponytail](/hairstyles/braids/rope-braid-ponytail/) twist makes fine strands look twice as thick.
 
 ## Choosing Your Side: Placement, Balance and Face Shape
 
