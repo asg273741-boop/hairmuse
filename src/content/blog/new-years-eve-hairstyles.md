@@ -141,3 +141,5 @@ Metal and crystal rather than velvet and pearl: a silver bow, rhinestone or crys
 ## Final Thoughts
 
 New Year's Eve hair does not need a new skill. It needs the right shape for your plan, a sleeker and glossier finish than an ordinary evening, and structure pinned in place before the spray goes on. Choose by plan, practise once, and your hair will still be doing its job when the countdown starts.
+
+For the next date night on the calendar, our [Valentine's Day hairstyles](/hairstyles/occasion-hairstyles/valentines-day-hairstyles/) guide covers bows, soft waves and easy styles by hair length and time.
