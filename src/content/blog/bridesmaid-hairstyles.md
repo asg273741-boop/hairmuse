@@ -125,3 +125,5 @@ Yes. Ponytails, twists, side braids and half-up styles are forgiving and repaira
 ## Final Thoughts
 
 Good bridesmaid hair is not the most complicated style you can find. It is the style that suits your length, respects the dress, and is still holding its shape when the evening photos are taken. Pick from the group that matches your hair, trial it once, pack the rescue kit, and then spend the day watching the wedding rather than checking a mirror.
+
+For the mothers in the wedding party, our [mother of the bride hairstyles](/hairstyles/occasion-hairstyles/mother-of-the-bride-hairstyles/) guide covers short, medium and fine hair with the same ten-hour durability test.

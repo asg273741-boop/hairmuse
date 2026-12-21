@@ -140,7 +140,7 @@ Most textured pixies need a trim every 4 to 6 weeks to hold their shape. Shaved 
 
 ### Does a textured pixie suit a round face?
 
-It can suit a round face very well if you keep height on top and avoid width at the cheeks. Asymmetrical versions and longer tops draw the eye diagonally and make the face look longer. Ask for close sides and a lifted crown, and consider a side-swept fringe rather than a full, straight one.
+It can suit a round face very well if you keep height on top and avoid width at the cheeks. Asymmetrical versions and longer tops draw the eye diagonally and make the face look longer. Ask for close sides and a lifted crown, and consider a side-swept fringe rather than a full, straight one. The [pixie cuts for round faces](/hairstyles/bangs-bobs/pixie-cuts-for-round-faces/) guide shows which textured versions keep that height.
 
 ### What products give that piecey finish?
 

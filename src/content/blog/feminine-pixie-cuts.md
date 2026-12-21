@@ -343,7 +343,7 @@ Yes, and the curl pattern does much of the styling work for you. The rules are d
 
 ### Will a pixie cut suit a round face?
 
-Yes. The goal is balance rather than disguise: a little height through the crown, a side-swept fringe and longer front pieces all add length to the overall silhouette. Avoid a blunt, full fringe paired with volume at cheek level, which emphasises width. Your stylist can adjust the proportions — slightly longer at the front, cleaner at the sides — to suit your face far more precisely than any generic rule.
+Yes. The goal is balance rather than disguise: a little height through the crown, a side-swept fringe and longer front pieces all add length to the overall silhouette. Avoid a blunt, full fringe paired with volume at cheek level, which emphasises width. Our [pixie cuts for round faces](/hairstyles/bangs-bobs/pixie-cuts-for-round-faces/) guide compares ten versions side by side. Your stylist can adjust the proportions — slightly longer at the front, cleaner at the sides — to suit your face far more precisely than any generic rule.
 
 ### How long does a pixie cut take to style each morning?
 

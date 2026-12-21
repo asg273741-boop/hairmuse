@@ -1,6 +1,6 @@
 ---
-title: "Wedding Guest Half-Up Waves: A Style You Can Adjust"
-seoTitle: "Wedding Guest Hair: Half-Up Waves That Stay Put"
+title: "Wedding Guest Half-Up Waves: 5 Variations That Stay Put"
+seoTitle: "Wedding Guest Half-Up Waves: 5 Styles That Stay Put"
 description: "Learn how to secure half-up waves with a hidden elastic and bobby pins. Try five wedding guest variations, including a side braid and a twisted half-up style."
 pubDate: 2026-10-05
 primaryKeyword: "wedding guest hairstyles"
@@ -117,3 +117,5 @@ Hair first, then make-up, then dressing, pulling the dress on carefully or choos
 ### What accessories suit a wedding guest?
 
 Small pearl combs, crystal pins and simple metallic clips all work. Keep the scale modest and avoid anything bridal in feel — a large white or ivory piece is best left to the bride. Match metal tones to your jewellery rather than your dress for the most pulled-together result.
+
+For a shorter celebration with the same half-up structure, see our [Valentine's Day hairstyles](/hairstyles/occasion-hairstyles/valentines-day-hairstyles/) for date night versions with bows, clips and braids.

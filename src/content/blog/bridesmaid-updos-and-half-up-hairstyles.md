@@ -195,3 +195,5 @@ Finish at least an hour before dressing and photos. Updos tolerate being done ea
 ## Final Thoughts
 
 Pick the shape your length supports, anchor it properly, and trial it once. Built that way, it will still look deliberate in the last photo of the night. Then enjoy the wedding, not maintaining your hair.
+
+The same anchoring methods work for [mother of the bride hairstyles](/hairstyles/occasion-hairstyles/mother-of-the-bride-hairstyles/), where updos and half-up styles have to survive portraits, hugs and the dance floor.
