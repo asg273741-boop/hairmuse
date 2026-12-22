@@ -101,3 +101,7 @@ Mostly, yes — it is one of the best workout styles going, because the hair is 
 ### How do I get the gel out afterwards?
 
 Soften it before you shampoo: rinse thoroughly, then work conditioner through the hair and leave it for a minute or two — the gel dissolves into the conditioner and rinses clean instead of resisting the shampoo. Follow with shampoo as normal, and use a clarifying shampoo every few wears to stop build-up dulling the hair.
+
+## Related Hairstyle Guides
+
+- [Professional hairstyles for women](/hairstyles/updos-buns/professional-hairstyles-for-women/)

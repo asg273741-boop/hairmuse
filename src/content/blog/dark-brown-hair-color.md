@@ -142,4 +142,4 @@ Almost every skin tone can wear dark brown once the undertone matches: warm shad
 
 ## Final Thoughts
 
-Dark brown hair color earns its popularity honestly: it is rich, forgiving and endlessly adjustable through undertone and dimension. Pick your direction first, warm, neutral or cool, then choose the depth. If caramel dimension is calling you, the [caramel highlights guide](/hairstyles/hair-color/caramel-highlights/) is the natural next read before you book.
+Dark brown hair color earns its popularity honestly: it is rich, forgiving and endlessly adjustable through undertone and dimension. Pick your direction first, warm, neutral or cool, then choose the depth. If caramel dimension is calling you, the [caramel highlights guide](/hairstyles/hair-color/caramel-highlights/) is the natural next read before you book. For the seasonal roundup, our [winter hair colors](/hairstyles/hair-color/winter-hair-colors/) guide groups espresso with the other rich January shades.

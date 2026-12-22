@@ -124,5 +124,4 @@ It is the hardest blonde family for warm and olive skin, honestly — the grey-b
 
 ## Final Thoughts
 
-Ash blonde rewards the realistic. Choose the shade by your undertone, the placement by how often you will genuinely sit in a salon chair, and the target by how many sessions your base honestly needs. Bring your colourist two photographs: the ash you want, and the brassiness you are afraid of. The space between those pictures — and the toner plan that holds it — is your colour.
-
+Ash blonde rewards the realistic. Choose the shade by your undertone, the placement by how often you will genuinely sit in a salon chair, and the target by how many sessions your base honestly needs. Bring your colourist two photographs: the ash you want, and the brassiness you are afraid of. The space between those pictures — and the toner plan that holds it — is your colour. For the seasonal roundup, our [winter hair colors](/hairstyles/hair-color/winter-hair-colors/) guide groups icy ash with the other January blonde options.
