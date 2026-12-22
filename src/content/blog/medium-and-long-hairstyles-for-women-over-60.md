@@ -3,6 +3,7 @@ title: "Medium and Long Hairstyles for Women Over 60: 12 Cuts With Real Upkeep"
 seoTitle: "Medium Hairstyles for Women Over 60: 12 Cuts & Upkeep"
 description: "12 medium and long hairstyles for women over 60, from collarbone lobs to layered lengths, with styling times, trim schedules and fine-hair advice."
 pubDate: 2026-12-18
+updatedDate: 2026-12-22
 category: "Haircuts"
 subcategory: "Hairstyles for Women Over 60"
 articleType: "Haircut Ideas Guide"
@@ -13,10 +14,26 @@ tags: ["medium hairstyles for women over 60", "long hairstyles for women over 60
 pinDescription: "12 medium and long hairstyles for women over 60 that work with finer, greying hair. Collarbone lobs, soft layers, curtain bangs and long grey lengths, with honest styling times and trim schedules."
 draft: false
 ---
+**Quick answer:** Medium and long hair after 60 works best with layers that move and ends that stay blunt enough to look full, such as a collarbone lob or long face-framing layers. Below are 12 cuts with styling times, trim schedules and fine-hair advice.
 
 Nothing about turning 60 requires short hair. What does change is the hair itself: strands often grow in finer, grey hair tends to be drier and more wiry than the hair it replaces, and density can thin around the part and the temples. Medium and long hairstyles for women over 60 work well when the cut is built for that reality, with shape at the ends instead of wispy lengths, and layers placed where they add movement rather than remove fullness.
 
 The choice between the two lengths is mostly practical. Medium hair, roughly chin to collarbone, dries faster and looks full more easily. Long hair, past the shoulders to mid-back, gives you ponytails, buns and braids, but asks for more conditioning and patience on wash day. The twelve cuts below split into seven medium and five long, each with styling time and trim schedule stated plainly. If you are still weighing up lengths in general, our wider guide to [hairstyles for women over 60](/hairstyles/haircuts/hairstyles-for-women-over-60/) covers the short options too.
+
+**In this guide:**
+
+- [1. Collarbone Lob With Blunt Ends](#1-collarbone-lob-with-blunt-ends)
+- [2. Layered Shoulder-Length Cut](#2-layered-shoulder-length-cut)
+- [3. Soft Shag With a Wispy Fringe](#3-soft-shag-with-a-wispy-fringe)
+- [4. Medium Cut With Curtain Bangs](#4-medium-cut-with-curtain-bangs)
+- [5. Side-Swept Layers With a Deep Part](#5-side-swept-layers-with-a-deep-part)
+- [6. Wavy Lob With Face-Framing Layers](#6-wavy-lob-with-face-framing-layers)
+- [7. Blunt Midi Cut](#7-blunt-midi-cut)
+- [8. Long Layers With Face-Framing Pieces](#8-long-layers-with-face-framing-pieces)
+- [9. Long Grey Hair With a Blunt Edge](#9-long-grey-hair-with-a-blunt-edge)
+- [10. Long Hair With Curtain Bangs and Layers](#10-long-hair-with-curtain-bangs-and-layers)
+- [11. Long Wavy Hair With Soft Layers](#11-long-wavy-hair-with-soft-layers)
+- [12. Long Hair Kept for Updos and Braids](#12-long-hair-kept-for-updos-and-braids)
 
 ## Medium Hairstyles for Women Over 60
 
@@ -54,17 +71,23 @@ The one skill to learn is the two-minute fringe blow-dry: dry the bangs forward 
 
 ### 5. Side-Swept Layers With a Deep Part
 
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-05.webp" alt="Side-swept medium layers with a deep side part on silver grey hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 A deep side part with long layers swept across makes medium hair look fuller. Hair combed over from a low part stacks on itself at the crown, which disguises a widening part line better than a center part does.
 
 This is less a separate cut than a way of wearing cuts 2 and 4, and it costs nothing to try: move your part an inch to one side while your hair is damp and dry it in place. If your hair resists a new part, clip the front section across for ten minutes after drying. No extra upkeep beyond your usual trim.
 
 ### 6. Wavy Lob With Face-Framing Layers
 
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-06.webp" alt="Wavy lob with face-framing layers on grey-blonde hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 The wavy lob sits between the jaw and the collarbone with soft layers and loose waves, whether yours grow in or come from an iron. Face-framing pieces starting around the cheekbones keep the front from dragging the face down.
 
 Styling takes five to ten minutes: curl cream on damp hair for natural waves, or a few bends with a 32mm iron, leaving the last inch of the ends straight so the finish looks current. Trims every eight to ten weeks. If you later want to go shorter, our guide to [short haircuts for women over 50](/hairstyles/bangs-bobs/short-haircuts-for-women-over-50/) covers the next step down.
 
 ### 7. Blunt Midi Cut
+
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-07.webp" alt="Blunt midi cut with a clean straight edge on silver hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 The blunt midi sits between the shoulders and the chest, cut to one length with little or no layering. All that weight at the ends is what makes it work on fine hair that goes wispy when layered, and it gives coarse hair a sleek, deliberate shape.
 
@@ -74,11 +97,15 @@ The honest drawback is drying time: a proper blow-dry takes twelve to fifteen mi
 
 ### 8. Long Layers With Face-Framing Pieces
 
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-08.webp" alt="Long layered silver hair with face-framing pieces" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 Long layers keep the length while removing dragging weight at the ends. Layers should start no higher than the chin and stay sparse if your hair is fine, so the bottom edge still looks solid.
 
 This is the most versatile long cut: it wears well straight, wavy, in a ponytail or in a low bun. Styling is ten to fifteen minutes with a blow-dry, or air-dry and add a few iron bends at the front only. Trims every eight to ten weeks, taking off a centimeter or so, keep the ends ahead of any splitting.
 
 ### 9. Long Grey Hair With a Blunt Edge
+
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-09.webp" alt="Long silver grey hair with a blunt straight edge" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 If you have grown out your color, long silver or white hair with a clean, blunt edge looks intentional and striking. A purple shampoo about once a week counters yellowing; do not overuse it, or porous grey hair takes on a lilac cast.
 
@@ -86,17 +113,23 @@ Wash less often than you did with colored hair, since grey hair is drier. Twice 
 
 ### 10. Long Hair With Curtain Bangs and Layers
 
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-10.webp" alt="Long layered grey hair with curtain bangs" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 Curtain bangs on long hair give you the face-framing benefit without shortening the lengths. The combination suits women who like their long hair but feel it pulls their face down: the bangs break up the vertical line and put the focus back on the eyes.
 
 Styling is mostly the two-minute bang blow-dry, plus whatever you normally do with the lengths. If you wear your hair up often, check the bangs still look right with a ponytail before committing. Bang trims every four to six weeks, length trims every eight to ten.
 
 ### 11. Long Wavy Hair With Soft Layers
 
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-11.webp" alt="Long wavy grey hair with soft layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 If your hair has gained wave over the years, which is common, long soft layers let you wear that texture instead of fighting it. The layers should follow the wave pattern, so arrive at the appointment with your hair dried the way you normally wear it, not straightened.
 
 Daily styling is the fastest of the long cuts: curl cream or leave-in conditioner scrunched into damp hair, then hands off while it dries. Diffuse for ten minutes if you need it dry sooner. Trims every ten weeks are usually enough, since waves hide uneven ends.
 
 ### 12. Long Hair Kept for Updos and Braids
+
+<figure class="article-image"><img src="/images/articles/medium-and-long-hairstyles-for-women-over-60/img-12.webp" alt="Long silver grey hair worn in a braid over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 Some women keep long hair mainly because they love wearing it up: low buns, French twists, a braid over one shoulder. If that is you, keep the cut simple and mostly one length, with just enough layering at the front to soften the hairline.
 
@@ -113,6 +146,12 @@ Texture should have the final say. Fine hair looks fullest at collarbone length 
 Three habits make a visible difference. Condition every wash and use a leave-in on the ends, because grey and finer hair loses moisture faster and breaks more easily. Turn the heat down: a dryer on medium and an iron at 150 to 170 degrees Celsius is plenty for finer hair, always with heat protectant. And be gentle when hair is wet: blot with a towel or an old cotton shirt instead of rubbing, and detangle from the ends upward with a wide-tooth comb.
 
 If thinning seems sudden, patchy, or comes with itching or scaling, see a doctor or dermatologist rather than changing products. No haircut addresses a medical cause, and some causes are treatable when caught early.
+
+## Related Hairstyle Guides
+
+- [Hairstyles for women over 60](/hairstyles/haircuts/hairstyles-for-women-over-60/)
+- [Short hairstyles for women over 60](/hairstyles/bangs-bobs/short-hairstyles-for-women-over-60/)
+- [New Year's Eve hairstyles](/hairstyles/occasion-hairstyles/new-years-eve-hairstyles/)
 
 ## Frequently Asked Questions
 
