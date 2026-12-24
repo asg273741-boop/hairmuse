@@ -118,7 +118,7 @@ A gloss treatment every six to eight weeks reseals the cuticle, refreshes tone a
 
 ### What color highlights go with dark brown hair?
 
-Light brown highlights are the classic choice because they add dimension while staying in the same color family. Caramel suits warm skin, ash and mushroom tones suit cool skin, and subtle mahogany pieces add glow without obvious contrast. Match the highlight undertone to your skin and it will look natural.
+Light brown highlights are the classic choice because they add dimension while staying in the same color family. Caramel suits warm skin, ash and mushroom tones suit cool skin, and subtle mahogany pieces add glow without obvious contrast. Match the highlight undertone to your skin and it will look natural. Painted dimension with a soft root is covered shade by shade in our [brunette balayage guide](/hairstyles/hair-color/brunette-balayage/), which is the route to take if you want lightness through the lengths without changing your base.
 
 ### Is dark brown hair color high maintenance?
 
@@ -142,4 +142,4 @@ Almost every skin tone can wear dark brown once the undertone matches: warm shad
 
 ## Final Thoughts
 
-Dark brown hair color earns its popularity honestly: it is rich, forgiving and endlessly adjustable through undertone and dimension. Pick your direction first, warm, neutral or cool, then choose the depth. If caramel dimension is calling you, the [caramel highlights guide](/hairstyles/hair-color/caramel-highlights/) is the natural next read before you book. For the seasonal roundup, our [winter hair colors](/hairstyles/hair-color/winter-hair-colors/) guide groups espresso with the other rich January shades.
+Dark brown hair color earns its popularity honestly: it is rich, forgiving and endlessly adjustable through undertone and dimension. Pick your direction first, warm, neutral or cool, then choose the depth. If caramel dimension is calling you, the [caramel highlights guide](/hairstyles/hair-color/caramel-highlights/) is the natural next read before you book. For the seasonal roundup, our [winter hair colors](/hairstyles/hair-color/winter-hair-colors/) guide groups espresso with the other rich January shades. And if the warm shades here leave you wanting more red, [copper hair color](/hairstyles/hair-color/copper-hair-color/) starts from copper brown and dark copper, the two shades closest to this family.

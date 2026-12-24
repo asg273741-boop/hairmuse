@@ -271,7 +271,7 @@ It can also help to bring several reference photos showing the depth and placeme
 ## How Cherry Cola Differs From Other Brunette-Red Shades
 
 ### Cherry Cola vs. Copper Brunette
-Copper brunette generally reads warmer and more orange-golden. Cherry cola is usually deeper, redder, and more wine-toned.
+Copper brunette generally reads warmer and more orange-golden. Cherry cola is usually deeper, redder, and more wine-toned. Our [copper hair color guide](/hairstyles/hair-color/copper-hair-color/) maps that warmer family from soft ginger to deep auburn, so you can see exactly where cherry cola stops and copper begins.
 
 ### Cherry Cola vs. Burgundy Hair
 Burgundy can look more obviously red-purple overall. Cherry cola usually keeps more visible brunette depth underneath the red tones.
@@ -295,7 +295,7 @@ Traditional red may be much more obviously red from root to tip. Cherry cola is 
 
 ---
 
-Prefer lighter, sun-painted dimension over red tones? Our [brunette balayage guide](/hairstyles/hair-color/brunette-balayage/) covers the caramel-to-mushroom branch of brunette colour.
+Prefer lighter, sun-painted dimension over red tones? Our [brunette balayage guide](/hairstyles/hair-color/brunette-balayage/) covers the caramel-to-mushroom branch of brunette colour. For the seasonal shortlist, [winter hair colors](/hairstyles/hair-color/winter-hair-colors/) groups cherry cola with espresso, cowboy copper and burgundy for January.
 
 ## Frequently Asked Questions
 

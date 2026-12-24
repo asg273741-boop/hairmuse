@@ -424,7 +424,7 @@ Heavy creams and oils can make fine hair collapse faster.
 
 ## Should Fine Hair Be Thinned Out?
 
-Usually not aggressively. Fine hair already has small strand diameter. Excessive thinning can make the perimeter look weaker.
+Usually not aggressively. Fine hair already has small strand diameter. Excessive thinning can make the perimeter look weaker. Fine and thin are also different problems: fine is strand size, thin is density, and if your scalp shows through at the parting or crown, our [hairstyles for thin hair guide](/hairstyles/haircuts/hairstyles-for-thin-hair/) covers coverage strategy at every length, not just bobs.
 
 If weight needs to be removed, it should generally be done very selectively.
 
@@ -491,7 +491,7 @@ A cleaner structure is often more flattering than a more complicated haircut.
 
 ---
 
-For the full family in one place — classic, A-line, layered, curly, stacked and more — see our complete [bob haircuts guide](/hairstyles/bangs-bobs/bob-haircuts/).
+For the full family in one place, classic, A-line, layered, curly, stacked and more, see our complete [bob haircuts guide](/hairstyles/bangs-bobs/bob-haircuts/).
 
 ## Frequently Asked Questions
 
@@ -559,4 +559,4 @@ And if your hair is both fine and low-density, preserving the perimeter becomes 
 
 That balance is what helps a bob look fuller, cleaner, and easier to style without pretending fine hair is something it is not.
 
-Ready to go shorter than a bob? The same density rules apply — blunt ends, no razoring, texture only at the crown — and our [pixie cuts for fine hair guide](/hairstyles/bangs-bobs/pixie-cuts-for-fine-hair/) shows the ten pixie versions that follow them.
+Ready to go shorter than a bob? The same density rules apply, blunt ends, no razoring, texture only at the crown, and our [pixie cuts for fine hair guide](/hairstyles/bangs-bobs/pixie-cuts-for-fine-hair/) shows the ten pixie versions that follow them.

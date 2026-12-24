@@ -10,7 +10,7 @@ primaryKeyword: "mocha balayage hair"
 image: "/images/articles/mocha-balayage-hair/classic-chocolate-mocha-balayage.webp"
 imageAlt: "Woman with classic chocolate mocha balayage showing rich brunette dimension"
 tags: ["mocha balayage hair", "chocolate mocha balayage", "espresso mocha balayage", "mocha brown hair", "brunette balayage", "dimensional mocha hair", "cool mocha balayage", "warm mocha balayage"]
-pinDescription: "11 mocha balayage hair ideas for rich, dimensional brunette color — including chocolate, espresso, cool-toned, caramel-ribbon, face-framing, and lived-in blends."
+pinDescription: "11 mocha balayage hair ideas for rich, dimensional brunette color, including chocolate, espresso, cool-toned, caramel-ribbon, face-framing, and lived-in blends."
 draft: false
 ---
 
@@ -267,6 +267,7 @@ A softer transition can be easier to live with than a very high-contrast placeme
 * [Dark Brown Hair Color](/hairstyles/hair-color/dark-brown-hair-color/) for deeper brunette shade inspiration.
 * [Light Brown Hair Color Ideas](/hairstyles/hair-color/light-brown-hair-color-ideas/) for lighter brunette options.
 * [Cherry Cola Brunette Hair](/hairstyles/hair-color/cherry-cola-brunette-hair/) for a deeper red-toned brunette direction.
+* [Winter Hair Colors](/hairstyles/hair-color/winter-hair-colors/) for mocha balayage in the seasonal shade shortlist.
 
 ---
 
