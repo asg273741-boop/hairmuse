@@ -114,7 +114,7 @@ Natural curls at short length are an advantage after 60, because the curl suppli
 
 ## How to Choose the Right Short Cut
 
-Start with what your hair is doing now. Thinning at the crown or parting points to texture and layers: the textured crop, layered bob, pixie bob and shag create the shadow the eye reads as density. Hair gone wiry and coarse with grey points to structure: the blunt silver bob, tapered pixie and feathered cut use that texture as scaffolding. Hair that is still thick needs bulk removed through tapering or graduation, or any short cut will puff out within weeks.
+Start with what your hair is doing now. Thinning at the crown or parting points to texture and layers: the textured crop, layered bob, pixie bob and shag create the shadow the eye reads as density. If density is the main issue at any age, our [hairstyles for thin hair guide](/hairstyles/haircuts/hairstyles-for-thin-hair/) maps cuts to where thinning shows, parting, crown, temples or ends. Hair gone wiry and coarse with grey points to structure: the blunt silver bob, tapered pixie and feathered cut use that texture as scaffolding. Hair that is still thick needs bulk removed through tapering or graduation, or any short cut will puff out within weeks.
 
 Then match the cut to your face and glasses. Round faces benefit from crown height and side partings, and should avoid bobs ending at the widest point of the cheeks. Square faces soften with diagonal fringes and front corners left longer. Longer faces suit width at the sides, which bobs and feathered cuts provide. With glasses, keep sides clean enough to tuck behind your ears, choose side-swept fringes, and take your glasses to the appointment for the final check.
 
@@ -131,6 +131,7 @@ Washing can drop to every other day or every third day, which matters because ha
 - [Hairstyles for women over 60](/hairstyles/haircuts/hairstyles-for-women-over-60/)
 - [Medium and long hairstyles for women over 60](/hairstyles/haircuts/medium-and-long-hairstyles-for-women-over-60/)
 - [Mother of the bride hairstyles](/hairstyles/occasion-hairstyles/mother-of-the-bride-hairstyles/)
+- [Hairstyles for thin hair](/hairstyles/haircuts/hairstyles-for-thin-hair/)
 
 ## Frequently Asked Questions
 

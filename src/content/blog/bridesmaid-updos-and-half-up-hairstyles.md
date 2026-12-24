@@ -194,7 +194,7 @@ Avoid brushing curls out or tight twists, which break the pattern. Humidity help
 - **Hot, humid or windy forecast:** a braided bun, chignon or braided half-up style. Loose waves are the first casualty.
 - **Winter or indoor evening wedding:** waves hold better in dry indoor air, so half-up styles are safer than in summer. Our [Christmas hairstyles](/hairstyles/occasion-hairstyles/christmas-hairstyles/) guide applies the same logic to festive updos and waves.
 
-If coordinating, agree up or half-up as a family and let each person pick the version her length supports. Matching silhouette looks tidier than identical shapes across different hair types.
+If coordinating, agree up or half-up as a family and let each person pick the version her length supports. Outside wedding season, the same foundation covers everyday and work styling, and our [half-up half-down hairstyles guide](/hairstyles/updos-buns/half-up-half-down-hairstyles/) maps the twelve core versions by hair type and hold. Matching silhouette looks tidier than identical shapes across different hair types.
 
 ## Making It Last and Fixing It Fast
 
@@ -207,6 +207,7 @@ Trial the style a week ahead and wear it for hours. Note how long it took and wh
 - [Bridesmaid hairstyles](/hairstyles/occasion-hairstyles/bridesmaid-hairstyles/)
 - [Mother of the bride hairstyles](/hairstyles/occasion-hairstyles/mother-of-the-bride-hairstyles/)
 - [Valentine's Day hairstyles](/hairstyles/occasion-hairstyles/valentines-day-hairstyles/)
+- [Half-up half-down hairstyles](/hairstyles/updos-buns/half-up-half-down-hairstyles/)
 
 ## Frequently Asked Questions
 
