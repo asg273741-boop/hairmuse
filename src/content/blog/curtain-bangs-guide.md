@@ -98,6 +98,8 @@ If you tire of the fringe, curtain bangs have the kindest grow-out of any fringe
 
 ---
 
+Once the fringe itself makes sense, the cut underneath decides how it falls. Our [long layered haircuts with curtain bangs](/hairstyles/haircuts/long-layered-haircuts-with-curtain-bangs/) guide pairs twelve curtain fringe versions with the long layer placement each one needs.
+
 ## Frequently Asked Questions
 
 ### Do curtain bangs suit a round face?

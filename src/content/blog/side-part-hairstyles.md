@@ -102,6 +102,8 @@ There is no universally correct side, but there are three useful tests:
 
 Face shape refines the depth more than the side: round and square faces flatter with a deeper part and a longer diagonal; long faces suit a subtler part, since a deep one adds height they do not need; oval faces can wear any depth. When in doubt, start subtle for a week, then go one step deeper — the dial only turns one way once you see the volume.
 
+A side part plus a diagonal fringe is its own cut, not just a styling trick. [Long layered haircuts with side bangs](/hairstyles/haircuts/long-layered-haircuts-with-side-bangs/) shows how part depth, sweep length and layers work together on long hair.
+
 ## Frequently Asked Questions
 
 ### How do I find my natural part?

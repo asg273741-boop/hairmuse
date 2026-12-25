@@ -116,6 +116,8 @@ Be specific about three things: where the shortest layer sits when dry (cheekbon
 
 Plan on a reshaping trim every 8 to 12 weeks, sooner for short versions; crown and face-framing layers lose placement first.
 
+Prefer the length without the shag silhouette? The [long curly haircuts](/hairstyles/haircuts/long-curly-haircuts/) guide covers softer long layers, rounded ringlets and low-maintenance shapes that keep more weight through the ends.
+
 ## Frequently Asked Questions
 
 ### What is a curly shag haircut?

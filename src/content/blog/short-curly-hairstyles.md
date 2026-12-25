@@ -142,6 +142,8 @@ A curly fringe works well as long as it is cut dry and left longer than the targ
 
 For the full map of options at every length, start with our complete guide to [curly hairstyles](/hairstyles/waves-curls/curly-hairstyles/), which organizes cuts by length and curl pattern.
 
+Growing your curls out instead of cutting them short? Start with [long curly haircuts](/hairstyles/haircuts/long-curly-haircuts/), which plans the below-shoulder shapes, layer placement and shrinkage checks before you commit to the grow-out.
+
 ## Final Thoughts
 
 The best short curly hairstyle is the one designed around your actual curls, not against them. Pick a silhouette that suits your face, confirm the plan with a stylist who cuts curls dry, and keep the routine simple. Start with one of the twelve cuts above, and let your curl pattern make it yours.
