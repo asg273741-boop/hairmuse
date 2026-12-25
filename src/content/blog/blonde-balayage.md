@@ -130,6 +130,8 @@ Ash, icy with a root melt, platinum-leaning and the cooler side of vanilla are t
 
 Four to six months for the full repaint is realistic, and the lived-in version stretches furthest because its lightness sits closest to your base. What you cannot stretch as far is the toner — six to eight weeks — so the real maintenance calendar is short gloss visits between long colour appointments.
 
+Balayage reads best when the layers move with the lightening. [Long blonde haircuts](/hairstyles/haircuts/long-blonde-haircuts/) pairs blonde balayage with long layers and compares curtain bangs, side bangs and blunt end shapes.
+
 ## Final Thoughts
 
 Pick the shade family by your undertone, sanity-check it against your base colour and session count, and treat the toner rhythm as part of the colour rather than an optional extra. Do that, and blonde balayage gives you the brightest version of balayage with the softest grow-out in hair colour. If your heart is actually in the caramel and chocolate family, start with the [brunette balayage guide](/hairstyles/hair-color/brunette-balayage/) instead — it is this page's warmer sibling.

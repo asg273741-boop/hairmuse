@@ -122,6 +122,8 @@ Usually one of two causes: ash toner applied over hair still too yellow (blue pi
 
 It is the hardest blonde family for warm and olive skin, honestly — the grey-blue cast can make golden complexions look sallow. It can still work: mushroom ash and ash beige are the warmest-leaning ashes, and keeping your natural base around the face with a balayage, ombre or shadow root softens the clash. Test the shade against your jaw in daylight first, and let that test overrule the photograph.
 
+For the cut that carries the shade, see [long blonde haircuts](/hairstyles/haircuts/long-blonde-haircuts/): ash long layers, face framing and fringe options planned around cool blonde ends and their upkeep.
+
 ## Final Thoughts
 
 Ash blonde rewards the realistic. Choose the shade by your undertone, the placement by how often you will genuinely sit in a salon chair, and the target by how many sessions your base honestly needs. Bring your colourist two photographs: the ash you want, and the brassiness you are afraid of. The space between those pictures — and the toner plan that holds it — is your colour. For the seasonal roundup, our [winter hair colors](/hairstyles/hair-color/winter-hair-colors/) guide groups icy ash with the other January blonde options.

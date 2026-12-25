@@ -38,6 +38,8 @@ The butterfly cut at full length: short, feathery layers through the crown and a
 
 Curtain bangs flow directly into the first layer, so the whole front of the haircut becomes one continuous cascade. It is the most face-softening combination here and the easiest fringe to live with — centre-parted, low-maintenance, and it grows out into face-framing layers without an awkward stage. It suits oval, heart and long faces best; round faces should start the curtain pieces slightly lower. The [curtain bangs guide](/hairstyles/bangs-bobs/curtain-bangs-guide/) covers styling the fringe itself.
 
+Want twelve versions of this pairing? [Long layered haircuts with curtain bangs](/hairstyles/haircuts/long-layered-haircuts-with-curtain-bangs/) matches curtain fringe length to layer placement for fine, thick, curly and straight long hair.
+
 ## 4. Long Layered Waves
 
 <figure class="article-image"><img src="/images/articles/long-layered-haircuts/long-layered-wavy.webp" alt="Long layered hair in loose waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
@@ -68,17 +70,23 @@ Worn poker-straight, layers show their geometry: clean diagonal lines stepping d
 
 Curly hair at long length without layers forms a triangle: flat at the roots, wide at the bottom. Layers redistribute that volume upward, letting curls stack through the lengths instead of all landing at the hemline. They should be cut curl by curl, dry, by someone who works with curls regularly — wet cutting stretches the curl and the layers spring up unevenly. The result keeps every centimetre of length but changes the entire silhouette.
 
+Curly hair needs the layer map redrawn around shrinkage: [long curly haircuts](/hairstyles/haircuts/long-curly-haircuts/) covers dry cutting, rounded shapes and face-framing layers for long curls specifically.
+
 ## 9. Long Layers with Balayage
 
 <figure class="article-image"><img src="/images/articles/long-layered-haircuts/long-layered-with-balayage.webp" alt="Long layered haircut with caramel balayage" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 Colour and cut working together: balayage painted onto the layered sections makes each layer visible, so the movement the cut creates shows up as light and shadow. If your layers ever felt invisible — especially on dark, one-tone hair — dimension is usually what was missing, not more cutting. Keep the lightest pieces on the face frame and the ends of the layers, where hair naturally catches light.
 
+If your long layers are blonde, [long blonde haircuts](/hairstyles/haircuts/long-blonde-haircuts/) plans the same shapes around lightened ends, honey and ash shades, and fringe choices.
+
 ## 10. Long U-Cut with Layers
 
 <figure class="article-image"><img src="/images/articles/long-layered-haircuts/long-u-cut-layers.webp" alt="Long hair with a U-shaped hemline and layers, back view" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 The hemline decision: a U-cut curves the back length into a soft arc — longer in the middle, shorter at the sides — which pairs naturally with layers because the sides blend into the face frame without a hard step. It is the best choice if you wear your hair up often (the arc prevents the thin-looking sides a straight cut can leave in a ponytail) and the most forgiving shape as it grows out.
+
+Prefer a diagonal fringe to a centre one? [Long layered haircuts with side bangs](/hairstyles/haircuts/long-layered-haircuts-with-side-bangs/) is the side-swept counterpart to the curtain versions above.
 
 ## How to Ask for Layers Without Losing Your Ends
 

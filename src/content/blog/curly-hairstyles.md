@@ -154,6 +154,8 @@ Every 10–12 weeks is a good rhythm for most curly hair, a little sooner (6–8
 
 Yes — curly bangs are very much possible and currently very popular. The key is that they must be cut dry and curl by curl, because a fringe cut wet will shrink up far shorter than expected once it dries. Looser patterns (2C–3B) tend to get the most predictable fringe, but tighter curls can wear a curly fringe too with the right shaping. Expect a small daily refresh and more frequent fringe trims as part of the deal.
 
+If your curls sit below the shoulders and length is non-negotiable, our [long curly haircuts](/hairstyles/haircuts/long-curly-haircuts/) guide narrows this map to twelve long shapes, from face-framing layers to dry-cut ringlets, with shrinkage and trim guidance for each.
+
 ## Final Thoughts
 
 Curly hairstyles stop being a struggle the moment the cut starts working with your pattern instead of against it. Find your length above, pick the shape that fits your life as much as your face, and bring photos to a stylist who cuts curls dry. Your pattern isn't a problem to solve — it's the whole point of the hairstyle.

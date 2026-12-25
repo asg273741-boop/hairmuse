@@ -106,6 +106,8 @@ Honey blonde is a warm colour, most at home on warm and golden undertones — sk
 
 Every warm blonde eventually wants to drift warmer — that is brassiness, and with honey the line is finer than with any other blonde, because honey is already most of the way there. The difference between golden and brassy is not the colour family; it is cleanliness of tone. Honey looks brassy when the toner fades and the raw, orange-leaning pigment underneath shows through unevenly. The defences are simple: a warm gloss or toner every six to eight weeks, a gentle purple shampoo used sparingly (overuse dulls gold into grey), and heat protection, because hot tools fade warm tones fastest. Budget honestly: all-over honey is a four-to-six-week root commitment, while the balayage, melt and shadow-root looks can stretch to three or four months between major appointments, with only toners in between.
 
+Shade chosen, shape next: [long blonde haircuts](/hairstyles/haircuts/long-blonde-haircuts/) covers the layered cuts, fringe choices and end shapes that suit honey blonde length, including how lightened ends change your trim cycle.
+
 ## Frequently Asked Questions
 
 ### Is honey blonde a warm or cool colour?

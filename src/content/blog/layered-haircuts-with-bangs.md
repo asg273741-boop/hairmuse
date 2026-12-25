@@ -24,6 +24,8 @@ If you are still deciding on the layers themselves, start with our [layered hair
 
 The most requested combination of the last few years, and the easiest to live with. The curtain fringe parts in the middle, sweeps out to the cheekbones, and continues directly into the first long layer — there is no visible seam anywhere. It suits nearly every face shape, grows out gracefully into face-framing layers, and can be pinned back entirely on days you want it gone. If you only try one bang style in your life, the statistics favour this one.
 
+For the long version in full, [long layered haircuts with curtain bangs](/hairstyles/haircuts/long-layered-haircuts-with-curtain-bangs/) breaks down twelve combinations by hair type and face shape, from wispy fine-hair fringes to curly curtain bangs.
+
 ## 2. Wispy Bangs with Medium Layers
 
 <figure class="article-image"><img src="/images/articles/layered-haircuts-with-bangs/wispy-bangs-medium-layers.webp" alt="Wispy bangs with medium layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
@@ -41,6 +43,8 @@ The high-contrast option: a straight, dense fringe cut cleanly across, with long
 <figure class="article-image"><img src="/images/articles/layered-haircuts-with-bangs/side-swept-bangs-shoulder-layers.webp" alt="Side-swept bangs with shoulder-length layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 A diagonal fringe is the most universally forgiving shape there is: it softens a strong forehead, breaks up roundness, and blends into the layers on the longer side so naturally that the join is invisible. Worn with collarbone layers, this is the combination stylists reach for when a client says "something different, but safe". It also behaves on wavy hair, where a straight-across fringe would fight the texture daily.
+
+At full length, the sweep needs its own layer plan: [long layered haircuts with side bangs](/hairstyles/haircuts/long-layered-haircuts-with-side-bangs/) covers deep parts, wispy and full sweeps, and grown-out side bangs on long hair.
 
 ## 5. Bottleneck Bangs with Butterfly-Style Layers
 

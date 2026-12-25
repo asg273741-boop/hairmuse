@@ -97,6 +97,8 @@ Ask your stylist to cut the short end to clear your frames with your glasses on 
 
 ---
 
+Keeping the hair long? [Long layered haircuts with side bangs](/hairstyles/haircuts/long-layered-haircuts-with-side-bangs/) builds the full cut around the sweep, with layer placement for fine, thick, wavy and curly long hair.
+
 ## Side Swept Bangs by Face Shape
 
 The reason this fringe flatters so widely is that its flattering point is adjustable: the stylist chooses how much forehead the diagonal covers and where the long end lands, so the same basic cut is tuned rather than changed.
