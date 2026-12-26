@@ -26,6 +26,8 @@ Length matters by style. The side fishtail and bubble braid work best at shoulde
 
 ## 1. The Undone Side Fishtail
 
+<figure class="article-image"><img src="/images/articles/boho-braids/boho-braids-01.webp" alt="Undone side fishtail boho braid with loose texture and face-framing strands" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 A side fishtail sits over one shoulder and pairs well with knitwear, linen shirts and sundresses. It is the softest of the four looks and the easiest to dress up or down. For the stitch in isolation, our [fishtail braid tutorial](/hairstyles/braids/how-to-fishtail-braid/) breaks the hand movements down slowly.
 
 1. Sweep all hair over your preferred shoulder and brush out tangles.
@@ -41,6 +43,8 @@ Leave a few face-framing strands out before you start if you want the front to l
 
 ## 2. The Half-Up Crown Braid
 
+<figure class="article-image"><img src="/images/articles/boho-braids/boho-braids-02.webp" alt="Half-up crown boho braid with loose waves left down" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 This style keeps hair away from the face while the back lengths stay loose. It suits weddings, photos and hot days when a full braid feels heavy. For fuller crown variations, compare [crown braid hairstyles](/hairstyles/braids/crown-braid-hairstyles/).
 
 1. Make a center or slight off-center part.
@@ -55,6 +59,8 @@ The pins do the real work here. Cross them in an X so they lock against each oth
 
 ## 3. The Bubble Braid with Accent Micro-Braids
 
+<figure class="article-image"><img src="/images/articles/boho-braids/boho-braids-03.webp" alt="Bubble braid ponytail with small accent micro braids" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 A bubble braid gives visual volume without weaving. The accent micro-braid running through the bubbles adds the boho detail. The full method is in our [bubble braids guide](/hairstyles/braids/bubble-braids/).
 
 1. Secure a medium-height ponytail with an elastic.
@@ -67,6 +73,8 @@ A bubble braid gives visual volume without weaving. The accent micro-braid runni
 Bubble size should shrink slightly toward the ends because the ponytail gets thinner. If one bubble collapses, the elastic spacing is usually too wide for the amount of hair. Move the elastics closer together and fluff again.
 
 ## 4. The Messy Double Dutch Pigtails
+
+<figure class="article-image"><img src="/images/articles/boho-braids/boho-braids-04.webp" alt="Messy double Dutch pigtail braids with boho texture" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 Dutch braids cross the strands under instead of over, so the braid stands proud of the head. Worn soft, with wisps at the hairline, they read boho rather than sporty. The foundation stitch is covered in [how to Dutch braid](/hairstyles/braids/how-to-dutch-braid/), and the tighter athletic version is in [double Dutch braids](/hairstyles/braids/double-dutch-braids/).
 
