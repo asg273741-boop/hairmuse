@@ -19,6 +19,62 @@ const categories = [...new Set(posts.map((p) => p.data.category))].map((category
 }));
 
 const featuredMinutes = readTime(featured.body);
+const postById = new Map(posts.map((post) => [post.id, post]));
+const guideLink = (id: string, label: string, note: string) => {
+  const post = postById.get(id);
+  return post ? { href: postPath(post), label, note } : null;
+};
+const guideGroups = [
+  {
+    title: 'By length',
+    intro: 'Start with the length you have now, or the length you are growing toward.',
+    links: [
+      guideLink('short-haircuts-for-women', 'Short haircuts', 'Pixies, bixies and cropped shapes'),
+      guideLink('shoulder-length-hairstyles', 'Shoulder length', 'Lobs and styles that sit at the collarbone'),
+      guideLink('medium-length-layered-haircuts', 'Medium layers', 'Movement without losing fullness'),
+      guideLink('long-layered-haircuts', 'Long layers', 'Shape and swing for longer hair'),
+    ],
+  },
+  {
+    title: 'By texture and density',
+    intro: 'Texture changes how a cut falls, dries and holds a style through the day.',
+    links: [
+      guideLink('hairstyles-for-thin-hair', 'Thin hair', 'Blunt ends and volume on top'),
+      guideLink('hairstyles-for-thick-hair', 'Thick hair', 'Remove bulk without losing fullness'),
+      guideLink('long-curly-haircuts', 'Long curly hair', 'Layers that respect shrinkage'),
+      guideLink('short-curly-hairstyles', 'Short curly hair', 'Cropped shapes with definition'),
+    ],
+  },
+  {
+    title: 'By face shape and fringe',
+    intro: 'Use height, parting and fringe length to change where the eye lands.',
+    links: [
+      guideLink('pixie-cuts-for-round-faces', 'Round faces', 'Height, taper and diagonal lines'),
+      guideLink('layered-haircuts-for-round-faces', 'Layers for round faces', 'Face framing that adds length'),
+      guideLink('curtain-bangs-guide', 'Curtain bangs', 'Length, styling and daily upkeep'),
+      guideLink('face-framing-layers', 'Face framing layers', 'Softness around the cheeks and jaw'),
+    ],
+  },
+  {
+    title: 'By occasion',
+    intro: 'Pick a style by how long it needs to last and how formal the day feels.',
+    links: [
+      guideLink('professional-hairstyles-for-women', 'Workdays', 'Polished styles for busy mornings'),
+      guideLink('wedding-guest-half-up-waves', 'Wedding guest', 'Half-up waves that stay put'),
+      guideLink('bridesmaid-hairstyles', 'Bridesmaid hair', 'Soft styles that photograph well'),
+      guideLink('prom-hairstyles', 'Prom', 'Updos, waves and braided finishes'),
+    ],
+  },
+].map((group) => ({ ...group, links: group.links.filter(Boolean) }));
+
+const techniqueGuides = [
+  guideLink('beginner-braid-guide', 'Learn to braid your own hair', 'Finger placement for classic, French and Dutch braids.'),
+  guideLink('heatless-curls-overnight', 'Heatless overnight curls', 'Three methods, with wrapping and take-down steps.'),
+  guideLink('diffuser-natural-waves', 'Diffuse natural waves', 'Dry with less frizz and more definition.'),
+  guideLink('velcro-rollers', 'Use velcro rollers', 'Placement, cooling time and how long the lift lasts.'),
+  guideLink('how-to-curl-hair-with-a-straightener', 'Curl with a straightener', 'Section size, wrist turn and heat settings.'),
+  guideLink('types-of-braids', 'Compare braid types', 'What each braid looks like and when to choose it.'),
+].filter(Boolean);
 
 const schema = [
   {
@@ -64,7 +120,7 @@ const schema = [
         <span class="kicker">Don&rsquo;t miss it</span>
         <h2 id="featured-heading">Latest on the blog</h2>
       </div>
-      <a class="view-all" href="/hairstyles/">View all posts</a>
+      <a class="view-all" href="/hairstyles/">View the blog</a>
     </div>
 
     <article class="featured">
@@ -91,6 +147,79 @@ const schema = [
     </article>
   </section>
 
+  <!-- Guided entry points -->
+  <section class="wrap section" aria-labelledby="choose-heading">
+    <div class="section-head">
+      <div>
+        <span class="kicker">Start here</span>
+        <h2 id="choose-heading">Choose by your hair, not by scrolling</h2>
+        <p class="section-lede">
+          The same haircut behaves differently on fine, thick, straight and curly hair.
+          Use these paths to narrow the board to guides that match your length,
+          texture, face shape or plans.
+        </p>
+      </div>
+    </div>
+
+    <div class="guide-grid">
+      {guideGroups.map((group) => (
+        <article class="guide-card">
+          <h3>{group.title}</h3>
+          <p>{group.intro}</p>
+          <ul class="guide-links">
+            {group.links.map((link) => (
+              <li>
+                <a href={link.href}>{link.label}</a>
+                <span>{link.note}</span>
+              </li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  </section>
+
+  <!-- Salon preparation and techniques -->
+  <section class="wrap section home-split" aria-labelledby="salon-heading">
+    <article class="home-panel">
+      <span class="kicker">Before the salon</span>
+      <h2 id="salon-heading">Take a clearer brief to your stylist</h2>
+      <p>
+        Save two or three photos that show the front, side and back of the shape you
+        want. Note what you like in each one, such as fringe length, layer start or
+        how blunt the ends look. A photo alone can hide the part that matters most.
+      </p>
+      <ol class="check-list">
+        <li>Say how much time you will spend styling on a normal morning.</li>
+        <li>Mention heat tools, colour history and any chemical treatments.</li>
+        <li>Ask how the cut will grow out and when it needs a trim.</li>
+        <li>Check the finish dry, in daylight, before you leave the chair.</li>
+      </ol>
+      <p class="panel-links">
+        Planning colour too? Start with <a href={postById.get('winter-hair-colors') ? postPath(postById.get('winter-hair-colors')) : '/hairstyles/hair-color/'}>winter hair colours and upkeep</a>.
+        Considering a fringe? Read the <a href={postById.get('curtain-bangs-guide') ? postPath(postById.get('curtain-bangs-guide')) : '/hairstyles/bangs-bobs/'}>curtain bangs guide</a> first.
+      </p>
+    </article>
+
+    <article class="home-panel">
+      <span class="kicker">Learn the technique</span>
+      <h2>Styles you can practise at home</h2>
+      <p>
+        Some looks depend less on buying another product and more on section size,
+        tension, drying time and the order of the steps. These guides break those
+        details down.
+      </p>
+      <ul class="technique-links">
+        {techniqueGuides.map((link) => (
+          <li>
+            <a href={link.href}>{link.label}</a>
+            <span>{link.note}</span>
+          </li>
+        ))}
+      </ul>
+    </article>
+  </section>
+
   <!-- Masonry board -->
   <section class="wrap section" aria-labelledby="board-heading">
     <div class="section-head">
@@ -98,6 +227,7 @@ const schema = [
         <span class="kicker">The board</span>
         <h2 id="board-heading">Fresh from the board</h2>
       </div>
+      <a class="view-all" href="/hairstyles/">View all {posts.length} guides</a>
     </div>
 
     <div class="pill-row">
@@ -111,7 +241,33 @@ const schema = [
     </div>
 
     <div class="board">
-      {board.map((post, i) => <PostCard post={post} eager={i < 2} />)}
+      {board.slice(0, 24).map((post, i) => <PostCard post={post} eager={i < 2} />)}
+    </div>
+  </section>
+
+  <!-- Editorial standards -->
+  <section class="wrap section" aria-labelledby="standards-heading">
+    <div class="standards-panel">
+      <div>
+        <span class="kicker">How HairMuse works</span>
+        <h2 id="standards-heading">Clear guidance, honest limits</h2>
+        <p>
+          HairMuse guides explain who a style suits, what tools it needs, how much
+          upkeep to expect and where the result can vary. We do not present general
+          hair inspiration as personal salon, scalp or medical advice.
+        </p>
+        <p>
+          Cover and inline illustrations are original AI-generated images made for
+          HairMuse. They show the intended shape and finish, but they are not
+          photographs of a real client or proof of a salon result.
+        </p>
+      </div>
+      <ul class="standards-links">
+        <li><a href="/editorial-policy/">Editorial policy and corrections</a></li>
+        <li><a href="/about/">About HairMuse</a></li>
+        <li><a href="/disclaimer/">Disclaimer</a></li>
+        <li><a href="/contact/">Contact and photo rights</a></li>
+      </ul>
     </div>
   </section>
 

@@ -70,36 +70,48 @@ Ask for the centre at eyebrow level, sides lengthening to the cheekbones, and so
 
 ## 7. Bob With Birkin Bangs
 
+
+<figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-07.webp" alt="Woman with bob with birkin bangs hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Birkin bangs are the long, piecey, centre-parted fringe named for Jane Birkin: brow-skimming, slightly overgrown-looking and deliberately undone. On a bob they give that effortless French feel without going as short as a true French bob, and they suit oval, longer and heart-shaped faces. They also forgive imperfect hairlines, since the pieces arrange around a cowlick.
 
 Ask for long, textured bangs grazing the eyebrows or just below, with the bob at chin to jaw length and lightly shattered ends. Styling should look like almost none: air-dry or rough-dry, then pinch the fringe into pieces with a little wax. Our [Birkin bangs guide](/hairstyles/bangs-bobs/birkin-bangs/) covers lengths; trim every four to six weeks.
 
 ## 8. Curly Bob With Bangs
 
+
+<figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-08.webp" alt="Woman with curly bob with bangs hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curls and bangs absolutely work together — the key is cutting the fringe dry, curl by curl, so it sits where it will actually live rather than springing up shorter than planned. A curly bob with bangs forms a rounded, face-framing halo that suits oval, heart and longer faces, and the fringe stops the shape looking heavy at the sides.
 
 Ask for a dry-cut curly bob at jaw length with a fringe cut longer than you think you want, because curls shrink as they dry. Style with your usual curl routine and refresh the fringe with a water spray on day two. Trims every eight to ten weeks are usually enough, since curls hide growth well.
 
 ## 9. Wavy Bob With Bangs
 
+
+<figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-09.webp" alt="Woman with wavy bob with bangs hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A wavy bob with bangs is the relaxed middle ground: soft bends through the lengths and a fringe with movement in it, usually curtain, wispy or Birkin style rather than blunt. Natural waves give the cut body and stop it looking severe, and the pairing flatters almost every face shape — which is why it is such a popular first bob.
 
 Ask for light internal layering so the waves can form, plus a soft fringe type that tolerates movement. Enhance natural wave with a diffuser, or add bends with a wide-barrel iron and brush them through. Keep the fringe smoother than the lengths with a quick round-brush pass, and trim every six to eight weeks.
 
 ## 10. Bob With Bangs for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-10.webp" alt="Woman with bob with bangs for fine hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair needs a careful fringe: a heavy full fringe steals hair from the sides and makes the bob look thin, so wispy or curtain bangs are the smarter pairing. Kept at chin length with blunt ends, the bob itself makes fine hair look denser, while the light fringe adds interest without costing volume.
 
 Ask for a blunt, chin-length bob with minimal layering and a wispy or curtain fringe cut from a shallow section. Style with root-lifting mousse, blow-dry the fringe first, and keep products off the fringe so it does not separate or go flat. Dry shampoo at the roots revives both fringe and crown on day two.
 
 ## 11. Bob With Bangs for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-11.webp" alt="Woman with bob with bangs for thick hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair can carry the fullest fringes here — blunt, bottleneck and Birkin bangs all look luxurious with real density behind them. The risk is bulk: without weight management, a thick bob with bangs puffs into a triangle, so the cut underneath matters as much as the fringe.
 
 Ask for internal layering and debulking at the nape so the bob sits close to the neck, and a fringe slightly thinned underneath so it lies flat instead of pushing forward. It takes longer to dry, but thick hair holds its shape for days once set. Trim the fringe every three to five weeks.
 
 ## 12. Bob With Bangs Over 50
 
+
+<figure class="article-image"><img src="/images/articles/bob-with-bangs/bob-with-bangs-12.webp" alt="Woman with bob with bangs over 50 hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This is one of the most flattering combinations over 50: the fringe softens forehead lines, the jaw length lifts the face, and the shape looks fresh without trying too hard. Softer fringes — curtain, wispy or side-swept — are usually kinder than a heavy blunt fringe, and they work beautifully with silver hair, where a smooth finish shows off the colour.
 
 Ask for a jaw-length bob with soft ends and a light, face-framing fringe, and mention any thinning at the hairline or new wave pattern, as both affect where the fringe should start. The shape holds well between six-week trims. For the polished version of this length, see our [Italian bob guide](/hairstyles/bangs-bobs/italian-bob/).

@@ -62,36 +62,48 @@ Upkeep is moderate, with shaping every seven to nine weeks. Styling is easy: scr
 
 ## 7. French Bob
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-women-over-40/hairstyles-for-women-over-40-07.webp" alt="Jaw-length French bob with a soft fringe on a woman over 40" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The French bob is shorter than the classic version, ending around the jaw or cheekbones, usually with a soft fringe and natural, undone texture. It reads polished without looking styled, and the shorter length keeps fine ends looking full. It suits oval, heart and smaller faces, and straight to wavy textures, drawing attention to the jaw and cheekbones.
 
 Expect trims every five to seven weeks to keep the line sharp. Styling takes five minutes: air-dry with a little cream, or rough-dry and tuck one side behind an ear.
 
 ## 8. Side-Swept Bangs Style
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-women-over-40/hairstyles-for-women-over-40-08.webp" alt="Long side-swept bangs blending into a layered lob on a woman over 40" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Take a bob, lob or layered cut and add a long, side-swept fringe and the whole effect changes. The diagonal line draws the eye across the face, softens a strong forehead and blends early greys at the hairline, where they often show first. It suits most face shapes, especially round and square, and grows out gracefully into face-framing layers if you tire of it.
 
 The base cut keeps its usual trim schedule; the bangs may need a tidy every four weeks. Styling adds two minutes: blow-dry the fringe across your forehead with a paddle brush.
 
 ## 9. Blunt Midi Cut
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-women-over-40/hairstyles-for-women-over-40-09.webp" alt="Blunt one-length midi cut with clean even ends on a woman over 40" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The blunt midi sits between the shoulders and the chest, cut to one length with minimal layering. The weight and clean ends make it a strong choice for fine hair that looks wispy when layered, and give coarse hair a sleek, deliberate shape. It suits straight and slightly wavy hair, and oval or long faces that benefit from width at the sides. Very thick hair can take a hidden undercut at the nape to remove heaviness invisibly.
 
 Trims every eight weeks keep the ends crisp. Styling takes about ten minutes with a blow-dry or flat iron, and second-day hair usually still looks neat.
 
 ## 10. Wavy Lob
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-women-over-40/hairstyles-for-women-over-40-10.webp" alt="Collarbone-length wavy lob with soft layers on a woman over 40" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The wavy lob is the lob's relaxed sister: collarbone length, soft layers and loose, natural-looking waves, whether yours grow in or come from a wand. The movement disguises uneven texture and makes greying hair look dimensional rather than dull. It suits most faces and is ideal if your hair has gained wave over the years. Our roundup of [short haircuts for women over 50](/hairstyles/bangs-bobs/short-haircuts-for-women-over-50/) has shorter wavy options for later.
 
 Upkeep is low, with trims every eight to ten weeks. Styling runs five to ten minutes: enhance natural waves with curl cream, or add a few bends with an iron, leaving the ends straight.
 
 ## 11. Grey-Blending Layered Cut
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-women-over-40/hairstyles-for-women-over-40-11.webp" alt="Grey-blending layered cut mixing silver and dark strands on a woman over 40" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This cut works with your natural color rather than covering it. Layers at any length, from a bob to long hair, break up the line where dyed color meets grey growth, and a few highlights or lowlights can stretch the transition further. It suits anyone growing out color or embracing a mix of grey and pigmented hair. Because grey strands are often coarser, layers also help them lie with the rest of the hair instead of springing away.
 
 Salon visits shift from root touch-ups to a trim every eight weeks, with optional gloss or toning. Daily styling matches your base length, usually five to ten minutes.
 
 ## 12. Low-Maintenance Crop
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-women-over-40/hairstyles-for-women-over-40-12.webp" alt="Low-maintenance softly tapered short crop on a woman over 40" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The low-maintenance crop is a short, softly tapered cut, longer than a pixie on top but close and neat at the sides and back, shaped to fall into place without heat styling. It is the honest wash-and-go option, and our guide to [low-maintenance haircuts](/hairstyles/haircuts/low-maintenance-haircuts/) has more cuts in this spirit. It suits most face shapes and is particularly good for coarse or wiry hair, because at this length texture becomes an asset. It also removes damaged ends in one appointment.
 
 The trade-off is salon frequency: a trim every four to six weeks. In exchange, daily styling is under two minutes, just water or a touch of cream.

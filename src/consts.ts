@@ -12,6 +12,14 @@ export const SITE = {
   ogImage: '/images/pins/soft-bobby-pin-updos-v2.jpg',
 } as const;
 
+export const HEADER_CATEGORIES = [
+  'Haircuts',
+  'Bangs & Bobs',
+  'Hair Color',
+  'Updos & Buns',
+  'Waves & Curls',
+] as const;
+
 export const NAV_CATEGORIES = [
   'Haircuts',
   'Hair Color',

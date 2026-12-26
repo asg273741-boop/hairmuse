@@ -38,6 +38,8 @@ Here are 17 cute homecoming hairstyles ranging from romantic and soft to sleek, 
 
 ## 1. Soft Curls with a Middle Part
 
+
+<figure class="article-image"><img src="/images/articles/homecoming-hairstyles/homecoming-hairstyles-01.webp" alt="Soft loose curls with a middle part for homecoming" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Soft curls are one of the most versatile homecoming hairstyles. A center part keeps the look modern while loose curls add enough movement to make the hair feel special. The key is avoiding overly tight, identical curls.
 
 Large, slightly irregular bends usually create a softer finish. One trick worth knowing: curl slightly tighter than your target finish. Curls relax noticeably over the first two hours of a dance, so what looks almost too bouncy while you are getting ready settles into soft waves by the time photos happen — and photographs well all evening.

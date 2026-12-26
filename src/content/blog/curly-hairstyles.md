@@ -38,10 +38,14 @@ The curly pixie keeps the sides and back short while leaving enough length on to
 
 ### 2. Curly Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-07.webp" alt="Woman wearing a curly bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The curly bob lands anywhere from jaw to chin and lets a full head of curls show off their bounce in a clean, rounded shape. Cut with subtle layering, it avoids the pyramid silhouette that a blunt one-length bob can create on curly hair. It works beautifully on 3A–3C patterns and round or square faces that benefit from a little height at the crown. Our [curly bob](/hairstyles/bangs-bobs/curly-bob/) guide covers lengths and parting options. Effort: low to medium — definition on wash day, a quick refresh spray between washes.
 
 ### 3. Curly Shag
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-08.webp" alt="Woman wearing a curly shag hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The curly shag is all layers: short, choppy layers through the crown, feathered ends, and usually a soft fringe. On curly hair it creates volume at the top and movement everywhere else, and it's one of the most forgiving grow-out cuts in this guide. It suits wavy-to-curly patterns (2C–3B) and anyone whose curls feel heavy or flat. Effort: low — the shag is meant to look a little undone, so imperfect styling is the point.
 
 ### 4. Tapered Crop
@@ -52,10 +56,14 @@ The tapered crop fades or closely clips the sides and back while leaving the top
 
 ### 5. Curly Undercut
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-09.webp" alt="Woman wearing a curly undercut hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A curly undercut hides a clipped section underneath — at the nape, one side, or both — while the top keeps its full curly length. It removes bulk and heat from thick hair, adds an edge you can show or conceal, and makes very dense curls dramatically easier to manage. It suits thick 3B–4A hair and anyone who loves the contrast between soft curls and a sharp clip. Effort: medium — the undercut section needs regular upkeep.
 
 ### 6. Curly French Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-10.webp" alt="Woman wearing a curly french bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The curly French bob is a chin-length bob with a blunt-ish line and a wispy curly fringe, inspired by Parisian styling. On waves and loose curls (2B–3A) it reads chic rather than cute, especially air-dried with the ends left natural. It suits oval and long faces and finer curl patterns that can hold a defined edge. Effort: low — this cut is designed to be worn as it dries, with minimal product.
 
 ## Medium Curly Hairstyles
@@ -70,10 +78,14 @@ The curly lob — a long bob grazing the collarbone — is the most versatile me
 
 ### 8. Curly Butterfly Cut
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-11.webp" alt="Woman wearing a curly butterfly cut hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The butterfly cut uses short, face-framing layers at the front with longer layers through the back, creating wing-like movement around the face. On curly hair it delivers the volume and bounce of a shorter cut while keeping your mid-lengths. It's ideal for 2C–3B patterns that want shape without sacrificing length. Our [curly butterfly cut](/hairstyles/haircuts/curly-butterfly-cut/) guide shows how the layering is placed. Effort: medium — the front layers look best with a little definition work.
 
 ### 9. Layered Mid-Length Curls
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-12.webp" alt="Woman wearing a layered mid-length curls hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This is the classic curly cut: hair falling between the shoulders and collarbone with layers distributed throughout to balance volume from root to tip. Done well, each curl has room to sit in its own space instead of stacking into a shelf. It suits virtually every curl pattern and is the safest first "curly-specific" cut if you've always worn one-length hair. Effort: medium — the standard curly routine, nothing more.
 
 ### 10. Curly Shag with Curtain Bangs
@@ -84,10 +96,14 @@ Take the shag's choppy layers, add a center-parted curtain fringe that melts int
 
 ### 11. Shoulder-Length Curls
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-13.webp" alt="Woman wearing a shoulder-length curls hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Shoulder-length curls are exactly what they sound like: a simple, healthy length that skims the shoulders, usually with minimal layering and a strong focus on curl health and definition. It's the reference point every other medium cut is measured against, and it's a great choice for growing out shorter hair or recovering from damage. It works across all patterns, 2A–4C. Effort: low to medium — health-focused care matters more than styling tricks at this length.
 
 ### 12. Curly Wolf Cut
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-14.webp" alt="Woman wearing a curly wolf cut hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The wolf cut blends shag and mullet: heavy, choppy layers on top, thinner tapered ends below, and plenty of wild texture. On curly hair the effect is amplified — volume at the crown, movement at the ends, and an intentionally untamed finish. It suits bold personalities and 2C–3C patterns whose curls can hold the separation between layers. Effort: low — scrunch, diffuse or air-dry, and let it look lived-in.
 
 ## Long Curly Hairstyles
@@ -102,10 +118,14 @@ Long layers are the essential architecture of long curly hair. Layers are placed
 
 ### 14. Curly Hair with Face-Framing
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-15.webp" alt="Woman wearing a curly hair with face-framing hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Face-framing pieces — shorter curled sections cut around the hairline — soften long curly hair and draw attention to your cheekbones and eyes. They also give you a built-in "style" on days when the rest of your hair is pulled back. This works on every long curly cut in this section as an add-on, and suits round and square faces that benefit from vertical lines at the front. Effort: low beyond your usual routine; the framing pieces may need a finger-coil to sit right.
 
 ### 15. Long Curly Shag
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-16.webp" alt="Woman wearing a long curly shag hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The long curly shag stretches the shag's layered, fringed formula over long hair: lots of internal layering, textured ends, and a soft curly fringe. It keeps the drama of long curls while removing the weight that drags the pattern down, and it's excellent for very thick hair. It suits 2C–3C patterns and anyone who wants long hair that moves. Effort: medium — the fringe and layers reward a quick refresh but don't demand daily heat.
 
 ### 16. Curly Hair with Bangs
@@ -116,10 +136,14 @@ Yes, curly hair can wear bangs — a curly fringe cut dry, curl by curl, sits in
 
 ### 17. Defined Ringlets, Long
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-17.webp" alt="Woman wearing a defined ringlets, long hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This style is less a cut than a goal: long hair shaped with even, balanced layers and styled for maximum ringlet definition — each curl separated, glossy, and springing in a clean spiral. It suits naturally uniform patterns (typically 3A–3B) and anyone willing to invest in technique: gel casting, diffusing, and scrunching out the crunch. Effort: high on wash day, low between washes if you protect the curls at night with a pineapple or bonnet.
 
 ### 18. Curly Updo-Friendly Length
 
+
+<figure class="article-image"><img src="/images/articles/curly-hairstyles/curly-hairstyles-18.webp" alt="Woman wearing a curly updo-friendly length hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 If you live in buns, claw clips, and ponytails, your cut needs strategic length: long enough everywhere — including the front and nape — that no piece escapes an updo. That usually means minimal or very long layers, no fringe, and healthy ends. It suits every pattern and is the practical choice for athletes, busy schedules, and hot climates, while still wearing beautifully down. Effort: low — this length is chosen precisely so styling stays optional.
 
 ## Styling Curly Hair: The Routine That Makes Every Cut Work

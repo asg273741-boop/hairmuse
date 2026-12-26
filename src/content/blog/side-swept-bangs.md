@@ -72,24 +72,32 @@ Wispy sweeps suit fine hair particularly well, because the style never asks the 
 
 ## 7. Curly Side-Swept Bangs
 
+
+<figure class="article-image"><img src="/images/articles/side-swept-bangs/side-swept-bangs-07.webp" alt="Long curly hair with curly side-swept bangs across the forehead" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Honesty first: on curly hair the sweep reads as a cascade rather than a clean diagonal. Curls spring up and outward, so the fringe becomes a graduated fall of shorter curls at one side blending into longer ones — still recognisably a side sweep, trading precision for softness.
 
 Cut it dry, curl by curl, and leave it longer than the target; shrinkage will take it up, and a curly sweep cut to length while wet tends to dry startlingly short. Style by smoothing the roots in the sweep direction while the hair is damp, then leave the curls themselves alone.
 
 ## 8. Side-Swept Bangs with a Ponytail or Updo
 
+
+<figure class="article-image"><img src="/images/articles/side-swept-bangs/side-swept-bangs-08.webp" alt="Sleek low ponytail with side-swept bangs swept diagonally across the forehead" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Pull the hair up and most fringes turn severe. The side sweep does the opposite: left in place against a ponytail, bun or twist, the diagonal keeps a softness at the hairline that a blunt fringe cannot, and it photographs as deliberate rather than leftover.
 
 It is also the easiest fringe to hide when you want it gone. Because the hair is already trained sideways and the long end reaches the temple, the whole fringe can be twisted and pinned into an updo invisibly — something no straight-across fringe can manage until it has grown for months.
 
 ## 9. The Grown-Out Side Sweep
 
+
+<figure class="article-image"><img src="/images/articles/side-swept-bangs/side-swept-bangs-09.webp" alt="Grown-out side-swept bangs reaching cheekbone level and blending into layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Three to four months after the cut, the short end of the fringe reaches the cheekbone and the long end passes the jaw — and the style has quietly become long face-framing layers with a side part. This is the low-commitment version people end up in by accident and keep on purpose.
 
 Of all fringes, the side sweep has the grow-out that looks like a hairstyle rather than a waiting room. If you are growing yours out deliberately, our [growing out bangs](/hairstyles/bangs-bobs/growing-out-bangs/) guide covers the pinning and parting tricks for the awkward middle weeks — though with a sweep, those weeks are noticeably less awkward than with any other fringe.
 
 ## 10. Side-Swept Bangs for Glasses Wearers
 
+
+<figure class="article-image"><img src="/images/articles/side-swept-bangs/side-swept-bangs-10.webp" alt="Side-swept bangs worn above eyeglasses with shoulder-length hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The diagonal is a genuine advantage with frames. A blunt fringe collides with the top bar of glasses all day; a side sweep crosses the forehead above the frame line and exits at the temple, so only a small section sits anywhere near the frames at all.
 
 Ask your stylist to cut the short end to clear your frames with your glasses on — take them to the appointment. Wearers of larger frames often suit the slightly longer, softer sweep, which falls outside the frame's edge instead of competing with it.

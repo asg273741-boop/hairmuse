@@ -38,6 +38,8 @@ Wear it straight or with the ends turned very slightly under. A classic A-line i
 
 ## 3. Subtle A-Line Bob
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-07.webp" alt="Woman with subtle a-line bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The subtle version keeps the front only about an inch longer than the back, so the angle reads as a gentle forward sweep rather than a statement.
 
 This is the most wearable angle for most people and the kindest to grow out — when a gentle line softens, it just becomes a regular bob, not a mistake. It is the right first step if you like the shape but do not want a high-maintenance perimeter.
@@ -52,12 +54,16 @@ Know what you are signing up for. A steep angle is the least forgiving cut in th
 
 ## 5. A-Line Lob
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-08.webp" alt="Woman with a-line lob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The lob version keeps the same forward angle on a longer canvas — back around the shoulders, front points at or below the collarbone. Spread over more hair, the angle reads as polish rather than drama.
 
 It is also the most forgiving long option: the front points are heavy enough to sit where they are put, and the longer back keeps the perimeter readable for longer between trims.
 
 ## 6. A-Line Bob with Full Fringe
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-09.webp" alt="Woman with a-line bob with full fringe hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A full, straight fringe changes the geometry: the long front points still angle down the sides, but the fringe closes the forehead and turns the outline into a frame on three sides. It works best on the classic moderate angle, where fringe and points stay in balance.
 
 Be honest about the double upkeep. The fringe needs its own trims on its own schedule — if it grows shaggy while the perimeter stays crisp, the cut looks unfinished rather than relaxed. Two crisp lines or none.
@@ -71,12 +77,16 @@ Moving the part to the side redistributes the angle: the heavy side sweeps acros
 It is also a useful styling lever: a deep side part adds lift at the root on the heavy side, which fine hair benefits from.
 ## 8. A-Line Bob for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-10.webp" alt="Woman with a-line bob for fine hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair and a one-length perimeter are natural allies: with no layers removing weight, every strand contributes to the line, and the ends look as thick as the hair allows. The angle then adds the shape fine hair struggles to hold with layering. Our guide to [bob haircuts for fine hair](/hairstyles/bangs-bobs/bob-haircuts-for-fine-hair/) covers the wider fine-hair bob family.
 
 Keep the angle moderate and the front at or above chin length. Longer front points on fine hair separate and string out at the ends, which breaks the clean edge the cut exists for.
 
 ## 9. A-Line Bob for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-11.webp" alt="Woman with a-line bob for thick hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair gives the A-line its fullest silhouette — the perimeter is dense, the angle unmistakable. The risk is the opposite of fine hair's: too much weight at the front points makes them hang heavy, and the back can bulk out where it curves over the nape.
 
 The fix is invisible work, not visible layers: a stylist can remove weight from underneath the surface while leaving the perimeter untouched. Ask for the line to stay one-length and the weight to come out from beneath.
@@ -91,6 +101,8 @@ Spring changes it day to day. Humidity, shrinkage and how the curls were dried a
 
 ## 11. Wavy A-Line Bob
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-12.webp" alt="Woman with wavy a-line bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Loose waves sit between the straight and curly versions: the angle still reads, because the hair falls in one general direction, but the line is relaxed rather than ruled.
 
 Style it by enhancing the wave everywhere except the last inch. Keeping the very ends straighter preserves a hint of the perimeter, while bending the ends into the wave makes the angle disappear entirely.
@@ -103,6 +115,8 @@ Colour can be made to follow the cut: balayage placed to lighten gradually towar
 Keep the lightness concentrated at the front and low on the head. Bright pieces at the short back fight the design — they pull attention to the highest, shortest point of a cut meant to lead forward and down.
 ## 13. Chin-Length A-Line Bob
 
+
+<figure class="article-image"><img src="/images/articles/a-line-bob/a-line-bob-13.webp" alt="Woman with chin-length a-line bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The shortest version keeps the front points right at the chin and the back just below the nape — a compact angle, closer to the subtle end of the scale (the [French bob](/hairstyles/bangs-bobs/french-bob-comeback/) is its blunt, even cousin).
 
 Short lengths show the angle honestly and grow out kindly, and chin-length points are the most flattering frame for a defined jaw. What you give up is versatility: there is not enough length to tie back, and the style lives or dies on the perimeter being kept tidy.

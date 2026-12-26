@@ -68,36 +68,48 @@ This suits almost everyone, which is why stylists recommend it as a first "real"
 
 ## 7. Textured Crop
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thick-hair/hairstyles-for-thick-hair-07.webp" alt="Short textured crop with choppy point-cut ends in thick dark hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The textured crop takes thick hair short and choppy, with point-cut ends that break up the density so the hair lies in separated pieces instead of one solid cap. It turns thickness into an asset: the texture reads as intentional volume rather than bulk.
 
 It works best on straight to wavy hair and suits a low-fuss routine: a pea-sized amount of matte paste through dry hair, drying done in under ten minutes, and a salon visit every four to six weeks.
 
 ## 8. V-Cut Long Style
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thick-hair/hairstyles-for-thick-hair-08.webp" alt="Long thick hair with a V-cut shape tapering to a point at the center back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The V-cut keeps maximum length at the center back while the sides graduate shorter, forming a soft V at the ends. For thick hair this shape is clever: the graduated sides remove a surprising amount of weight and stop the front from overwhelming your face, while the center keeps the dramatic length you grew.
 
 Choose it if your hair is long, mostly one length now, and you want change without losing inches. It looks best on straight to loosely wavy textures where the V reads clearly. Drying is still a commitment at this length, around 30 minutes, but the lighter sides dry faster than a blunt long cut.
 
 ## 9. Wolf Cut for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thick-hair/hairstyles-for-thick-hair-09.webp" alt="Wolf cut for thick wavy hair with shaggy crown layers and thinner ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The wolf cut pairs shaggy, heavily layered volume on top with longer, thinner ends, and thick hair gives it the raw material it needs. Where fine hair can make a wolf cut look stringy, density keeps the crown full and the layers defined. Debulking through the mid-lengths is essential so the contrast looks deliberate rather than top-heavy.
 
 This is the pick for wavy and curly thick hair and anyone drawn to a lived-in finish. It air-dries well with a leave-in and a scrunch, though thick roots may need a few minutes with a diffuser.
 
 ## 10. Curtain-Bang Layered Style
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thick-hair/hairstyles-for-thick-hair-10.webp" alt="Curtain bangs blending into long layers in thick honey brown hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curtain bangs change how thick hair frames the face without changing the overall length. Splitting the fringe at the center removes weight from the front, opens up the face, and blends into long layers that carry the debulking down through the lengths. It also grows out more forgivingly than a full fringe.
 
 It suits thick hair at medium to long lengths and works across straight, wavy, and curly textures, since the bangs are cut to your natural fall. The only upkeep is the bangs: a two-minute restyle in the morning, plus a fringe trim between appointments.
 
 ## 11. One-Length Midi with Interior Layers
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thick-hair/hairstyles-for-thick-hair-11.webp" alt="One-length collarbone midi cut with a clean sleek silhouette on thick hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 If you love the look of one-length hair but hate how it behaves on a thick head, interior layers are the compromise. The outer silhouette stays clean and unlayered, while hidden layers inside remove bulk and create movement you can feel more than see. The midi length, around the collarbone, keeps the ends from getting unmanageably heavy.
 
 This is a particularly good option for women whose hair has become coarser with age and who want a sleek finish that still moves; our guide to [hairstyles for women over 40](/hairstyles/haircuts/hairstyles-for-women-over-40/) covers more cuts chosen with changing texture in mind. Drying takes about 20 minutes, and grow-out is gentle for ten weeks or more.
 
 ## 12. Wavy Shoulder Cut
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thick-hair/hairstyles-for-thick-hair-12.webp" alt="Shoulder-length wavy cut with separated waves and textured ends in thick hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A shoulder-length cut shaped for waves gives thick hair room to form its pattern without the weight dragging it straight or the bulk pushing it outward. Layers are placed to encourage the wave, usually starting around the cheekbones, and the ends are textured so each wave separates instead of merging into one wide mass.
 
 Pick this if your thick hair is naturally wavy and you want to wear it that way most days. It is refreshingly quick: diffuse for ten minutes or air-dry entirely with a leave-in conditioner. Avoid it if you straighten daily, since wave-shaped layering can look uneven when forced flat.

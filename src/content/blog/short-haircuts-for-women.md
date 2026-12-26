@@ -37,6 +37,8 @@ Below are 21 short haircuts for women, ranging from soft Pixies and Bixies to Bo
 
 ## 1. Soft Pixie Cut
 
+
+<figure class="article-image"><img src="/images/articles/short-haircuts-for-women/short-haircuts-for-women-01.webp" alt="Woman with a soft pixie cut and feathered fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A soft Pixie is one of the most feminine ways to go very short. Instead of sharp sides and a heavily cropped top, this version keeps slightly more length through the crown and fringe. The result feels light and modern without looking severe.
 
 It suits almost every face shape because the fringe does the adjusting: sweep it diagonally to soften a square jaw, keep a little height at the crown on a round face, or wear it flatter and sleeker on an oval face. Fine to medium hair gets the most from it — the short length removes the weight that drags fine hair flat — while very thick hair needs the nape and sides taken closer so the soft top does not sit on a bulky base. Daily styling is genuinely minimal: work a pea-sized amount of styling cream through with your fingertips and push the fringe into place. The trade-off is trims every 4–5 weeks, because once the sides grow past the ears the softness turns scruffy. Ask your stylist to keep the edges feathered rather than clipper-sharp, and to leave the top long enough to change direction — that flexibility is the whole point of the soft version.
@@ -180,18 +182,24 @@ Straight hair shows the architecture of a short cut very clearly. A clean perime
 
 ## 19. Short Wavy Hairstyle
 
+
+<figure class="article-image"><img src="/images/articles/short-haircuts-for-women/short-haircuts-for-women-02.webp" alt="Woman with a short jaw-length wavy hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A short haircut does not need to be perfectly smooth. Natural wave can create enough movement that the cut feels styled even with minimal effort. A little irregularity often makes the result look more modern.
 
 This is the lowest-effort category on the list for naturally wavy hair: scrunch in a light mousse or sea-salt spray on damp hair, air-dry, and the cut does the rest. The key request at the salon is for the ends to be cut on the wave's natural bend rather than razor-straight — a blunt wet line on wavy hair dries unevenly and looks accidental rather than relaxed. Keep the layers long through the front so the wave has room to form an S-shape; layers that are too short turn wave into frizz. If your wave only appears at longer lengths, this style will read as straight with texture instead, which is a fine result but a different one — worth an honest conversation with your stylist before committing.
 
 ## 20. Short Haircut for Women Over 50
 
+
+<figure class="article-image"><img src="/images/articles/short-haircuts-for-women/short-haircuts-for-women-03.webp" alt="Woman over 50 with a short layered pixie-bob and silver streaks" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Short hair can be particularly versatile over 50 because the shape can be adjusted around changing texture or density. Soft Pixies, Bixies and Bobs all work well. Longer front pieces can add movement while keeping daily styling manageable.
 
 Two adjustments matter most. First, as hair becomes finer, the perimeter does the work: a soft but unbroken edge makes the hair look denser than any amount of layering will. Second, coarser grey strands behave more wirily, so cuts that rely on the hair lying flat (a severe sleek Bob) fight the texture, while cuts with movement (soft Pixie, textured Bixie) work with it. If you wear glasses, mention them at the appointment — fringe and side lengths should be cut to clear the frames rather than compete with them. Styling effort stays low for all three shapes: five minutes with a dryer and your fingers for the Pixie and Bixie, a little longer if you like the Bob blow-dried smooth.
 
 ## 21. Undone Textured Short Cut
 
+
+<figure class="article-image"><img src="/images/articles/short-haircuts-for-women/short-haircuts-for-women-04.webp" alt="Woman with an undone textured short crop with piecey strands" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 An undone cut works best when the haircut itself provides enough structure. A few separated pieces, slight volume and subtle flyaways make the hairstyle feel relaxed rather than unfinished.
 
 The difference between undone and unkempt is the perimeter: the nape and outline stay clean and deliberate while the interior is piecey and broken up. Ask for point-cutting and internal texture rather than razored ends everywhere, which can shred fine hair and make thick hair frizz. At home, this is a matte-product cut — a fingertip of texturising paste warmed between the palms and raked through dry hair, pinching a few ends into points. It suits wavy and straight hair equally, and it is unusually forgiving between trims because the shape is irregular on purpose; 6–8 weeks is realistic. It is less successful on very curly hair, where the same texture work tends to read as frizz rather than separation.

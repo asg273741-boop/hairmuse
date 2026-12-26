@@ -58,26 +58,38 @@ On a light brown base, caramel highlights work at close range: pieces lifted onl
 
 ## 7. Caramel Highlights on Curly Hair
 
+
+<figure class="article-image"><img src="/images/articles/caramel-highlights/caramel-highlights-07.webp" alt="Woman with caramel highlights on curly hair hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curly hair changes where highlights should land: a strand that sits at cheek level in the chair may spring up to the temple once dry, so a good colourist places caramel pieces by reading the curl pattern, often working on dry or partially dried hair. The payoff is definition — caramel on the outer curve of each curl catches the light and makes the pattern read in three dimensions. Keep the lift modest and the tone warm; over-lightened curls lose their shape and their shine, and caramel's warmth disguises a multitude of sins that ash would expose.
 
 ## 8. Caramel Highlights on a Bob
 
+
+<figure class="article-image"><img src="/images/articles/caramel-highlights/caramel-highlights-08.webp" alt="Woman with caramel highlights on a bob hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Short hair concentrates highlights: with less length to spread across, fewer pieces placed deliberately at the parting, the front and the surface layers do all the work. On a bob, caramel highlights add the movement and texture that one-length cuts can lack, breaking up the silhouette so the hair looks thicker. A chin-length or layered bob takes them best; on a very blunt bob, keep the pieces fine and close to your base tone so the lines of the cut stay clean. Refresh timing follows the cut — most bob wearers rebook both together every eight weeks or so.
 
 ## 9. Golden Caramel Highlights
 
+
+<figure class="article-image"><img src="/images/articles/caramel-highlights/caramel-highlights-09.webp" alt="Woman with golden caramel highlights hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The brightest branch of the caramel family: the tone pushed toward gold, so the highlights read sunlit and almost blonde-adjacent at the ends of each strand. Golden caramel needs a slightly higher lift than classic caramel to stay clean rather than orange, which makes it easiest on medium and light brown bases. It flatters warm skin tones beautifully and brings real light to the face — but it is the version where fading shows first, because as the gold toner washes out the underlying warmth reads brassier. Budget for the gloss appointments in the upkeep section below.
 
 ## 10. Copper Caramel Highlights
 
+
+<figure class="article-image"><img src="/images/articles/caramel-highlights/caramel-highlights-10.webp" alt="Woman with copper caramel highlights hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Caramel with the red dial turned up: auburn-leaning ribbons that sit between caramel and true copper. This is the richest, most autumnal version on the page, and it is exceptionally kind to dark bases, because black and dark brown hair lifts through copper stages anyway — the colourist is steering the natural lift rather than correcting it. Copper tones fade faster than any other family here, washing toward a softer ginger over the weeks, so colour-depositing conditioner between appointments genuinely earns its place. On cool skin it can clash; on warm and olive skin it is often the most striking choice of all twelve.
 
 ## 11. Caramel Highlights for Warm Skin Tones
 
+
+<figure class="article-image"><img src="/images/articles/caramel-highlights/caramel-highlights-11.webp" alt="Woman with caramel highlights for warm skin tones hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 If gold jewellery flatters you and your veins look greenish, your skin is warm-toned — and caramel was practically invented for you. The classic and golden versions (styles 1 and 9) echo the warmth already in your complexion, making skin look healthier and eyes brighter. Lean into the gold: honey-caramel and copper caramel both harmonise, and there is very little in the caramel family that will fight you. Your one caution is going too deep and toffee-dark, which can flatten the brightness that makes the colour work.
 
 ## 12. Caramel Highlights for Olive Skin Tones
 
+
+<figure class="article-image"><img src="/images/articles/caramel-highlights/caramel-highlights-12.webp" alt="Woman with caramel highlights for olive skin tones hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Olive skin has a greenish undertone that warm colour can either flatter or fight, and the deciding factor is depth. Medium and deeper caramels — classic, copper and toffee-leaning versions — sit beautifully against olive skin, adding warmth without pulling the complexion yellow. The trap is the palest golden caramel: lifted too light and too yellow, it can make olive skin look sallow. Ask your colourist to keep the pieces rich rather than bright, and to place the lightest strands slightly away from the face if your skin is distinctly olive.
 
 ---

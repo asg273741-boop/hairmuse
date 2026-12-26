@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../consts';
+---
+<BaseLayout title="Privacy Policy" description="How HairMuse collects, uses and protects information, including analytics, cookies and Google AdSense advertising.">
+  <section class="wrap"><div class="page-head"><span class="kicker">Privacy</span><h1>Privacy Policy</h1><p class="lede">Last updated: December 26, 2026. This policy explains what information HairMuse collects when you visit hairmusedaily.com and the choices you have.</p></div>
+  <div class="prose">
+    <h2>Information we collect</h2>
+    <p>We do not require an account to read HairMuse. If you email us, we receive your email address and the contents of your message. Our hosting and analytics providers may process technical information such as your IP address, browser and device type, pages visited, referring page, approximate location and the time of your visit.</p>
+    <h2>Analytics</h2>
+    <p>We use Google Analytics 4 to understand which guides readers use and where the site needs improvement. Google Analytics uses cookies and similar identifiers to measure visits and page views. We use reports in aggregate and do not use analytics to identify individual readers.</p>
+    <h2>Advertising and Google AdSense</h2>
+    <p>HairMuse displays advertising from Google AdSense and may work with other advertising partners. Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites. Google uses advertising cookies to enable Google and its partners to serve ads based on your visits to HairMuse and other sites on the internet.</p>
+    <p>You may opt out of personalized advertising by visiting <a href="https://www.google.com/settings/ads" target="_blank" rel="noopener noreferrer">Google Ads Settings</a>. You can also learn about opting out of some third-party vendors' use of cookies for personalized advertising at <a href="https://www.aboutads.info/choices/" target="_blank" rel="noopener noreferrer">aboutads.info</a>. Where consent is required, we will ask for it through a consent message before using cookies for personalized advertising, and you can change that choice through the consent controls shown on the site.</p>
+    <h2>Cookies</h2>
+    <p>Cookies help the site function, remember choices, measure traffic and deliver and measure advertising. You can block or delete cookies in your browser settings. Some features and ad choices may not work as intended if cookies are disabled.</p>
+    <h2>How we use information</h2>
+    <ul><li>To operate, secure and improve HairMuse.</li><li>To measure readership and guide performance.</li><li>To display, limit and measure advertising.</li><li>To answer messages, corrections and rights requests.</li></ul>
+    <p>We do not sell personal information. We share information only with service providers that help us run the site, such as hosting, analytics and advertising providers, or where disclosure is required by law.</p>
+    <h2>External links</h2>
+    <p>HairMuse links to other websites, including Pinterest. We are not responsible for the privacy practices of external sites. Please read their policies before sharing personal information.</p>
+    <h2>Children</h2>
+    <p>HairMuse is intended for a general adult audience and is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has sent us personal information, contact us and we will delete it.</p>
+    <h2>Your rights</h2>
+    <p>Depending on where you live, you may have rights to access, correct, delete or restrict the use of your personal information, to object to certain processing, and to withdraw consent where processing is based on consent. To make a request, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with the subject line "Privacy request". We may need to verify your identity before acting.</p>
+    <h2>Data retention and security</h2>
+    <p>We keep emails only as long as needed to respond and maintain a reasonable record. Analytics and advertising data are retained according to the settings and policies of those providers. We use reasonable administrative and technical measures to protect information, but no internet transmission is completely secure.</p>
+    <h2>Changes and contact</h2>
+    <p>We may update this policy when our practices or legal obligations change. The updated date at the top will change when we do. Questions about this policy can be sent to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </div></section>
+</BaseLayout>

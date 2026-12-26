@@ -35,6 +35,8 @@ This version asks the most of your hair: lengths need to be healthy and dense en
 
 ## 3. Hime with Blunt Micro Fringe
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-07.webp" alt="Hime cut with a blunt micro fringe above the brows and cheek-level sidelocks" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Here the classic silhouette stays, but the fringe shrinks to a [micro bangs](/hairstyles/bangs-bobs/micro-bangs/) length — an inch or two above the brows. The shorter fringe sharpens the whole cut and throws the focus onto the eyes and the level line of the sidelocks.
 
 It is also the least forgiving fringe here: it shows regrowth quickly, sits badly on a strong cowlick, and cannot be pinned away. Choose it only if short fringes already suit you, and budget for trims every couple of weeks.
@@ -49,12 +51,16 @@ It is also the easiest hime to grow out of. Keep the ends blunt rather than text
 
 ## 5. Layered Soft Hime
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-08.webp" alt="Layered soft hime with point-cut sidelocks and feathered layered ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 In the soft version, the sidelocks are lightly point-cut instead of left dead blunt, and a few gentle layers run through the ends of the lengths. The three elements are still visible, but the feathered edges move more and read less severe.
 
 This is the version most Western salons will suggest first, and it suits anyone who likes the shape but works in a conservative setting. The trade-off is definition: soften it too far and it becomes a layered cut with bangs, so keep the sidelock line recognisable.
 
 ## 6. Hime with Curtain Bangs
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-09.webp" alt="Hime cut with center-parted curtain bangs blending into blunt sidelocks" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Swapping the straight fringe for curtain bangs changes the mood completely. Parted in the centre and sweeping out to the cheekbones, they blend into the sidelocks so the face frame flows instead of stopping at a hard line — our [curtain bangs guide](/hairstyles/bangs-bobs/curtain-bangs-guide/) covers lengths and styling in detail.
 
 Strictly speaking this is a hime-inspired hybrid rather than a true hime cut, since the straight fringe is a defining element. But it is the version fringe-shy readers will actually wear, and it grows out gracefully, with no blunt fringe line to maintain.
@@ -68,18 +74,24 @@ Be honest about the upkeep first: naturally wavy hair means straightening the si
 
 ## 8. Hime with Wispy Fringe
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-10.webp" alt="Hime cut with a see-through wispy fringe and blunt cheek-level sidelocks" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A wispy, see-through fringe lightens the front of the cut: feathered ends, a little skin showing through, and the sidelocks left blunt so the signature line survives. It is the gentlest fringe option here, and the kindest to fine hair, which can look sparse in a thick blunt fringe.
 
 It is also low-commitment — it softens into face-framing pieces within weeks if you change your mind. Ask for the centre kept slightly longer than the edges so it does not separate into two curtains by midday.
 
 ## 9. Chin-Length Sidelocks
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-11.webp" alt="Hime cut with longer blunt sidelocks ending level with the chin" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This variant changes the proportions rather than the elements: the sidelocks are cut longer, level with the chin instead of the cheekbone, so the step down to the lengths is smaller and the whole cut reads calmer.
 
 It is a good adjustment for round or full faces, where cheek-level sidelocks land at the widest point and emphasise it; chin-level sidelocks draw the eye downward instead. In reverse, cheek-level sidelocks add width where a long, narrow face wants it.
 
 ## 10. Hime with Undercut Sidelocks
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-12.webp" alt="Hime cut with a shaved undercut revealed beneath a clipped-back sidelock" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Here the sidelocks are undercut or shaved underneath, so the blunt hime-soku line sits over a much thinner underlayer. With the hair down it looks like a classic hime; the shaved section shows only when the sidelocks are tucked or clipped back.
 
 The practical benefit is comfort: thick hair loses the hot, heavy panel in front of the ears, and the sidelocks lie flatter. The cost is upkeep — the undercut needs re-clippering every few weeks, and growing it out means a stretch of uneven sidelocks.
@@ -101,6 +113,8 @@ The fringe is the decision point: a full blunt fringe can look thin on fine hair
 
 ## 13. Hime with C-Curl Ends
 
+
+<figure class="article-image"><img src="/images/articles/hime-cut/hime-cut-13.webp" alt="Hime cut with soft inward C-curl ends on the lengths and sidelocks" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 In this modern Korean-influenced version, the ends of the lengths — and sometimes the tips of the sidelocks — are styled into a soft inward C-curve instead of left dead straight. The three elements stay intact, but the finish is polished and bouncy rather than severe.
 
 It is a styling choice more than a different cut, so it sits on top of the classic, bob or soft versions: a large-barrel tong or a round-brush blow-dry creates the curve in minutes, and on naturally straight hair it drops out by evening — an easy way to test a softer mood without changing the cut.

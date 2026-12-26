@@ -1,0 +1,15 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../consts';
+---
+<BaseLayout title="Disclaimer" description="Important limits on HairMuse hairstyle, hair color and hair care information.">
+  <section class="wrap"><div class="page-head"><span class="kicker">Disclaimer</span><h1>Disclaimer</h1><p class="lede">Last updated: December 26, 2026.</p></div>
+  <div class="prose">
+    <h2>General information only</h2><p>HairMuse helps readers compare hairstyles, understand common salon terms and prepare questions for a stylist. Our guides do not replace advice from a licensed hairstylist, colorist, dermatologist or medical professional who can assess your hair and scalp in person.</p>
+    <h2>Hair health and chemical services</h2><p>Bleach, permanent color, relaxers, perms, heat tools and tight styles can cause breakage, burns or irritation when used incorrectly. Follow product instructions, perform patch and strand tests where directed, and stop use if you feel pain, burning or unusual shedding. Contact a qualified professional or medical provider for scalp or health concerns.</p>
+    <h2>Images and expected results</h2><p>Cover and inline images on HairMuse are generally AI-generated illustrations, not before-and-after photographs and not proof that a result can be achieved on every hair type. Lighting, editing, hair history, density, texture, length and styling skill all affect the final result.</p>
+    <h2>No guaranteed outcome</h2><p>We do not promise that a cut, color, product or routine will suit you or produce a particular result. Maintenance needs and costs vary by salon, location and hair condition.</p>
+    <h2>External content and advertising</h2><p>External links and advertisements lead to third-party content that HairMuse does not control. We do not endorse every claim made by advertisers or linked sites.</p>
+    <h2>Corrections</h2><p>If you find an error, an unsafe instruction or an image-rights issue, email <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with the page address. We review correction requests under our <a href="/editorial-policy/">Editorial Policy</a>.</p>
+  </div></section>
+</BaseLayout>

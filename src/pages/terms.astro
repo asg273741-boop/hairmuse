@@ -1,0 +1,17 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { SITE } from '../consts';
+---
+<BaseLayout title="Terms of Use" description="The terms that apply when you read and use HairMuse hairstyle guides and images.">
+  <section class="wrap"><div class="page-head"><span class="kicker">Terms</span><h1>Terms of Use</h1><p class="lede">Last updated: December 26, 2026. By using HairMuse, you agree to these terms.</p></div>
+  <div class="prose">
+    <h2>What HairMuse is</h2><p>HairMuse publishes hairstyle ideas, haircut inspiration, styling steps and general hair care information for education and inspiration. Content is general information only. It is not personal salon, medical, dermatology or health advice.</p>
+    <h2>Using our content</h2><p>You may read HairMuse, save links and share links to our pages for personal, non-commercial use. You may quote a short excerpt with clear credit and a link to the original page.</p><p>You may not copy full articles, republish our guides, scrape the site in bulk, reuse our images as your own, sell our content or present HairMuse material as your own work without written permission.</p>
+    <h2>Images</h2><p>Unless a page states otherwise, HairMuse cover and inline images are original AI-generated illustrations created for this site. They illustrate a hairstyle or shade and are not photographs of a tutorial being performed. Results vary with hair texture, density, length, condition, tools and technique.</p>
+    <h2>Your decisions</h2><p>Haircuts, bleach, dye, heat styling and chemical services can damage hair or irritate skin. Test products as directed, follow manufacturer instructions and speak with a qualified stylist or colorist before a major change. Seek medical care for scalp pain, sores, sudden shedding, allergic reactions or other health concerns.</p>
+    <h2>Advertising and external links</h2><p>HairMuse may display third-party advertising, including Google AdSense. Advertisers and external websites are responsible for their own products, claims and policies. A link or advertisement is not an endorsement. See our <a href="/privacy-policy/">Privacy Policy</a> for information about advertising cookies and choices.</p>
+    <h2>Accuracy and availability</h2><p>We work to keep guides clear and current, but trends, product formulas and salon terminology change. We do not guarantee that every page is complete, current or suitable for your hair. We may update, move or remove content at any time. Corrections are welcome through our <a href="/contact/">Contact page</a> and are handled under our <a href="/editorial-policy/">Editorial Policy</a>.</p>
+    <h2>Limitation of liability</h2><p>To the fullest extent allowed by law, HairMuse and its contributors are not liable for loss or damage arising from reliance on general information on this site or from use of external websites. Nothing in these terms limits liability that cannot legally be limited.</p>
+    <h2>Changes and contact</h2><p>We may revise these terms and will update the date above when we do. Questions can be sent to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  </div></section>
+</BaseLayout>

@@ -68,36 +68,48 @@ Chestnut flatters warm, golden and peachy skin tones and is a classic partner fo
 
 ## 7. Dark Brown Hair Color with Light Brown Highlights
 
+
+<figure class="article-image"><img src="/images/articles/dark-brown-hair-color/dark-brown-hair-color-07.webp" alt="Woman with dark brown hair color with light brown highlights hair color, long hair in a vertical salon portrait" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The most searched variation in this family pairs a dark brown base with light brown highlights, usually two to three levels lighter, woven through the mid-lengths and around the face. The contrast adds movement without changing your brunette identity.
 
 Because the highlight tone can be placed warm or cool deliberately, this look adapts to almost any skin tone, and the face-framing pieces flatter every eye color. It is firmly a salon service, as placement makes or breaks it and box highlight kits rarely blend as softly. Upkeep is moderate: the base stays low-maintenance, but highlights need toning every couple of months.
 
 ## 8. Balayage on Dark Brown
 
+
+<figure class="article-image"><img src="/images/articles/dark-brown-hair-color/dark-brown-hair-color-08.webp" alt="Woman with balayage on dark brown hair color, long hair in a vertical salon portrait" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Balayage paints lighter pieces freehand through a dark brown base, concentrating brightness toward the ends. The effect is a gradual melt rather than stripes, and it grows out softly enough that many clients stretch appointments to three or four months.
 
 The painted pieces can lean caramel, ash or neutral beige, so your colorist can tune the result to your undertone; it suits all skin tones for that reason. Balayage is a professional technique, not a realistic box-dye project. Upkeep is the lowest of any lightened look here, usually just gloss appointments between full services.
 
 ## 9. Dark Brown Ombre
 
+
+<figure class="article-image"><img src="/images/articles/dark-brown-hair-color/dark-brown-hair-color-09.webp" alt="Woman with dark brown ombre hair color, long hair in a vertical salon portrait" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Ombre keeps the roots deep and transitions to a visibly lighter brown by the ends, the shift happening around the chin or below.
 
 It works across skin tones because the dark root shade stays close to your face, where undertone matching matters most. A salon creates the smoothest blend; harsh lines are the main DIY risk, and dry ends will need extra conditioning. Upkeep is low at the roots, but the lightened ends need moisture and occasional toning to avoid brassiness.
 
 ## 10. Glossy One-Process Dark Brown
 
+
+<figure class="article-image"><img src="/images/articles/dark-brown-hair-color/dark-brown-hair-color-10.webp" alt="Woman with glossy one-process dark brown hair color, long hair in a vertical salon portrait" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This is the classic single shade applied root to tip, finished with a tinted gloss for mirror shine. No highlights, no gradient, just uniform, saturated color.
 
 A one-process shade can be mixed warm, neutral or cool, so it suits every skin tone once the undertone is chosen well, and uniform depth makes light eyes stand out. It is also the most achievable at home: a good demi-permanent box color delivers it on most bases. The trade-off is flatness on very fine hair, which can look thinner without dimension. Upkeep is simple: a root touch-up every four to six weeks and gloss as needed.
 
 ## 11. Dark Brown with Caramel Dimension
 
+
+<figure class="article-image"><img src="/images/articles/dark-brown-hair-color/dark-brown-hair-color-11.webp" alt="Woman with dark brown with caramel dimension hair color, long hair in a vertical salon portrait" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Here the dark brown base gets ribbons of caramel through it, warmer and more golden than the light brown highlights in shade seven. The result is rich and sun-warmed, especially pretty on wavy and curly textures.
 
 Caramel dimension flatters warm and neutral skin and brings out amber and hazel eyes; cool-toned readers should keep the caramel pieces away from the immediate face frame. For the full treatment, see our guide to [caramel highlights](/hairstyles/hair-color/caramel-highlights/), which covers this technique in depth. Upkeep is moderate, with gloss appointments to keep the caramel from fading pale.
 
 ## 12. Cool Smoky Brown
 
+
+<figure class="article-image"><img src="/images/articles/dark-brown-hair-color/dark-brown-hair-color-12.webp" alt="Woman with cool smoky brown hair color, long hair in a vertical salon portrait" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Smoky brown is dark ash brown's moodier sibling: a muted, mushroom-leaning shade with grey undertones that looks almost taupe in flat light. It is understated and editorial, very different from warm glossy brunettes.
 
 It belongs on cool and neutral skin, where it looks sophisticated rather than draining, and pairs well with grey, blue and deep brown eyes; warm complexions usually find it washes them out. The mushroom tone almost always requires a salon, since hair often needs pre-lightening and careful toning. Upkeep is the highest in this guide; smoky tones fade quickly.

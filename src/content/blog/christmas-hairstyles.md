@@ -111,6 +111,8 @@ A few strands of fine tinsel tied or clipped in at the roots catch the light eve
 
 ### 14. Pearl Clips on a Sleek Side Sweep
 
+
+<figure class="article-image"><img src="/images/articles/christmas-hairstyles/christmas-hairstyles-14.webp" alt="Woman with pearl clips stacked on a sleek side-swept hairstyle for Christmas" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Smooth the hair flat on one side of a deep parting and stack two or three pearl or crystal clips along the tucked section. It works on any length from a bob upwards, on straight hair or smoothed waves, in less time than finding your keys. The answer for short notice and short hair alike — a Christmas lunch or an unplanned photograph.
 
 ## Taking the Same Looks into New Year's Eve

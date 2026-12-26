@@ -3,59 +3,23 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { NAV_CATEGORIES, SITE } from '../consts';
 import { categoryPath } from '../utils';
 ---
-
-<BaseLayout
-  title="About"
-  description="Learn about HairMuse, a hairstyle journal with practical guides for braids, updos, waves, bangs and everyday styling."
->
+<BaseLayout title="About" description="Learn about HairMuse, an editorial hairstyle journal with practical guides, clear image disclosure and published editorial standards.">
   <section class="wrap">
-    <div class="page-head">
-      <span class="kicker">About HairMuse</span>
-      <h1>Good hair ideas, <em style="color:var(--accent)">clear steps</em></h1>
-      <p class="lede">
-        HairMuse is a place to explore hairstyles and learn the techniques behind them.
-      </p>
-    </div>
-
+    <div class="page-head"><span class="kicker">About HairMuse</span><h1>Good hair ideas, <em style="color:var(--accent)">clear steps</em></h1><p class="lede">HairMuse helps you compare hairstyles, understand what each one asks of your hair, and walk into a salon or start styling at home with better questions.</p></div>
     <div class="prose">
-      <p>
-        We publish guides for specific looks, from a simple braid to a polished
-        updo. Each guide explains the tools, the order of the steps and the
-        adjustments that may help with different hair lengths or textures.
-      </p>
-
-      <h2>What you&rsquo;ll find</h2>
-      <ul>
-        {
-          NAV_CATEGORIES.map((c) => (
-            <li>
-              <a href={categoryPath(c)}>{c}</a> — guides and styling ideas
-              focused on this category.
-            </li>
-          ))
-        }
-      </ul>
-
+      <h2>What we publish</h2>
+      <p>We publish guides for specific looks, from a simple braid to a polished updo and from a first fringe to a full color change. A useful guide should explain the shape, the tools, the order of the steps, who the style may suit, how much upkeep it needs and how it grows out.</p>
+      <ul>{NAV_CATEGORIES.map((c) => (<li><a href={categoryPath(c)}>{c}</a>: guides and styling ideas focused on this category.</li>))}</ul>
+      <h2>How we work</h2>
+      <p>Guides are published under the HairMuse editorial name. We research salon terminology, common reader questions, hair-type differences and maintenance needs, then write in plain language. We do not invent named experts, salon experience or product testing. If an expert contributor or reviewer is added to a guide in future, their name and role will be stated clearly.</p>
+      <p>Our full standards for research, corrections, photo rights, advertising and updates are in the <a href="/editorial-policy/">Editorial Policy</a>.</p>
       <h2>About the images</h2>
-      <p>
-        Cover images are original AI-generated illustrations created for
-        HairMuse. They show the hairstyle discussed in an article, but they are
-        not photographs of the tutorial steps. Your result will depend on your
-        hair, tools and technique.
-      </p>
-
+      <p>Unless a page states otherwise, cover and inline images are original AI-generated illustrations created for HairMuse. They show the hairstyle, length, texture or shade discussed in the article. They are not photographs of tutorial steps, editors or clients. Your result will depend on your hair, tools and technique, so use the images as references to discuss with a stylist.</p>
+      <h2>What HairMuse is not</h2>
+      <p>HairMuse is not a salon and does not provide personal medical, dermatology or chemical-service advice. Hair loss, scalp irritation, pain, allergic reactions and sudden shedding need a qualified medical professional. Major cuts and color changes deserve an in-person consultation. See our <a href="/disclaimer/">Disclaimer</a>.</p>
       <h2>Get in touch</h2>
-      <p>
-        Find us on <a href={SITE.pinterest} target="_blank" rel="noopener noreferrer">Pinterest</a>
-        at {SITE.pinterestHandle}, or email
-        <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with questions and feedback.
-      </p>
+      <p>Send corrections, topic ideas, privacy questions or image-rights requests through the <a href="/contact/">Contact page</a>. Find us on <a href={SITE.pinterest} target="_blank" rel="noopener noreferrer">Pinterest</a> at {SITE.pinterestHandle}, or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
     </div>
-
-    <div class="cta-band">
-      <h2>Explore the guides</h2>
-      <p>Start with a look you like, then follow the steps at your own pace.</p>
-      <a class="btn" href="/hairstyles/">Browse all posts</a>
-    </div>
+    <div class="cta-band"><h2>Explore the guides</h2><p>Start with a look you like, then follow the steps at your own pace.</p><a class="btn" href="/hairstyles/">Browse the blog</a></div>
   </section>
 </BaseLayout>

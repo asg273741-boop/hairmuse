@@ -68,36 +68,48 @@ Ask for a spiky textured crown with the front left longer and cut to fall to you
 
 ## 7. Curly Spiky Pixie
 
+
+<figure class="article-image"><img src="/images/articles/spiky-pixie-cuts/spiky-pixie-cuts-07.webp" alt="Curly spiky pixie cut with defined curls styled upward and tapered sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curls spike naturally. Cut close at the sides with enough length on top for a curl to form, each curl springs up into its own soft point, giving you texture no product can fake. It is joyful, low-effort hair that looks deliberate from every angle.
 
 Ask for a dry cut from a stylist who works with curls, and be clear that you want the top to stand up rather than lie in a rounded cap. [Curly pixie cuts](/hairstyles/bangs-bobs/curly-pixie-cuts/) has more curl-specific shapes to show them. Style with curl cream scrunched into damp hair, diffuse or air-dry, then pinch a few curls with a touch of paste once dry.
 
 ## 8. Salt-and-Pepper Spiky Pixie
 
+
+<figure class="article-image"><img src="/images/articles/spiky-pixie-cuts/spiky-pixie-cuts-08.webp" alt="Salt-and-pepper spiky pixie cut with textured upward spikes" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The mix of dark and silver strands gives spiky texture natural dimension — every point catches light differently, so the cut looks deliberate and modern rather than like grey hair that simply got cut short. It is one of the most striking ways to grow out color.
 
 Ask for a classic spiky shape with a tapered nape, and talk about whether you want to blend the transition with a few lowlights while the grey comes through. Style with a matte paste and, if the silver looks dull, a purple shampoo every week or two.
 
 ## 9. Asymmetrical Spiky Pixie
 
+
+<figure class="article-image"><img src="/images/articles/spiky-pixie-cuts/spiky-pixie-cuts-09.webp" alt="Asymmetrical spiky pixie cut with one cropped side and a longer spiky fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 One side cropped close, the other left longer and spiked across — asymmetry turns a spiky pixie into a proper statement. The longer side creates a diagonal that flatters round faces and draws the eye upward, while the short side keeps the silhouette clean.
 
 Ask your stylist to map the asymmetry before cutting: which side stays long, how short the other side goes, and where the top spikes point. This is a cut where a photo saves arguments. Styling is paste raked toward the long side, then pinched into points; if the long side starts to droop as it grows, that is your cue for a trim, usually around week four.
 
 ## 10. Spiky Pixie With Tapered Nape
 
+
+<figure class="article-image"><img src="/images/articles/spiky-pixie-cuts/spiky-pixie-cuts-10.webp" alt="Spiky pixie cut from behind showing a cleanly tapered nape" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A softly tapered nape — a gradual gradient rather than a buzz or an undercut — keeps the focus on the spikes while giving the back a polished, feminine finish. It is the version to choose if you want edge on top but a softer outline from behind.
 
 Ask for a scissor taper through the nape and sides, blending up into the textured crown with no hard line anywhere. Because the blend is gradual, this style grows out gracefully and can stretch to 5 or 6 weeks between trims. Style the top with paste as usual; the nape needs nothing but the occasional smoothing with damp fingers.
 
 ## 11. Copper Spiky Pixie
 
+
+<figure class="article-image"><img src="/images/articles/spiky-pixie-cuts/spiky-pixie-cuts-11.webp" alt="Copper spiky pixie cut with textured upward spikes and tapered sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Warm copper makes spiky texture glow. The separated points show off every shift between copper, auburn and gold in the color, and the short length keeps a vivid shade looking fresh rather than overwhelming. It suits fair and medium skin with warm undertones particularly well.
 
 Ask for the cut with plenty of point-cutting through the top, since blunt ends hide color dimension. Copper fades faster than most shades, so wash with color-safe shampoo, keep heat low, and expect a gloss or toner refresh every 4 to 5 weeks. A matte paste keeps the finish modern; shine sprays can tip copper into looking brassy.
 
 ## 12. Spiky Pixie for Women Over 50
 
+
+<figure class="article-image"><img src="/images/articles/spiky-pixie-cuts/spiky-pixie-cuts-12.webp" alt="Silver-blonde spiky pixie cut for a woman over 50 with soft textured spikes" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Spikes are not an age-restricted style. For women over 50, a spiky pixie lifts the whole face, draws attention to the eyes, and reads confident rather than severe — especially with a slightly softer taper and spikes that are piecey rather than rigid. It also works beautifully with silver, salt-and-pepper or a rich brunette.
 
 Ask for a textured top with enough length to lift, close but not shaved sides, and a nape tapered to suit your hairline. For more ideas at every length, see [pixie cuts for women over 60](/hairstyles/bangs-bobs/pixie-cuts-for-women-over-60/). Style with a light paste or cream-paste hybrid; hair often gets finer with age, and a softer product gives lift without stiffness.

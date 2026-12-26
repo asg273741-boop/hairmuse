@@ -30,12 +30,16 @@ The second feature is texture. A mixie is almost never blunt. Stylists cut it wi
 
 ### Classic Mixie
 
+
+<figure class="article-image"><img src="/images/articles/mixie-haircut/mixie-haircut-07.webp" alt="Woman with a classic mixie, short pixie top and longer nape lengths" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The reference version: short, softly layered top, tidy sides that clear the ears, and two to three inches of textured length at the back. Nothing is exaggerated, which makes it the easiest entry point if you are coming from a bob or a longer pixie.
 
 Wear it tucked behind the ears for a cleaner finish, or push the top forward for more texture. It suits almost every hair type because the proportions stay balanced.
 
 ### Soft Feminine Mixie
 
+
+<figure class="article-image"><img src="/images/articles/mixie-haircut/mixie-haircut-08.webp" alt="Woman with a soft feminine mixie and feathered wispy fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This version keeps the back length but softens everything around it — longer, feathery layers on top, a wispy fringe, and sides that skim the cheekbone instead of clearing the ear completely. The mullet element is there, just quieter.
 
 It is a good choice if you like the idea of the cut but want it to read more romantic than edgy. A little shine cream through the back keeps the length looking intentional rather than accidental.
@@ -50,6 +54,8 @@ This is the lowest-effort version to style because it is supposed to look undone
 
 ### Mixie with Curtain Fringe
 
+
+<figure class="article-image"><img src="/images/articles/mixie-haircut/mixie-haircut-09.webp" alt="Woman with a mixie haircut and centre-parted curtain fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Here the short top is paired with a centre-parted curtain fringe that opens at the brow and blends into the sides. The fringe softens the contrast between the short front and long back, so the whole cut flows more.
 
 It works particularly well on oval and longer face shapes, where the curtain pieces add width at the cheekbones. Expect the fringe to need a quick pass with a round brush or straightener most mornings.
@@ -72,18 +78,24 @@ Cut dry, curl by curl, the shape keeps the volume on top where you want it and l
 
 ### Mixie with Undercut Sides
 
+
+<figure class="article-image"><img src="/images/articles/mixie-haircut/mixie-haircut-10.webp" alt="Woman with a mixie haircut and shaved undercut sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 For maximum contrast, the sides are clipped short — sometimes down to a true undercut — while the top and back keep their length. It is the boldest version, and the one that grows out most noticeably at the sides.
 
 If you like the shaved-side drama of [undercut pixie cuts](/hairstyles/bangs-bobs/undercut-pixie-cuts/) but found the all-over shortness too much, this splits the difference. The back length keeps it from reading severe.
 
 ### Long Mixie
 
+
+<figure class="article-image"><img src="/images/articles/mixie-haircut/mixie-haircut-11.webp" alt="Woman with a long wavy mixie grazing her shoulders" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The long mixie pushes the front longer too — the top and sides reach jaw length, close to a bob in front — while the back extends further down the neck. From the front, people may not even realise it is a mixie until you turn around.
 
 This is the version closest to [pixie bob haircuts](/hairstyles/bangs-bobs/pixie-bob-haircuts/), and it is the easiest to grow out into a full bob later, because the front is already most of the way there.
 
 ### Mixie for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/mixie-haircut/mixie-haircut-12.webp" alt="Woman with fine ash blonde hair in an airy mixie cut" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair can wear a mixie, but the proportions need adjusting. Too much back length on fine hair goes wispy and see-through quickly, so the back is kept shorter and the layers blunter to hold what density there is.
 
 Styled with a volumising mousse at the roots and the back pieces defined with a dab of wax, the wispiness becomes a feature — soft, feathery movement rather than a solid curtain of hair. It will not look like the thick-haired reference photos, and a good stylist will say so upfront.

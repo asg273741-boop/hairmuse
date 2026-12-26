@@ -32,6 +32,8 @@ It suits straight, wavy and thick hair best — anywhere the weight of length ke
 
 ## 2. The Lob
 
+
+<figure class="article-image"><img src="/images/articles/low-maintenance-haircuts/low-maintenance-haircuts-07.webp" alt="Woman with a sleek shoulder-length lob with soft blunt ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The long bob sits at the collarbone — the length where hair is heavy enough to fall well but short enough to dry fast. Cut with soft, slightly textured ends rather than a razor-sharp baseline, a lob grows down into a midi cut gracefully instead of kicking out at the shoulders.
 
 It is the natural home of [medium-length layered haircuts](/hairstyles/haircuts/medium-length-layered-haircuts/): a few long layers through the back stop it reading as a helmet on thick hair, while fine hair can wear it one-length for maximum fullness. **Trim interval: every 8–12 weeks.** One product: a light smoothing cream or leave-in spray, worked through damp hair before air-drying.
@@ -46,6 +48,8 @@ The catch is texture: on thick or wavy hair, one length can triangle out at the 
 
 ## 4. Curtain Bangs with a Long Cut
 
+
+<figure class="article-image"><img src="/images/articles/low-maintenance-haircuts/low-maintenance-haircuts-08.webp" alt="Woman with long dark hair and centre-parted curtain bangs" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The one fringe that behaves. Because curtain bangs are long, parted and blended into face-framing layers from the start, their grow-out is just… longer face-framing layers. There is no awkward shelf stage, and on days you skip styling they sweep back and disappear into the cut.
 
 Be honest with yourself about the bangs part, though: the lengths can go three months, but the fringe looks best with a quick tidy every **6–8 weeks** — many salons do fringe trims free or cheap between cuts. The cut itself: **every 10–12 weeks.** One product: nothing daily; a small round brush and two minutes with the dryer on the fringe only, when you want the sweep.
@@ -60,6 +64,8 @@ It suits straight to slightly wavy hair, and it is the gateway into the wider wo
 
 ## 6. Shag-Lite
 
+
+<figure class="article-image"><img src="/images/articles/low-maintenance-haircuts/low-maintenance-haircuts-09.webp" alt="Woman with a soft shoulder-length shag-lite cut and wispy fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The shag's softened descendant: layers through the crown and around the face, but longer, fewer and more blended than the full retro version. The whole point of a shag is that precision doesn't matter — the pieces are supposed to sit at slightly different lengths, which makes it the most forgiving grow-out of any layered cut.
 
 It is the best option here for wavy hair that frizzes when it's cut too bluntly, and for anyone who wants movement without a fringe commitment. **Trim interval: every 10–12 weeks.** One product: a curl or wave cream scrunched into damp hair, then hands off while it dries.
@@ -74,6 +80,8 @@ It needs genuine wave to work; on straight hair it collapses into a plain lob (a
 
 ## 8. Grown-Out Pixie-Bob
 
+
+<figure class="article-image"><img src="/images/articles/low-maintenance-haircuts/low-maintenance-haircuts-10.webp" alt="Woman with a grown-out pixie-bob reaching the jawline" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This is the honest answer for pixie lovers. The pixie-bob is cut longer on top and through the sides from day one — no clippered neckline, no tight fade — so instead of expiring at week five, it grows into a soft short bob over two to three months. You get the short-hair feeling with a shape designed to blur.
 
 It still has the shortest leash of the longer cuts here, and that's the trade you accept for going short. **Trim interval: every 6–8 weeks** — better than a pixie's 4–6, and each appointment is a tidy, not a rescue. One product: a fingertip of matte paste for texture on the top, on days you want it.
@@ -88,6 +96,8 @@ Best on thick, straight-to-wavy hair that has the density to spare. **Trim inter
 
 ## 10. Collarbone Cut with Invisible Layers
 
+
+<figure class="article-image"><img src="/images/articles/low-maintenance-haircuts/low-maintenance-haircuts-11.webp" alt="Woman with a sleek collarbone-length cut with invisible layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The layers are cut inside the hair — shorter pieces hidden under the surface length — so the outside reads as one smooth length while the inside does the work of removing weight and adding movement. Because nothing on the surface is dramatically shorter than anything else, there is no visible "layer line" to grow out of sync.
 
 A strong pick for thick, straight hair that wants to look sleek without the triangle problem of a true one-length cut. **Trim interval: every 10–12 weeks.** One product: a leave-in smoothing spray before air-drying or blow-drying.
@@ -102,6 +112,8 @@ It suits long, straight and thick hair that is worn down most of the time. **Tri
 
 ## 12. Long Curly Layers
 
+
+<figure class="article-image"><img src="/images/articles/low-maintenance-haircuts/low-maintenance-haircuts-12.webp" alt="Woman with long layered defined curls past her chest" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curly hair is naturally low-maintenance *if* the cut respects the curl: layers cut long and dry, curl by curl, so each curl sits in its own space and the shape is a soft rounded cascade rather than a pyramid. Done right, the cut looks essentially the same at week two and week twelve, because curls disguise small changes in length.
 
 The non-negotiables: never cut it wet and stretched (it will spring up shorter and uneven), and keep the layers long — short layers on curls are where the frizz halo comes from. **Trim interval: every 12–16 weeks.** One product: a leave-in conditioner, applied to soaking-wet hair and scrunched — for curls, that single step is the whole routine.

@@ -34,6 +34,8 @@ Brighter and more yellow-gold than honey — the sunlit, holiday-hair end of the
 
 ## 3. Beige Blonde Balayage
 
+
+<figure class="article-image"><img src="/images/articles/blonde-balayage/blonde-balayage-07.webp" alt="Woman with beige blonde balayage, neutral blonde balanced between gold and ash over a soft natural root" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The diplomat of the list: a neutral blonde balanced between gold and ash, with neither warmth nor coolness dominating. Beige is the shade colourists reach for when a client says "blonde, but not yellow and not grey." Because it sits in the middle, it flatters the widest range of skin tones — including neutral undertones that find honey too warm and ash too cold — and it fades gracefully between toners.
 
 ## 4. Ash Blonde Balayage
@@ -44,10 +46,14 @@ The cool, smoky branch: grey-leaning pieces that cancel warmth entirely. Ash is 
 
 ## 5. Platinum-Leaning Balayage
 
+
+<figure class="article-image"><img src="/images/articles/blonde-balayage/blonde-balayage-08.webp" alt="Woman with platinum-leaning balayage, near-platinum blonde ends melting from a natural darker root" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The brightest version: ends lifted close to platinum while the root stays natural, so the contrast is deliberate. This is a multi-session project on any base darker than dark blonde — pushing hair to near-platinum in one sitting is how ends get ruined, and a good colourist will stage it. The payoff is the most dramatic gradient on this page; the cost is the most lightener, the most toning, and ends that need genuine care.
 
 ## 6. Champagne Blonde Balayage
 
+
+<figure class="article-image"><img src="/images/articles/blonde-balayage/blonde-balayage-09.webp" alt="Woman with champagne blonde balayage, pale blonde with a soft rosy creamy warmth through the lengths" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A pale blonde with a whisper of warmth — gold softened by a rosy, creamy tint rather than yellow. Champagne sits between golden and vanilla: brighter than honey, softer than platinum. It is a forgiving target for light brown bases in one session and flatters both warm and neutral skin, which makes it a common recommendation for a first move into blonde balayage.
 
 ## 7. Vanilla Blonde Balayage
@@ -58,10 +64,14 @@ Creamy and pale, with the warmth dialled down to a soft glow rather than gold. V
 
 ## 8. Sandy Blonde Balayage
 
+
+<figure class="article-image"><img src="/images/articles/blonde-balayage/blonde-balayage-10.webp" alt="Woman with sandy blonde balayage, muted natural sand-toned blonde kept close to her base colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Muted, natural, and deliberately unpolished: a neutral blonde the colour of dry sand, kept close in depth to a light brown or dark blonde base. Sandy is the shade for people who want to be blonde without anyone being able to name the appointment. The low contrast means the gentlest grow-out in the warm-to-neutral family and a very forgiving relationship with toner schedules.
 
 ## 9. Buttery Blonde Balayage
 
+
+<figure class="article-image"><img src="/images/articles/blonde-balayage/blonde-balayage-11.webp" alt="Woman with buttery blonde balayage, rich warm creamy golden blonde through long glossy waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Rich, warm and creamy — a classic salon blonde with real depth to the gold. Buttery balayage keeps more saturation than golden, so it reads luxurious rather than beachy, and it pairs well with longer hair where the gradient has room to develop. On warm and olive skin it is one of the most flattering shades here; on very cool skin it can pull the complexion yellow, so check it against your undertone below.
 
 ## 10. Icy Blonde with a Root Melt
@@ -78,6 +88,8 @@ A placement choice as much as a shade: two bold, bright strands framing the face
 
 ## 12. Low-Contrast Lived-In Blonde
 
+
+<figure class="article-image"><img src="/images/articles/blonde-balayage/blonde-balayage-12.webp" alt="Woman with low-contrast lived-in blonde balayage, subtle lightness starting lower with a deeper root shadow" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The version engineered for the longest gaps between appointments: lightness kept within a few levels of your base, starting lower on the shaft, with a deeper root shadow. It reads as "naturally light hair" rather than coloured hair, fades gently, and stretches the full-appointment interval furthest. Most shades above can be adapted into a lived-in version — tell your colourist the maintenance interval matters more to you than maximum brightness.
 
 ---
