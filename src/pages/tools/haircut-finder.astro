@@ -1,0 +1,83 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../consts';
+const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Haircut Finder', url: `${SITE.url}/tools/haircut-finder/`, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web browser' }];
+---
+<BaseLayout title="Haircut Finder: Match Length, Texture, Face Shape and Upkeep" description="Use the HairMuse Haircut Finder to rank haircut ideas by length, texture, density, face shape, maintenance and styling time." schema={schema}>
+  <section class="wrap">
+    <div class="page-head tool-head">
+      <span class="kicker">Hair tools</span>
+      <h1>Haircut Finder</h1>
+      <p class="lede">Tell the finder what your hair does now and how much upkeep you will accept. It ranks practical cuts and explains the tradeoffs.</p>
+    </div>
+    <div class="tool-layout">
+      <section class="tool-panel" aria-labelledby="finder-form-heading">
+        <h2 id="finder-form-heading">Your hair and routine</h2>
+        <form class="tool-form" id="haircut-form">
+          <div class="tool-row">
+            <div class="tool-field"><label for="length">Length you want</label><select id="length" name="length"><option value="short">Short, above the jaw</option><option value="medium" selected>Medium, jaw to shoulders</option><option value="long">Long, below shoulders</option></select></div>
+            <div class="tool-field"><label for="texture">Natural texture</label><select id="texture" name="texture"><option value="straight">Straight</option><option value="wavy" selected>Wavy</option><option value="curly">Curly</option><option value="coily">Coily</option></select></div>
+          </div>
+          <div class="tool-row">
+            <div class="tool-field"><label for="density">Density</label><select id="density" name="density"><option value="fine">Fine or thin feeling</option><option value="medium" selected>Medium</option><option value="thick">Thick or bulky</option></select></div>
+            <div class="tool-field"><label for="face">Face shape</label><select id="face" name="face"><option value="oval" selected>Oval</option><option value="round">Round</option><option value="square">Square</option><option value="heart">Heart</option><option value="long">Long or oblong</option><option value="unsure">Not sure</option></select></div>
+          </div>
+          <div class="tool-row">
+            <div class="tool-field"><label for="maintenance">Salon maintenance</label><select id="maintenance" name="maintenance"><option value="low" selected>Low, trims every 10 to 14 weeks</option><option value="medium">Medium, trims every 6 to 9 weeks</option><option value="high">High, trims every 3 to 5 weeks</option></select></div>
+            <div class="tool-field"><label for="styling">Daily styling time</label><select id="styling" name="styling"><option value="low" selected>Under 10 minutes</option><option value="medium">10 to 20 minutes</option><option value="high">20 minutes or more</option></select></div>
+          </div>
+          <div class="tool-field"><label for="fringe">Fringe preference</label><select id="fringe" name="fringe"><option value="none" selected>No fringe</option><option value="curtain">Soft curtain fringe</option><option value="full">Full fringe</option><option value="open">Open to ideas</option></select></div>
+          <div class="tool-actions"><button class="btn" type="submit">Find my haircut</button><a class="btn btn-ghost" href="/tools/">All tools</a></div>
+        </form>
+      </section>
+      <section class="tool-result" aria-labelledby="haircut-result-heading" aria-live="polite">
+        <span class="tool-meta">Ranked shortlist</span>
+        <h2 id="haircut-result-heading">Your best matches</h2>
+        <div id="haircut-results" class="result-list"></div>
+        <p class="tool-disclaimer">Hair growth pattern, cowlicks, previous chemical services and exact density can change the result. Confirm the final shape with a stylist who can see and feel your hair.</p>
+      </section>
+    </div>
+  </section>
+  <script is:inline>
+    const cuts = [
+      { name: 'Blunt bob', lengths: ['short','medium'], textures: ['straight','wavy'], density: ['fine','medium'], faces: ['oval','heart','long'], maintenance: 'medium', styling: 'medium', fringe: ['none','curtain','full'], why: 'A clean edge makes fine and medium hair look fuller, while the length can be tuned to the jaw or collarbone.', ask: 'Ask where the weight line should sit and how the back will grow out.', href: '/hairstyles/bangs-bobs/blunt-bob/', guide: 'Blunt bob guide' },
+      { name: 'Layered lob', lengths: ['medium'], textures: ['straight','wavy','curly'], density: ['medium','thick'], faces: ['oval','round','square','heart','unsure'], maintenance: 'low', styling: 'low', fringe: ['none','curtain','open'], why: 'Shoulder grazing length keeps styling options open, and light layers stop the ends looking heavy.', ask: 'Ask for layers that start below the chin if you want an easy grow out.', href: '/hairstyles/haircuts/lob-haircut/', guide: 'Lob haircut guide' },
+      { name: 'Long layers with face framing', lengths: ['long'], textures: ['straight','wavy','curly'], density: ['medium','thick'], faces: ['oval','round','square','heart','unsure'], maintenance: 'low', styling: 'low', fringe: ['none','curtain','open'], why: 'Length stays, but movement around the face prevents long hair from hanging in one block.', ask: 'Agree the shortest face framing piece before cutting begins.', href: '/hairstyles/haircuts/long-layered-haircuts/', guide: 'Long layered haircuts' },
+      { name: 'Soft pixie with height', lengths: ['short'], textures: ['straight','wavy'], density: ['fine','medium','thick'], faces: ['oval','heart','round'], maintenance: 'high', styling: 'low', fringe: ['none','full','open'], why: 'Height on top and a tapered outline create shape quickly each morning, especially with diagonal fringe lines.', ask: 'Ask how often the neckline and sides need cleaning up.', href: '/hairstyles/bangs-bobs/pixie-cuts-for-round-faces/', guide: 'Pixie cuts for round faces' },
+      { name: 'Curly bob with shaped layers', lengths: ['short','medium'], textures: ['curly','coily'], density: ['medium','thick'], faces: ['oval','round','heart','unsure'], maintenance: 'medium', styling: 'medium', fringe: ['none','curtain','open'], why: 'Layers are placed for curl shrinkage and volume distribution instead of forcing curls into a straight hair outline.', ask: 'Ask whether the stylist cuts curls dry, wet or both, and why.', href: '/hairstyles/bangs-bobs/curly-bob/', guide: 'Curly bob guide' },
+      { name: 'Long curly layers', lengths: ['long'], textures: ['curly','coily'], density: ['medium','thick'], faces: ['oval','round','square','heart','unsure'], maintenance: 'low', styling: 'medium', fringe: ['none','curtain','open'], why: 'Long layers release weight at the ends while keeping enough length for shrinkage and styling variety.', ask: 'Discuss wash day shape, not only the blown out finish.', href: '/hairstyles/haircuts/long-curly-haircuts/', guide: 'Long curly haircuts' },
+      { name: 'Butterfly layers', lengths: ['medium','long'], textures: ['straight','wavy'], density: ['medium','thick'], faces: ['oval','round','heart'], maintenance: 'medium', styling: 'high', fringe: ['curtain','open'], why: 'Short face framing layers give bounce and a blowout shape while longer layers keep the back length.', ask: 'Check that you will use rollers, a brush or heat often enough to enjoy the shape.', href: '/hairstyles/haircuts/butterfly-haircut/', guide: 'Butterfly haircut guide' },
+      { name: 'Low maintenance soft layers', lengths: ['medium','long'], textures: ['straight','wavy','curly'], density: ['fine','medium','thick'], faces: ['oval','round','square','heart','long','unsure'], maintenance: 'low', styling: 'low', fringe: ['none','curtain','open'], why: 'Soft internal movement grows out gently and avoids a hard line that needs frequent salon correction.', ask: 'Ask for a shape that still looks intentional at week ten.', href: '/hairstyles/haircuts/low-maintenance-haircuts/', guide: 'Low maintenance haircuts' },
+      { name: 'Bob with curtain bangs', lengths: ['short','medium'], textures: ['straight','wavy'], density: ['fine','medium','thick'], faces: ['oval','round','square','heart'], maintenance: 'medium', styling: 'medium', fringe: ['curtain'], why: 'The centre opening softens the forehead and cheeks while the bob keeps the outline neat.', ask: 'Agree fringe length at the centre and sides before the first cut.', href: '/hairstyles/bangs-bobs/bob-with-bangs/', guide: 'Bob with bangs guide' },
+      { name: 'Shag layers', lengths: ['short','medium','long'], textures: ['wavy','curly'], density: ['medium','thick'], faces: ['oval','square','heart'], maintenance: 'medium', styling: 'low', fringe: ['curtain','full','open'], why: 'Broken layers use natural wave instead of fighting it, and the fringe can be worn soft or full.', ask: 'Ask how much bulk will be removed and whether your ends can support it.', href: '/hairstyles/haircuts/shag-haircut-for-women/', guide: 'Shag haircut guide' }
+    ];
+    const level = { low: 1, medium: 2, high: 3 };
+    function scoreCut(cut, input) {
+      let score = 0; const reasons = [];
+      if (cut.lengths.includes(input.length)) { score += 30; reasons.push('matches your target length'); }
+      if (cut.textures.includes(input.texture)) { score += 24; reasons.push('works with your texture'); }
+      if (cut.density.includes(input.density)) { score += 16; reasons.push('suits your density'); }
+      if (cut.faces.includes(input.face)) { score += 14; reasons.push('balances your face shape'); }
+      if (level[cut.maintenance] <= level[input.maintenance]) { score += 10; reasons.push('fits your trim schedule'); } else score -= 12;
+      if (level[cut.styling] <= level[input.styling]) { score += 8; reasons.push('fits your styling time'); } else score -= 10;
+      if (cut.fringe.includes(input.fringe)) score += 8; else score -= 8;
+      return { ...cut, score, reasons };
+    }
+    function render() {
+      const input = Object.fromEntries(new FormData(document.querySelector('#haircut-form')).entries());
+      const ranked = cuts.map((cut) => scoreCut(cut, input)).sort((a,b) => b.score - a.score).slice(0,3);
+      document.querySelector('#haircut-results').innerHTML = ranked.map((cut, index) => `
+        <article class="result-item">
+          <span class="result-score">Match ${index + 1} · ${Math.max(0, cut.score)} points</span>
+          <h3>${cut.name}</h3>
+          <p>${cut.why}</p>
+          <p><strong>Why it ranked:</strong> ${cut.reasons.join(', ')}.</p>
+          <p><strong>Ask your stylist:</strong> ${cut.ask}</p>
+          <p><a href="${cut.href}">Read the ${cut.guide}</a></p>
+        </article>`).join('');
+    }
+    document.querySelector('#haircut-form').addEventListener('submit', (event) => { event.preventDefault(); render(); });
+    document.querySelector('#haircut-form').addEventListener('change', render);
+    render();
+  </script>
+</BaseLayout>

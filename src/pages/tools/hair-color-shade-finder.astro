@@ -1,0 +1,90 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../consts';
+const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Hair Color Shade Finder', url: `${SITE.url}/tools/hair-color-shade-finder/`, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web browser' }];
+---
+<BaseLayout title="Hair Color Shade Finder: Undertone, Depth and Maintenance" description="Match skin undertone, current hair color, desired depth and maintenance to practical shade families and transition plans." schema={schema}>
+  <section class="wrap">
+    <div class="page-head tool-head">
+      <span class="kicker">Hair tools</span>
+      <h1>Hair Color Shade Finder</h1>
+      <p class="lede">Choose a shade family that fits your undertone and your real maintenance schedule. The finder also flags when the change is a salon project rather than a simple refresh.</p>
+    </div>
+    <div class="tool-layout">
+      <section class="tool-panel" aria-labelledby="color-form-heading">
+        <h2 id="color-form-heading">Your starting point</h2>
+        <form class="tool-form" id="color-form">
+          <div class="tool-field"><label for="jewellery">Which jewellery usually looks clearer on your skin?</label><select id="jewellery" name="jewellery"><option value="warm" selected>Gold</option><option value="cool">Silver</option><option value="neutral">Both look similar</option></select></div>
+          <div class="tool-field"><label for="sun">After sun exposure, your skin usually</label><select id="sun" name="sun"><option value="warm" selected>Tans golden</option><option value="cool">Burns or looks pink first</option><option value="neutral">Depends, or I avoid sun</option></select></div>
+          <div class="tool-row">
+            <div class="tool-field"><label for="current">Current hair color</label><select id="current" name="current"><option value="black">Black or very dark brown</option><option value="brown" selected>Medium brown</option><option value="lightBrown">Light brown or dark blonde</option><option value="blonde">Blonde</option><option value="red">Red or copper</option><option value="grey">Mostly grey or white</option></select></div>
+            <div class="tool-field"><label for="desired">Desired depth</label><select id="desired" name="desired"><option value="dark">Darker and richer</option><option value="similar" selected>Similar depth, better tone</option><option value="lighter">Noticeably lighter</option><option value="dimension">Dimension, not one flat color</option></select></div>
+          </div>
+          <div class="tool-row">
+            <div class="tool-field"><label for="maintenance">Maintenance you accept</label><select id="maintenance" name="maintenance"><option value="low" selected>Low, salon every 12 weeks or more</option><option value="medium">Medium, salon every 6 to 10 weeks</option><option value="high">High, roots or toner every 3 to 6 weeks</option></select></div>
+            <div class="tool-field"><label for="history">Hair history</label><select id="history" name="history"><option value="virgin" selected>No permanent color or bleach</option><option value="color">Permanent color, no bleach</option><option value="bleach">Bleach or high lift color</option><option value="unknown">Box dye layers or unknown history</option></select></div>
+          </div>
+          <div class="tool-actions"><button class="btn" type="submit">Find my shade</button><a class="btn btn-ghost" href="/hairstyles/hair-color/">Hair color guides</a></div>
+        </form>
+      </section>
+      <section class="tool-result" aria-labelledby="color-result-heading" aria-live="polite">
+        <span class="tool-meta">Shade plan</span>
+        <h2 id="color-result-heading">Your shade direction</h2>
+        <div id="color-results" class="result-list"></div>
+        <p class="tool-disclaimer">This finder does not diagnose hair condition or replace a strand test, patch test or color consultation. Previous dye, bleach, henna, metallic salts and breakage can change what is safe.</p>
+      </section>
+    </div>
+  </section>
+  <script is:inline>
+    const families = {
+      warm: [
+        ['Caramel dimension', 'Warm caramel pieces through brown hair add light without a hard root line.', '/hairstyles/hair-color/caramel-highlights/', 'Caramel highlights guide', 'medium'],
+        ['Copper or cowboy copper', 'Copper reflects warmth and can be soft ginger, rich auburn or muted brown copper.', '/hairstyles/hair-color/copper-hair-color/', 'Copper hair color guide', 'high'],
+        ['Honey blonde balayage', 'Honey and golden blonde pieces suit warm skin when the root stays deeper for grow out.', '/hairstyles/hair-color/blonde-balayage/', 'Blonde balayage guide', 'medium']
+      ],
+      cool: [
+        ['Ash brown or mushroom brown', 'Cool brown removes orange reflection while keeping depth and shine.', '/hairstyles/hair-color/dark-brown-hair-color/', 'Dark brown hair color guide', 'medium'],
+        ['Ash blonde', 'Smoky blonde suits cool undertones, but it needs toner and careful lifting.', '/hairstyles/hair-color/ash-blonde-hair-color/', 'Ash blonde guide', 'high'],
+        ['Cool brunette balayage', 'Ash and neutral brown dimension gives movement with a softer root grow out.', '/hairstyles/hair-color/brunette-balayage/', 'Brunette balayage guide', 'low']
+      ],
+      neutral: [
+        ['Mocha balayage', 'Mocha sits between warm and cool, so it is flexible when undertone tests are mixed.', '/hairstyles/hair-color/mocha-balayage-hair/', 'Mocha balayage guide', 'low'],
+        ['Neutral light brown', 'A balanced light brown can brighten the face without committing to blonde upkeep.', '/hairstyles/hair-color/light-brown-hair-color-ideas/', 'Light brown ideas', 'medium'],
+        ['Soft money piece', 'A brighter front section tests lightness where it frames the face, with less total bleach.', '/hairstyles/hair-color/money-piece-hair/', 'Money piece guide', 'medium']
+      ]
+    };
+    const depth = { black: 1, brown: 2, lightBrown: 3, blonde: 5, red: 3, grey: 4 };
+    function undertone(input) {
+      const votes = [input.jewellery, input.sun].filter((value) => value !== 'neutral');
+      if (!votes.length || votes.includes('warm') && votes.includes('cool')) return 'neutral';
+      return votes[0];
+    }
+    function transition(input) {
+      if (input.history === 'unknown') return ['Consultation first', 'Unknown dye history can react unpredictably. Ask for a strand test before committing to lift or a major tone change.'];
+      if (input.desired === 'lighter' && depth[input.current] <= 2) return ['Multi step lightening', 'Going noticeably lighter from dark hair usually needs staged lifting, bond care discussion and toner. Budget for more than one appointment.'];
+      if (input.current === 'grey' && input.desired === 'dark') return ['Coverage and grow out plan', 'Dark permanent color can create a strong root contrast on grey hair. Ask about blending, demi permanent options and root timing.'];
+      if (input.desired === 'dimension') return ['Dimension appointment', 'Balayage or highlights can change the overall impression while keeping a softer root than all over lightening.'];
+      if (input.desired === 'dark' && input.history === 'bleach') return ['Fill may be needed', 'Bleached hair may need pigment replaced before going darker, otherwise the result can look hollow or fade quickly.'];
+      return ['Manageable transition', 'Your requested depth is close enough to discuss as a refresh, gloss, toner or controlled dimension service.'];
+    }
+    function upkeep(input) {
+      if (input.maintenance === 'low') return 'Choose a deeper root, balayage placement or shade close to your natural depth. Plan gloss or toner only when the tone looks dull.';
+      if (input.maintenance === 'medium') return 'Plan salon refresh every six to ten weeks, with purple or blue shampoo only if your colorist recommends it for your tone.';
+      return 'Plan roots or toner every three to six weeks. Book the next appointment before leaving if the shade depends on fresh toner.';
+    }
+    function render() {
+      const input = Object.fromEntries(new FormData(document.querySelector('#color-form')).entries());
+      const tone = undertone(input);
+      const level = { low: 1, medium: 2, high: 3 };
+      const ranked = families[tone].map((item) => ({ item, penalty: Math.max(0, level[item[4]] - level[input.maintenance]) })).sort((a,b) => a.penalty - b.penalty);
+      const [transitionTitle, transitionText] = transition(input);
+      document.querySelector('#color-results').innerHTML = `
+        <article class="result-item"><span class="result-score">Likely undertone</span><h3>${tone[0].toUpperCase() + tone.slice(1)} direction</h3><p>${upkeep(input)}</p></article>
+        ${ranked.map(({item}, index) => `<article class="result-item"><span class="result-score">Shade ${index + 1}</span><h3>${item[0]}</h3><p>${item[1]}</p><p><a href="${item[2]}">Read the ${item[3]}</a></p></article>`).join('')}
+        <article class="result-item"><span class="result-score">Transition check</span><h3>${transitionTitle}</h3><p>${transitionText}</p></article>`;
+    }
+    document.querySelector('#color-form').addEventListener('submit', (event) => { event.preventDefault(); render(); });
+    document.querySelector('#color-form').addEventListener('change', render);
+    render();
+  </script>
+</BaseLayout>

@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../consts';
+
+const tools = [
+  {
+    href: '/tools/haircut-finder/',
+    title: 'Haircut Finder',
+    text: 'Answer five questions about length, texture, density, face shape and upkeep. Get three ranked cuts with reasons and guides to read next.',
+    meta: 'Best before a salon visit',
+  },
+  {
+    href: '/tools/face-shape-fringe-finder/',
+    title: 'Face Shape and Fringe Finder',
+    text: 'Use simple face measurements and visible proportions to estimate your face shape, then compare fringe lengths that suit it.',
+    meta: 'Measurements optional',
+  },
+  {
+    href: '/tools/hair-color-shade-finder/',
+    title: 'Hair Color Shade Finder',
+    text: 'Match undertone, current color, desired depth and maintenance to shade families, transition difficulty and upkeep timing.',
+    meta: 'Includes grow out planning',
+  },
+  {
+    href: '/tools/salon-brief-builder/',
+    title: 'Salon Brief Builder',
+    text: 'Turn your goal, limits, styling time and hair history into a clear checklist you can copy, save or print for your stylist.',
+    meta: 'Copyable checklist',
+  },
+];
+
+const schema = [{
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: 'Hair Tools',
+  url: `${SITE.url}/tools/`,
+  description: 'Interactive HairMuse tools for choosing a haircut, fringe, hair color shade and salon brief.',
+  hasPart: tools.map((tool) => ({ '@type': 'WebApplication', name: tool.title, url: `${SITE.url}${tool.href}`, applicationCategory: 'LifestyleApplication' })),
+}];
+---
+
+<BaseLayout title="Hair Tools: Haircut, Fringe, Color and Salon Brief Finders" description="Use free HairMuse tools to find a haircut, estimate face shape, choose a hair color shade and build a clear salon brief." schema={schema}>
+  <section class="wrap">
+    <div class="page-head tool-head">
+      <span class="kicker">HairMuse tools</span>
+      <h1>Choose with a clearer starting point</h1>
+      <p class="lede">These tools turn your hair, face shape, upkeep and styling time into practical shortlists. They give guidance for inspiration and salon discussion, not personal salon or medical advice.</p>
+    </div>
+
+    <div class="tool-grid">
+      {tools.map((tool) => (
+        <article class="tool-card">
+          <span class="tool-meta">{tool.meta}</span>
+          <h2><a href={tool.href}>{tool.title}</a></h2>
+          <p>{tool.text}</p>
+          <a class="tool-link" href={tool.href}>Open tool <span aria-hidden="true">→</span></a>
+        </article>
+      ))}
+    </div>
+
+    <section class="tool-note" aria-labelledby="how-tools-heading">
+      <h2 id="how-tools-heading">How to use your result</h2>
+      <div class="tool-note-grid">
+        <p><strong>Save the shortlist.</strong> Open the linked guides and save front, side and back views that show the shape you like.</p>
+        <p><strong>Check upkeep honestly.</strong> A cut or color only works if the trim, root and styling schedule fits your normal week.</p>
+        <p><strong>Take it to a stylist.</strong> Use the Salon Brief Builder to explain what to keep, what to avoid and how much daily styling you will do.</p>
+      </div>
+    </section>
+  </section>
+</BaseLayout>
