@@ -2,24 +2,23 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import { SITE } from '../consts';
 ---
-
-<BaseLayout
-  title="Contact"
-  description="Contact HairMuse with questions, feedback or collaboration inquiries about our hairstyle guides."
->
+<BaseLayout title="Contact" description="Contact HairMuse about corrections, image rights, privacy, business inquiries or hairstyle guide ideas.">
   <section class="wrap">
-    <div class="page-head">
-      <span class="kicker">Get in touch</span>
-      <h1>Contact HairMuse</h1>
-      <p class="lede">Have a question about a guide, an idea for a future post or feedback about the site? We'd love to hear from you.</p>
-    </div>
-
+    <div class="page-head"><span class="kicker">Get in touch</span><h1>Contact HairMuse</h1><p class="lede">Corrections, image-rights requests, privacy questions and guide ideas are welcome. A clear subject line helps us route your message.</p></div>
     <div class="prose">
-      <h2>Email</h2>
-      <p>Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. If you're asking about a tutorial, include its title or link so we can find it quickly.</p>
-
-      <h2>Pinterest</h2>
-      <p>You can also browse and save our hairstyle ideas on <a href={SITE.pinterest} target="_blank" rel="noopener noreferrer">Pinterest ({SITE.pinterestHandle})</a>.</p>
+      <h2>Email</h2><p>Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+      <h2>What to include</h2>
+      <ul>
+        <li><strong>Corrections and feedback:</strong> include the article title or page address and the exact statement, step or image that needs review.</li>
+        <li><strong>Photo and image rights:</strong> include the page address, a description of the image and evidence or a link showing your rights. We will review credit or removal requests under our <a href="/editorial-policy/">Editorial Policy</a>.</li>
+        <li><strong>Privacy requests:</strong> use the subject line "Privacy request" and describe the right you want to exercise. See the <a href="/privacy-policy/">Privacy Policy</a>.</li>
+        <li><strong>Guide ideas and questions:</strong> tell us the haircut, style or problem you want covered and your hair length or texture if it is relevant.</li>
+        <li><strong>Business and advertising:</strong> say who you are, what you are proposing and the best address for a reply. Sponsored material, if accepted, is disclosed.</li>
+      </ul>
+      <h2>What we cannot do by email</h2>
+      <p>We cannot diagnose hair loss or scalp conditions, recommend a personal chemical treatment, or guarantee that a cut or color will suit you. For personal decisions, speak with a licensed stylist or colorist. For pain, sores, allergic reactions or sudden shedding, seek medical care.</p>
+      <p>Please do not send passwords, payment card details or other sensitive personal information by email.</p>
+      <h2>Pinterest</h2><p>Browse and save hairstyle ideas on <a href={SITE.pinterest} target="_blank" rel="noopener noreferrer">Pinterest ({SITE.pinterestHandle})</a>.</p>
     </div>
   </section>
 </BaseLayout>
