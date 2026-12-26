@@ -76,36 +76,48 @@ Ask for curtain bangs starting around the cheekbones and blending into the front
 
 ## 7. Glass-Hair Sleek Blunt Bob
 
+
+<figure class="article-image"><img src="/images/articles/blunt-bob/blunt-bob-07.webp" alt="Woman with glass-hair sleek blunt bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Glass hair is the blunt bob at maximum shine: poker-straight lengths, a mirror finish, and an edge so clean it looks liquid. It suits straight hair best, flatters oval and heart faces, and photographs beautifully — which is why it dominates red carpets.
 
 Ask for the bluntest possible perimeter at chin or jaw length, where the straightness reads strongest. Styling is disciplined: heat protectant, a smooth blow-dry, then a flat iron in small sections and a gloss finish. The trade-off is heat and effort, so wear it often rather than daily if your hair is fragile.
 
 ## 8. Wavy Blunt Bob
 
+
+<figure class="article-image"><img src="/images/articles/blunt-bob/blunt-bob-08.webp" alt="Woman with wavy blunt bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Waves change the mood without changing the cut: the one-length edge keeps the shape structured while loose bends add softness and volume. It is the most forgiving version on naturally wavy hair and flatters round and square faces by breaking up the horizontal line.
 
 Ask for the same layer-free perimeter, left a touch longer to allow for the wave lifting the edge. Bend alternate sections with a wide-barrel iron, leave the last inch straight, then brush through — keeping the ends uncurled is the detail that preserves the blunt identity.
 
 ## 9. Curly Blunt Bob
 
+
+<figure class="article-image"><img src="/images/articles/blunt-bob/blunt-bob-09.webp" alt="Woman with curly blunt bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 On curly hair, a blunt bob becomes a rounded, sculptural shape with a defined perimeter instead of the usual tapered, layered curl silhouette. The full, even edge makes curls look abundant and frames oval, heart and longer faces beautifully.
 
 Ask for a dry cut, curl by curl, with the perimeter kept full rather than thinned — thinning curly ends invites frizz and a wispy outline — and the length at or just below the chin once dry. Style with your usual curl routine and a gloss finish; do not touch it until fully dry.
 
 ## 10. Blunt Bob for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/blunt-bob/blunt-bob-10.webp" alt="Woman with blunt bob for fine hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair is where this cut earns its reputation: one full perimeter, zero layers and a shorter length make hair look noticeably thicker, because every strand ends at the same point and contributes to the edge. It suits fine hair that looks stringy at longer lengths.
 
 Ask for a chin-length, one-length bob and say explicitly: no point-cutting, razoring or internal thinning. Keep it short, since extra length is weight that drags fine hair flat, and style with root-lifting mousse and a paddle-brush blow-dry, avoiding heavy oils that separate the strands.
 
 ## 11. Blunt Bob for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/blunt-bob/blunt-bob-11.webp" alt="Woman with blunt bob for thick hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair gives the blunt bob its most luxurious weight and swing, but unmanaged bulk can puff into a triangle, wider at the ends than at the roots. Managed well, it is one of the most striking versions, and the shorter length keeps heavy hair off the neck.
 
 Ask for the blunt perimeter to stay visible, with weight managed invisibly — subtle internal layering underneath or debulking at the nape that does not show on the surface. Blow-dry thoroughly in sections; thick hair holds the straight finish well once dry, and a smoothing cream keeps the ends aligned.
 
 ## 12. Blunt Bob Over 50
 
+
+<figure class="article-image"><img src="/images/articles/blunt-bob/blunt-bob-12.webp" alt="Woman with blunt bob over 50 hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Quietly one of the best cuts over 50: the jaw-to-chin length lifts the face, the full edge makes thinning hair look denser, and the clean line reads modern rather than harsh, especially in silver or grey where the shine shows off the colour. A side parting is kinder than a centre one here.
 
 Ask for a chin-length blunt bob with no wispy layering around the face, which emphasises fine lines rather than softening them. If your hair has become finer with age, the fine-hair rules apply doubly — shorter, blunter, minimal product — and regular trims keep the line crisp.

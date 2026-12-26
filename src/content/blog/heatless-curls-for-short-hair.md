@@ -42,6 +42,8 @@ Wrap in smaller pieces than feels natural, winding each section fully before add
 
 ## Method 2: Two Mini Sock Curls
 
+
+<figure class="article-image"><img src="/images/articles/heatless-curls-for-short-hair/heatless-curls-for-short-hair-01.webp" alt="Two mini sock curlers wrapped with sections of a chin-length bob for heatless curls" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 One sock curler asks too much of short hair. Two smaller ones — one each side, or one top and one back — divide the hair into zones short lengths can actually complete. Use thin socks or stockings rather than thick gym socks, roll smaller donuts, and take vertical sections no wider than two fingers.
 
 Roll each section under, toward the head, and secure the sock ends together with a soft scrunchie rather than tying the sock itself, which creates a dent. Sleep comfort is better than the single-sock version because nothing sits at the very back of the head.
@@ -50,6 +52,8 @@ Roll each section under, toward the head, and secure the sock ends together with
 
 ## Method 3: Flexi Rods
 
+
+<figure class="article-image"><img src="/images/articles/heatless-curls-for-short-hair/heatless-curls-for-short-hair-02.webp" alt="Thin flexi rods wrapped with small sections of short hair for heatless curls" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Flexi rods are the most reliable heatless tool for genuinely short hair, because each rod is its own anchor — nothing depends on length or weight. Choose the thinnest rods (7–10 mm) for pixie-to-bob lengths; thicker rods on short hair produce one bend rather than a curl.
 
 Wrap small sections around the rod, roll toward the scalp, and bend the ends to lock. Direction matters more than precision: alternate directions row by row for a natural result, or roll everything away from the face for a styled, retro finish. Rods are also the only method here that works well on the nape — the shortest pieces can still complete a turn around a thin rod.
@@ -58,6 +62,8 @@ Wrap small sections around the rod, roll toward the scalp, and bend the ends to 
 
 ## Method 4: Pin Curls for the Shortest Hair
 
+
+<figure class="article-image"><img src="/images/articles/heatless-curls-for-short-hair/heatless-curls-for-short-hair-03.webp" alt="Flat pin curl coils secured with crossed bobby pins on very short hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The pre-1950s method is still the best one for very short hair. Take a small section, curl it around two fingers into a flat coil against the head, and pin it with two bobby pins crossed in an X. Pin curls need almost no length — a section 7–8 cm long is enough — so they cover pixies, the nape of bobs, and every piece the other methods miss.
 
 Set them in the direction you want the wave to fall, let them dry fully, and unpin in reverse order. Brush through gently with your fingers, not a brush, unless you want a full vintage wave — in which case brush thoroughly and the separate coils merge into one sculpted pattern.
@@ -66,6 +72,8 @@ Set them in the direction you want the wave to fall, let them dry fully, and unp
 
 ## Method 5: The Robe Belt, Short Version
 
+
+<figure class="article-image"><img src="/images/articles/heatless-curls-for-short-hair/heatless-curls-for-short-hair-04.webp" alt="Robe belt draped over the head with short hair sections wrapped around each side and clipped" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The robe-belt method from social media works on short hair if you treat it as two separate wraps rather than one continuous one. Drape the belt as usual, but wrap each side's sections only until they run out — then pin the wrapped bundle to the head with a large clip instead of continuing to wind imaginary hair. The pinning is not optional at this length; an unpinned robe wrap on a bob is on the pillow by 2 a.m.
 
 **Best for:** lobs and longer bobs. **Result:** loose, face-framing waves. **Time:** 5–6 hours or overnight.

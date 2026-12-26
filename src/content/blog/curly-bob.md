@@ -42,6 +42,8 @@ It works best on 3a–3b spirals, whose curl diameter gives the perimeter a natu
 
 ## 3. Stacked Curly Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-bob/curly-bob-07.webp" alt="Woman wearing a stacked curly bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Stacking — shorter, graduated layers at the back that build height at the crown and let the front fall longer — is the curly bob's best structural tool, because it puts volume where curls usually lack it (the back of the head) and removes it where they hoard it (the ends at the sides).
 
 On curls the graduation must be gentler than on straight hair. An aggressive stack cut wet will dry into a stepped ledge; cut dry, with each layer checked against the curl's natural fall, it produces a rounded, lifted back that grows out gracefully. This is the shape to choose if your curls are heavy at the ends and flat at the roots. The full breakdown of the graduation, including how it differs from the A-line, is in our [stacked bob haircut](/hairstyles/bangs-bobs/stacked-bob-haircut/) guide.
@@ -58,12 +60,16 @@ Long layers through the last few centimetres keep the ends from forming a solid 
 
 ## 5. Curly Bob with Fringe
 
+
+<figure class="article-image"><img src="/images/articles/curly-bob/curly-bob-08.webp" alt="Woman wearing a curly bob with fringe hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A curly fringe is not a contradiction — it is a commitment to cutting it dry and leaving it long. The fringe should be cut curl by curl at least a couple of centimetres past where you want it to sit, because it will spring up the moment it dries, and individual curls in a fringe dry at different rates on different days.
 
 Worn right, it is the highest-character version of the curly bob: a soft cluster of spirals across the forehead, usually parted informally by the curls themselves rather than styled into place. It suits 3a–3c patterns best; on 2c waves the fringe tends to fall straight and separate, and on 4a coils it becomes a shaped halo — beautiful, but a different look than most people picture. Refresh it with water and a fingertip twist rather than heat, and never let anyone thin it with a razor, which frays curl ends into frizz.
 
 ## 6. Asymmetric Curly Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-bob/curly-bob-09.webp" alt="Woman wearing an asymmetric curly bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 One side longer, one side tucked or cut closer — asymmetry gives curly bobs a deliberate edge that survives the curls' natural irregularity. Because no two curls dry identically anyway, an intentionally uneven shape hides the daily unevenness instead of fighting it.
 
 The longer side sweeps across the jaw; the shorter side sits above the ear or tucks behind it. It works across 2c–3c patterns and is a smart choice if one side of your head grows denser than the other — a common curly reality that symmetrical cuts expose.
@@ -80,6 +86,8 @@ For maximum lift, this version is cut slightly shorter at the crown with rounded
 
 ## 8. French Curly Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-bob/curly-bob-10.webp" alt="Woman wearing a french curly bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The French bob — jaw length, a little undone, traditionally paired with a fringe — translates surprisingly well to curls, because its whole aesthetic is hair that looks grown rather than engineered. On curls it sits at jaw to chin length with a soft, slightly irregular perimeter and optional loose fringe pieces.
 
 It suits 2c–3b patterns whose curls can hold the compact, rounded outline. The maintenance is refreshingly French too: it is meant to look better slightly slept-in, so day-two hair is the point rather than the problem. Keep the perimeter a touch longer than the classic French length to absorb shrinkage.
@@ -94,6 +102,8 @@ A softened version works. Keep the angle gentle — back a few centimetres short
 
 ## 10. Short Curly Crop-Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-bob/curly-bob-11.webp" alt="Woman wearing a short curly crop-bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This is the border country between a bob and a pixie: above the jaw, often with the back and sides cut closer, but keeping enough top length for the curls to form complete spirals. The defining line is length on top — if the curls can still coil fully and be styled as curls, it is a crop-bob; once the top is cut too short for a full curl rotation, you have crossed into pixie territory.
 
 That crossing is worth making deliberately, not accidentally, because the grow-out and upkeep differ. If you are weighing the shorter end, our [curly pixie cuts](/hairstyles/bangs-bobs/curly-pixie-cuts/) guide covers the true pixie versions. The crop-bob suits 3b–4a patterns particularly well, since tighter curls hold the cropped silhouette with almost no styling.

@@ -70,36 +70,48 @@ Ask for a short crop with clean edges, a natural (not squared) hairline, and the
 
 ## 7. Short Pixie With a Side-Swept Top
 
+
+<figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-07.webp" alt="Short pixie cut with tapered sides and a longer top swept diagonally across the forehead" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Even at cropped length, a little direction on top changes the mood. Here the top is cut to sweep diagonally across the forehead, with the sides kept close so the sweep is the only movement in the cut.
 
 Ask for a short pixie with the top left around two inches and cut to fall to your preferred side, with a tapered nape. Style it by blow-drying the top across with your fingers for ten seconds, then smoothing a touch of cream over the surface. If your hair has a stubborn cowlick at the front, tell your stylist — the sweep should follow it, not fight it.
 
 ## 8. Close-Cropped Pixie for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-08.webp" alt="Close-cropped pixie cut for fine light brown hair with a short wispy fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair often looks its thickest when it is cut very short. A close crop removes the wispy ends that make fine hair look sparse, and short layers at the crown lift what is there, so the whole head reads fuller.
 
 Ask for a cropped pixie with short crown layers and the ends kept blunt for density — no aggressive thinning, which makes fine hair stringier. Our guide to [pixie cuts for fine hair](/hairstyles/bangs-bobs/pixie-cuts-for-fine-hair/) goes deeper on keeping fullness. Style with volumizing mousse on damp hair and the lightest paste on the tips; heavy wax collapses this cut in minutes.
 
 ## 9. Short Pixie for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-09.webp" alt="Short pixie cut for thick black hair with tapered sides and a fuller textured top" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair is made for a short crop, as long as the bulk is managed. The sides and nape are tapered close and weight is removed through the interior, so the silhouette stays neat instead of puffing into a rounded helmet.
 
 Ask your stylist to debulk through the sides and back while keeping the top short but not shaved, and to taper the nape tight so it does not kick out as it grows. Styling is minimal: a smoothing cream if your hair frizzes, or matte paste to direct the top. Thick hair shows growth quickly, so plan on trims every 4 weeks to hold the shape.
 
 ## 10. Short Curly Pixie Crop
 
+
+<figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-10.webp" alt="Short curly pixie crop with defined curls on top and tapered sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curls cropped short become pure shape: a rounded, close silhouette with the curl pattern doing all the decorating. The sides are cut tight so the top can spring up, and the result is joyful, low-effort hair that looks intentional from every angle.
 
 Ask for a dry cut from a stylist experienced with curls, keeping enough length on top for a full curl to form — cut too short and curls stand straight up. [Curly pixie cuts](/hairstyles/bangs-bobs/curly-pixie-cuts/) has more curl-specific shapes to show your stylist. Style with curl cream scrunched into damp hair, then leave it alone; touching drying curls is what creates frizz.
 
 ## 11. Short Silver Pixie Crop
 
+
+<figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-11.webp" alt="Short silver pixie crop with a softly swept top on a woman over 60" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Grey and silver hair looks exceptional cropped short. The close cut shows off the color's natural dimension — the mix of silver, white and darker strands reads like deliberate highlights — and the clean shape keeps it modern rather than matronly.
 
 Ask for a classic cropped pixie with a tapered nape, and talk about a purple shampoo to keep the silver bright. For more ideas at every length, see [pixie cuts for women over 60](/hairstyles/bangs-bobs/pixie-cuts-for-women-over-60/). Style with a small amount of shine cream, since silver hair reflects less light and can look dry without it.
 
 ## 12. Soft Short Pixie With Wispy Edges
 
+
+<figure class="article-image"><img src="/images/articles/short-pixie-cuts/short-pixie-cuts-12.webp" alt="Soft short blonde pixie cut with feathered wispy edges and fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The gentlest crop here keeps everything short but finishes the edges — around the ears, at the nape, along the hairline — with soft, wispy points instead of a clean line.
 
 Ask for a short pixie with softened, point-cut edges and a slightly longer crown so the top has a little give. Style it with your fingers and a touch of styling cream, pushing the top forward for a soft fringe effect. It grows out kindly, too: the wispy edges blur into the next stage instead of announcing that you are overdue for a trim.

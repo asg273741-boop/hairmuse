@@ -32,14 +32,20 @@ For loose curls and waves (type 2 to early type 3), a wavy pixie keeps more leng
 
 ## 3. Long Curly Pixie
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-01.webp" alt="Woman wearing a long curly pixie hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Leave the top long — fringe brushing the eyebrows or falling toward the cheekbones — and the cut gains drama and versatility. A long curly pixie can be pushed back, parted, or worn forward as a full curly fringe. It connects naturally to the straighter versions in our [long pixie cuts guide](/hairstyles/bangs-bobs/long-pixie-cuts/), with the same shapes adjusted for shrinkage.
 
 ## 4. Curly Pixie with a Curly Fringe
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-02.webp" alt="Woman wearing a curly pixie with a curly fringe hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A fringe cut from your own curls, worn forward, is the signature detail of the moment. The fringe must be cut dry, curl by curl, and left longer than looks right in the chair — it will spring up. Worn well, it softens the forehead and makes the whole cut feel intentional rather than accidental.
 
 ## 5. Tapered Curly Pixie
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-03.webp" alt="Woman wearing a tapered curly pixie hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The sides and back are tapered very close — sometimes faded — while the top keeps full curly length. The contrast shows off the curl pattern at its most dramatic and removes bulk where curly hair tends to widen. A strong choice for round faces, because the close sides keep the silhouette narrow while the top adds height.
 
 ## 6. Curly Pixie for Thick Hair
@@ -56,30 +62,42 @@ For curls that prefer clumps and pieces over uniform ringlets, a textured pixie 
 
 ## 8. Curly Pixie Bob
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-04.webp" alt="Woman wearing a curly pixie bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Let the front grow toward bob length while the nape stays pixie-short, and curly hair gets a shape with swing. The weight of the longer front stretches the curl slightly, so this version reads a touch looser and more polished than a true pixie. Compare the straighter shapes in our [pixie bob haircuts guide](/hairstyles/bangs-bobs/pixie-bob-haircuts/).
 
 ## 9. Very Short Curly Crop
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-05.webp" alt="Woman wearing a very short curly crop hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Cut close all over, with just enough length on top for the curl to declare itself. This is the lowest-maintenance curly short cut — no fringe to manage, no styling beyond moisture — and it puts the focus entirely on your face and bone structure. It also grows into every other style on this list, in order.
 
 ## 10. Curly Pixie with Shaved or Undercut Detail
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-06.webp" alt="Woman wearing a curly pixie with shaved or undercut detail hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A small undercut at the nape or above one ear removes the bulkiest part of curly hair and adds an edge that contrasts beautifully with soft curls on top. Start with the nape only if you are unsure — it is invisible when the top is worn down and easy to grow back.
 
 ## 11. Curly Pixie for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-07.webp" alt="Woman wearing a curly pixie for fine hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine curly hair has a double challenge: the curls need enough length to form, but fine strands go limp and see-through if the top is left too long and heavy. The shape that works keeps the top at a moderate length — just past one full curl rotation — with soft internal layers that encourage the curls to stack and lift at the root instead of lying flat against the scalp. The sides stay neat but not skin-close, because very short sides on fine hair can look sparse rather than sleek.
 
 Styling is about lightness. A pea-sized amount of curl cream or a mousse worked into soaking-wet hair gives definition without weighing fine curls down, and diffusing upside down for the first few minutes builds crown volume that air-drying rarely delivers. If your hair is fine but only loosely wavy, the gentler shapes in our [pixie cuts for fine hair guide](/hairstyles/bangs-bobs/pixie-cuts-for-fine-hair/) use the same volume tricks at slightly longer lengths.
 
 ## 12. Salt-and-Pepper Curly Pixie
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-08.webp" alt="Woman wearing a salt-and-pepper curly pixie hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Grey and silver curls are often drier and wirier than the hair they replace, and a pixie is one of the best cuts for showing them off: the short length removes the oldest, most porous ends, and the mix of silver, white, and remaining natural colour reads as deliberate dimension rather than regrowth. Keep the top long enough for the curls to form properly and let the sides taper softly — a harsh fade can make wiry grey hair stick out instead of lying in pattern.
 
 The maintenance is mostly moisture. A richer leave-in than you used on younger hair, applied to wet curls, plus a purple shampoo once a week or so to stop silver tones yellowing, keeps the colour bright. Many of the shapes here translate directly to mature hair; our [pixie cuts for women over 60](/hairstyles/bangs-bobs/pixie-cuts-for-women-over-60/) covers the same territory with softer outlines and fringe options.
 
 ## 13. Asymmetrical Curly Pixie
 
+
+<figure class="article-image"><img src="/images/articles/curly-pixie-cuts/curly-pixie-cuts-09.webp" alt="Woman wearing an asymmetrical curly pixie hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 An asymmetrical curly pixie keeps one side close and lets the other side fall longer, usually with a deep side part so the curls sweep across the forehead in a single dramatic curve. The imbalance suits curly hair particularly well, because the longer side has the weight and length for full ringlets while the short side keeps the silhouette clean — the contrast does the styling work before you touch any product.
 
 Ask for the long side to be cut dry and left a little longer than your target, since the sweep will spring up and pull back as it dries. Day to day, this is a refresh-and-go shape: mist the long side, re-scrunch, and let the part fall where it was cut to fall. It also grows out gracefully, passing through a curly pixie bob stage on the longer side before it needs reshaping.

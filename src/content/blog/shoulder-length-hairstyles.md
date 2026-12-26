@@ -68,36 +68,48 @@ Ask for a dry cut from a curl-experienced stylist, with length judged dry and cu
 
 ## 7. Shoulder-Length Shag
 
+
+<figure class="article-image"><img src="/images/articles/shoulder-length-hairstyles/shoulder-length-hairstyles-07.webp" alt="Shoulder-length shag haircut with choppy layers and a curtain fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The shag brings heavy layering, feathered ends and usually a wispy fringe to shoulder length — all texture and attitude. It is the best option here for fine hair that falls flat, because the short crown layers build volume a one-length cut cannot, and square faces benefit from the softness at the jaw.
 
 Ask for razored or point-cut crown layers, length at the shoulders, and decide honestly about the fringe — a fringe-free version keeps most of the effect. Effort is genuinely low: it is designed to look good air-dried with texture spray, and grows out well over ten to twelve weeks.
 
 ## 8. A-Line Shoulder Cut
 
+
+<figure class="article-image"><img src="/images/articles/shoulder-length-hairstyles/shoulder-length-hairstyles-08.webp" alt="A-line shoulder cut in profile with a shorter back angling to longer front sections" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 An A-line cut is shorter at the back and angles down to longer pieces at the front, creating a diagonal that elongates the neck and slims the jawline. At shoulder length the angle is gentler than on a bob, so it stays wearable anywhere while looking deliberate. Round and full faces suit it especially well, since the long front pieces draw the eye downward.
 
 Ask for subtle graduation — front at the collarbone, back a couple of inches higher — and bring photos, because "how angled" is hard to convey in words. Effort is low; a smooth blow-dry shows the line best. Trim every six to eight weeks, since the angle is the style.
 
 ## 9. Face-Framing Layers at Shoulder Length
 
+
+<figure class="article-image"><img src="/images/articles/shoulder-length-hairstyles/shoulder-length-hairstyles-09.webp" alt="Shoulder-length hair with face-framing layers starting at the cheekbones" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This cut keeps the body mostly one length and concentrates the shaping around the face: graduated pieces starting at the cheekbones or jaw, cascading into the length. It softens a strong jaw and adds movement exactly where people look first, without layers everywhere. Square and heart-shaped faces benefit most; every hair type can wear it.
 
 Ask your stylist to start the framing at the feature you want to highlight — cheekbone for lift, jaw for softness — connected gradually so there is no shelf. Effort is minimal; the framing falls into place alone, though a quick large-barrel bend on the front pieces looks intentional. It is also the easiest cut here to grow out.
 
 ## 10. Shoulder-Length With a Side Part
 
+
+<figure class="article-image"><img src="/images/articles/shoulder-length-hairstyles/shoulder-length-hairstyles-10.webp" alt="Shoulder-length auburn waves with a deep side part" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Changing the part is the fastest transformation on this list: a deep side part creates instant root volume, a sweeping diagonal across the forehead, and an asymmetry that makes a simple cut look styled. It is particularly good for round faces, where the diagonal breaks up symmetry, and for fine hair, since hair flipped against its growth direction stays lifted.
 
 No special cut is required — just a clean perimeter and enough top length to sweep. Train the part by blow-drying it in the new direction for a week; after that, effort is two minutes of root direction plus volumizing spray if your hair is fine. Flip sides on day two for a free volume reset.
 
 ## 11. Sleek Straight Shoulder Cut
 
+
+<figure class="article-image"><img src="/images/articles/shoulder-length-hairstyles/shoulder-length-hairstyles-11.webp" alt="Sleek straight shoulder-length cut with a centre part and blunt ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Worn bone-straight with a glass finish, shoulder-length hair becomes a minimalist statement: the collarbone-skimming line and the shine do all the talking. It suits oval and long faces and is the most office-polished option here. Naturally straight hair gets it almost free; wavy hair needs more heat work, and honest expectations on humid days.
 
 Ask for a blunt or minimally layered base — a sleek finish exposes every uneven end. The effort is styling: paddle-brush blow-dry, flat-iron finish, heat protectant every time, because this look shows damage first. A drop of shine serum completes it, and it holds until the next wash.
 
 ## 12. Textured-Ends Shoulder Cut
 
+
+<figure class="article-image"><img src="/images/articles/shoulder-length-hairstyles/shoulder-length-hairstyles-12.webp" alt="Shoulder-length cut with textured piecey ends and light waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Textured ends split the difference between blunt and layered: the interior stays mostly one length, but the last inch or two is point-cut into soft, piecey separation. The hair moves like a layered cut without losing blunt density, and loses the "helmet" edge one-length hair can get at this length. It suits thick hair needing lightened ends and fine hair wanting movement.
 
 Ask for point-cutting on the ends only, and say clearly the perimeter stays — texture should show in how the hair moves, not a thinned hemline. Effort is low: texture paste or sea salt spray scrunched through the ends is the whole routine. It is also an easy update to request at a regular trim.

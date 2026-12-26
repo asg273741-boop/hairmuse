@@ -50,13 +50,23 @@ The basic anchor above is a chassis you can dress up or down. Once the centre po
 
 **Twisted sections.** Instead of gathering the two side sections loosely, twist each one away from the face as you bring it back. The twists add texture that photographs beautifully and hide the elastic even before the accessory goes on.
 
+<figure class="article-image"><img src="/images/articles/wedding-guest-half-up-waves/wedding-guest-half-up-waves-01.webp" alt="Wedding guest half-up waves with twisted sections pinned at the back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 **A small braid on one side.** Braid one side section before pinning it, and leave the other side smooth. The asymmetry looks deliberate and suits rustic or outdoor weddings particularly well.
+
+<figure class="article-image"><img src="/images/articles/wedding-guest-half-up-waves/wedding-guest-half-up-waves-02.webp" alt="Wedding guest half-up waves with a small braid along one side" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 **Half-up topknot.** If your hair is long and heavy, coil the centre ponytail into a small bun and pin the waves loose beneath it. This takes weight off the anchor and gives the style a modern edge.
 
+<figure class="article-image"><img src="/images/articles/wedding-guest-half-up-waves/wedding-guest-half-up-waves-03.webp" alt="Wedding guest half-up topknot with long soft waves flowing below" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 **Soft volume at the crown.** Gently backcomb the top section before gathering it, then smooth the surface with the side of a brush. A little height at the crown balances a full skirt or a statement necklace.
 
+<figure class="article-image"><img src="/images/articles/wedding-guest-half-up-waves/wedding-guest-half-up-waves-04.webp" alt="Wedding guest half-up waves with soft volume lifted at the crown" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 **Scattered pins instead of one accessory.** Replace the single comb with three or four small pearl or crystal pins dotted along the join. It reads as more relaxed and works when a larger accessory would fight with your earrings.
+
+<figure class="article-image"><img src="/images/articles/wedding-guest-half-up-waves/wedding-guest-half-up-waves-05.webp" alt="Wedding guest half-up waves with scattered pearl pins across the pinned section" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 ## Match the style to the wedding
 

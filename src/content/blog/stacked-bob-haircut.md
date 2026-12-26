@@ -37,12 +37,16 @@ This is the easiest stacked bob to live with. It suits most hair types with natu
 
 ## 3. Stacked Bob with Side-Swept Fringe
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-07.webp" alt="Stacked bob with a side-swept fringe swept diagonally across the forehead" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A deep side part and a long, swept fringe soften the precision of the stack. The fringe falls diagonally across the forehead and blends into the longer front section, which breaks up the symmetry and makes the cut feel more relaxed.
 
 This pairing works well if a centre part feels too exposed or your forehead is on the higher side. The swept fringe also gives fine hair at the front something to do — instead of hanging in two flat curtains, it moves as one shaped piece.
 
 ## 4. Stacked Bob with Full Fringe
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-08.webp" alt="Stacked bob with a full straight fringe and graduated back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A straight, full fringe with a stacked back is a strong, deliberate look: blunt across the forehead, rounded and full behind. The contrast between the sharp fringe line and the soft graduated back is what makes it striking.
 
 It suits straighter hair best, because the fringe needs to sit flat and even to keep the effect. Be honest about the fringe commitment — full fringes need a quick trim every few weeks to stay above the eyes, on top of the stack's own upkeep.
@@ -57,6 +61,8 @@ Choose this if you like drama and definition. The steeper the angle, the more th
 
 ## 6. Stacked Lob
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-09.webp" alt="Stacked lob in profile with collarbone-length front and shorter stacked back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The stacked lob keeps the graduated back but lets the front grow to collarbone length or just above. The stack is shallower than in a short bob — there's simply more length to distribute — but the back still lifts instead of hanging flat.
 
 This is the version for anyone nervous about going short. You keep length to tie back at the front, the nape stays neat and close, and it grows into an ordinary lob without an awkward stage.
@@ -71,6 +77,8 @@ Ask for a moderate stack and minimal texturising — over-thinning fine hair und
 
 ## 8. Stacked Bob for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-10.webp" alt="Stacked bob for thick black hair with voluminous graduated layers at the back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair holds a stack beautifully because there's enough density to build a real rounded shape. The graduation also removes serious bulk from the nape, which makes thick hair feel lighter and cooler, especially in summer.
 
 The watch-out is width: a full stack on very thick hair can puff out at the sides if the graduation is too aggressive. Ask your stylist to soften the silhouette with internal layering so the shape stays curved rather than triangular.
@@ -93,18 +101,24 @@ Fine highlights woven through the stack give a subtle effect; chunkier ribbons o
 
 ## 11. Chin-Length Stacked Bob
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-11.webp" alt="Chin-length stacked bob in profile with a shorter graduated back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The chin-length version is the balanced middle: front points that just graze the chin, a clear stack behind, and nothing long enough to tuck or tie. It frames the jaw neatly and keeps the proportions of the cut obvious.
 
 It's a good choice for petite features, where longer front points can overwhelm, and for anyone who wears glasses — the front sections end right at the frame line rather than fighting with it. The trade-off is zero versatility for updos.
 
 ## 12. Stacked Bob with Undercut Nape
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-12.webp" alt="Stacked bob from behind showing a shaved undercut nape beneath the layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Here the very bottom of the nape is clipped short — sometimes to a visible undercut — beneath the stacked layers above it. The stack sits on top like a shelf of fuller hair, and the neckline underneath stays clean and sharp.
 
 This version suits very thick hair (the undercut removes the bulkiest part entirely) and anyone who likes an edge to their cut. It is the highest-maintenance option here: the clipped section shows regrowth within a couple of weeks.
 
 ## 13. Textured, Wispy Stacked Bob
 
+
+<figure class="article-image"><img src="/images/articles/stacked-bob-haircut/stacked-bob-haircut-13.webp" alt="Textured wispy stacked bob with piecey ends and a graduated back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The softest take on the style: the stack is there, but the ends are point-cut and feathered so the outline looks wispy rather than sculpted. The back still lifts, but the finish is piecey and undone instead of polished.
 
 Choose this if the classic stacked bob looks too "done" for your taste. It also grows out the most forgivingly of all twelve, because there's no hard line to lose — the shape just gradually softens into a textured bob.

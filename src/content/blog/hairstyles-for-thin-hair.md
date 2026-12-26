@@ -85,36 +85,48 @@ Ask your stylist to be honest about your ends: if the last two inches are see-th
 
 ## 7. A-Line Bob
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thin-hair/hairstyles-for-thin-hair-07.webp" alt="A-line bob for fine thin hair with a shorter back and longer sleek front pieces" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The A-line bob is cut shorter at the back and angles down to longer pieces at the front, stacking weight where thin hair needs it most, at the crown and nape. The graduated back creates natural lift and a dense, rounded silhouette. It is a strong pick if the back of your hair looks flatter than the front.
 
 Ask for gentle graduation rather than a dramatic stacked angle, which can expose the nape on very fine hair. The shape does most of the work, so styling is a simple blow-dry lifting the back with a small round brush. It sits nicely among the classic [short haircuts for women](/hairstyles/bangs-bobs/short-haircuts-for-women/) if you are comparing short options.
 
 ## 8. Curtain Bangs on a Mid-Length Cut
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thin-hair/hairstyles-for-thin-hair-08.webp" alt="Curtain bangs on a mid-length cut with soft layers in fine thin hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curtain bangs borrow hair from the top and bring it forward, which does two things: it frames the face, and it makes the front of the hair look substantially thicker, exactly where thinning tends to show first. It suits most face shapes, especially longer and heart-shaped ones.
 
 Ask for bangs that start long, around the cheekbones, so you can judge the look before committing shorter. The styling commitment is small but real: curtain bangs need a quick blow-dry with a round brush, away from the face, or they will split and lie flat by midday.
 
 ## 9. Short Shag With Feathered Top Layers
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thin-hair/hairstyles-for-thin-hair-09.webp" alt="Short shag for thin hair with feathered top layers and a piecey fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The shag seems to break the rules, it is layered, but a short shag keeps every layer up top, where feathering creates airy movement, while the length stays short enough that the ends never look straggly. It suits wavy hair particularly well and anyone who dislikes polished styling.
 
 Ask for layers concentrated through the crown with the perimeter left as full as your hair allows, and say clearly that you do not want the ends thinned. Scrunch in a light mousse and air-dry or diffuse; this is one of the few thin-hair cuts that improves with rough handling.
 
 ## 10. Bixie (Bob-Pixie)
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thin-hair/hairstyles-for-thin-hair-10.webp" alt="Bixie bob-pixie cut for fine thin hair with a cropped back and longer front pieces" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The bixie sits between a bob and a pixie: short and lifted at the back like a pixie, with bob-length pieces left around the face. For thin hair it is the best of both, the short back keeps everything light and buoyant, while the longer front stops the cut looking severe or sparse at the hairline. It suits most ages and face shapes.
 
 Ask your stylist to keep the front pieces blunt and the back softly textured. It is also a forgiving grow-out cut if you are transitioning between a pixie and a bob. Style with root-lifting spray and rough-dry, tucking one side behind the ear.
 
 ## 11. Sleek Shoulder Cut With Face-Framing
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thin-hair/hairstyles-for-thin-hair-11.webp" alt="Sleek shoulder-length cut with face-framing layers in fine thin hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 If you love a smooth, glossy finish, this cut delivers it without sacrificing fullness: shoulder-length hair kept one-length through the back, with just a few face-framing pieces cut into the front. The framing adds shape where you see it, while the back keeps all its weight. It suits straight and slightly wavy hair and oval or square faces.
 
 Ask for framing that starts at the chin, not the cheekbone, shorter pieces at the front are where thin hair starts to look piecey. If you use a shine serum, apply it only to the last few inches; product at the roots undoes the sleek-but-full balance.
 
 ## 12. Short Layered Cut for Thin Hair Over 60
 
+
+<figure class="article-image"><img src="/images/articles/hairstyles-for-thin-hair/hairstyles-for-thin-hair-12.webp" alt="Short layered cut for thin silver hair on a woman over 60" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Hair often gets finer with age, and the most flattering response is a short cut with soft layers through the crown and a little length left around the face. The crown layers lift where hair tends to flatten, and the shorter length removes the fragile ends that make mature hair look wispy. It is polished, easy to keep, and works beautifully with natural grey.
 Ask for layers that are long and soft rather than choppy, and keep the fringe area full. For more age-specific inspiration, our roundup of [pixie cuts for women over 60](/hairstyles/bangs-bobs/pixie-cuts-for-women-over-60/) covers the short end in depth. Styling is light mousse and a two-minute blow-dry lifting the crown.
 

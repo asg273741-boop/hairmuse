@@ -68,36 +68,48 @@ Ask for a chin length bob with minimal layering and say explicitly that you do n
 
 ## 7. Curly Chin Length Bob
 
+
+<figure class="article-image"><img src="/images/articles/chin-length-bob/chin-length-bob-07.webp" alt="Woman wearing a curly chin length bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 On curly hair, a chin length bob becomes a rounded, sculptural shape that frames the face with volume on both sides. It flatters oval, heart and longer faces, and the shorter length stops curls from being pulled straight by their own weight, so the pattern springs up and looks more defined. For a fuller curl-specific breakdown, see our [curly bob](/hairstyles/bangs-bobs/curly-bob/) guide.
 
 Ask for a dry cut, curl by curl, with the finished dry length sitting at the chin — wet curls shrink significantly as they dry, so cutting to chin length wet can leave you much shorter than planned. Style with your usual curl routine, diffuse or air-dry without touching, and avoid thinning the ends, which invites frizz.
 
 ## 8. Layered Chin Length Bob
 
+
+<figure class="article-image"><img src="/images/articles/chin-length-bob/chin-length-bob-08.webp" alt="Woman wearing a layered chin length bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Layers through the back and sides give a chin length bob movement, lift at the crown and a softer outline. This version suits thick hair that would otherwise puff into a triangle, and anyone who air-dries daily and wants the shape built into the cut rather than created with hot tools every morning.
 
 Ask for soft layers that start below the cheekbones, keeping enough weight at the perimeter so the chin length line still reads clearly. If you want volume concentrated at the back instead, a [stacked bob](/hairstyles/bangs-bobs/stacked-bob-haircut/) graduates the nape more dramatically. Style layered versions with a round-brush blow-dry or scrunch in a light mousse and let your natural texture do the work.
 
 ## 9. Side-Part Chin Length Bob
 
+
+<figure class="article-image"><img src="/images/articles/chin-length-bob/chin-length-bob-09.webp" alt="Woman wearing a side-part chin length bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Simply moving the parting changes the whole mood. A deep side part lifts the roots, adds asymmetry and creates a sweeping front section that softens the straight edge. It suits round and square faces, where the diagonal line adds visual length, and hair that tends to fall flat at the crown.
 
 The cut itself stays the same, so ask for it balanced so you can flip the parting either way, with no shorter front pieces carved in on one side. Dry the parting in the opposite direction first, then flip it over for root lift, and tuck the lighter side behind your ear to show off the chin length line.
 
 ## 10. Blunt Chin Length Bob
 
+
+<figure class="article-image"><img src="/images/articles/chin-length-bob/chin-length-bob-10.webp" alt="Woman wearing a blunt chin length bob hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The blunt version takes the classic and removes every softening detail: one length, a straight horizontal edge, no layers and no texturising through the ends. It is the sharpest, most fashion-forward take on the cut, makes hair look thicker, and suits oval and heart faces with straight or gently wavy hair.
 
 Ask for blunt ends in those exact words, and confirm the edge will sit level with your chin all the way around. Styling is disciplined but quick: a smooth blow-dry with a paddle brush, a flat iron through the ends if needed, and a gloss finish. Plan trims every six to eight weeks, because uneven growth shows immediately on a straight line.
 
 ## 11. Chin Length Bob With Highlights
 
+
+<figure class="article-image"><img src="/images/articles/chin-length-bob/chin-length-bob-11.webp" alt="Woman wearing a chin length bob with highlights hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Colour placement can do as much shaping work as the cut itself. Highlights through the front and top layers brighten the face, add dimension to a one-length shape, and make fine hair look like it has more depth. Balayage-style lighter ends also soften the perimeter, which suits anyone who finds a solid colour at chin length a little stark.
 
 Ask your colourist to keep the brightest pieces around the face and through the top, with depth left underneath so the shape does not look flat. Because the ends are the oldest, most processed part of the hair, keep up with conditioning treatments and regular trims so the edge stays clean rather than frayed.
 
 ## 12. Chin Length Bob for Women Over 50
 
+
+<figure class="article-image"><img src="/images/articles/chin-length-bob/chin-length-bob-12.webp" alt="Woman wearing a chin length bob for women over 50 hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A chin length bob is quietly one of the most flattering cuts over 50. The length lifts the face, draws attention to the jawline rather than the neck, and the fuller edge helps hair that has become finer with age look denser. It works beautifully in silver and grey, where shine shows off the clean line, and a side parting tends to be kinder than a centre one.
 
 Ask for the length to sit at or just below the chin, with no wispy layering around the face, which can emphasise fine lines instead of softening them. Keep styling simple and polished: a smooth blow-dry, minimal heavy product, and trims every six to eight weeks so the shape always looks intentional.

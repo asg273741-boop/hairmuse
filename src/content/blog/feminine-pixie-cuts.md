@@ -137,6 +137,8 @@ A pixie can work beautifully at any age. For women over 50, softer layers and a 
 
 ## 17. Undone Feminine Pixie
 
+
+<figure class="article-image"><img src="/images/articles/feminine-pixie-cuts/feminine-pixie-cuts-51.webp" alt="Woman wearing an undone feminine pixie hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 An undone pixie looks intentionally relaxed. Instead of every strand being placed perfectly, the haircut has:
 
 - subtle separation

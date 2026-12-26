@@ -70,36 +70,48 @@ Ask for short textured layers with the ends kept intact for density, and say it 
 
 ## 7. Textured Pixie for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-07.webp" alt="Textured pixie cut for thick black hair with chunky piecey layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair can overwhelm a pixie and puff into a helmet shape when it is cut blunt. Texture is the fix: internal layers, sliced ends and a tapered back remove bulk while keeping fullness on top, where it looks good. The result is a clean silhouette that doesn't fight you every morning.
 
 Ask your stylist to remove weight through the sides and back, keep the top textured but not short, and taper the nape close. Styling is minimal — a smoothing cream if your hair frizzes, or paste to define the top. Trims every 5 weeks stop the shape widening as it grows.
 
 ## 8. Curly Textured Pixie
 
+
+<figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-08.webp" alt="Curly textured pixie cut with defined curls and tapered sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 On curly hair, texture isn't added with a razor — it comes from cutting curls so they stack, spring and separate naturally. A good curly pixie is usually cut dry, curl by curl, with shorter sides and a fuller, rounded top that lets the curl pattern show. The shape celebrates volume instead of controlling it.
 
 It suits anyone with natural curls or strong waves who wants short hair without a daily battle; [curly pixie cuts](/hairstyles/bangs-bobs/curly-pixie-cuts/) has more curl-specific shapes. Ask for a dry cut from a stylist who works with curls, keeping the top long enough for a full curl to form. Style with curl cream scrunched in, then air-dry or diffuse.
 
 ## 9. Textured Pixie Bob (Bixie)
 
+
+<figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-09.webp" alt="Textured pixie bob bixie cut with a short top and longer jaw-length sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The bixie sits between a pixie and a bob: longer than a true pixie, especially around the ears and nape, but layered and textured like one. You get a soft outline that brushes the jaw with choppy movement through the top and ends — and it is the easiest style here to grow out, because it is already halfway to a bob.
 
 It suits first-timers and anyone who wants something softer; round and square faces often love the face-framing length. Ask for a pixie bob with textured layers and a slightly longer nape. Styling is a rough blow-dry and paste through the ends, with trims every 6 to 8 weeks.
 
 ## 10. Asymmetrical Textured Pixie
 
+
+<figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-10.webp" alt="Asymmetrical textured pixie cut with one cropped side and a long piecey fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 One side cropped close, the other left long and sweeping — asymmetry plus choppy texture makes this the most fashion-forward cut here. The long side falls diagonally across the face, which slims and lengthens, while the short side keeps it sharp.
 
 It flatters round and square faces particularly well, because the diagonal line breaks up width. Ask your stylist to map the asymmetry before cutting — which side is short matters for your parting and any cowlicks. Styling takes a little more intention: blow-dry the long side in its direction of fall and define the ends with wax. Worth it if you like a cut with a point of view.
 
 ## 11. Textured Pixie With Shaved Sides
 
+
+<figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-11.webp" alt="Textured pixie cut with closely shaved sides and a longer piecey top" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Shaved sides take the undercut idea to its boldest point: the sides clipped down to skin or near it, with all the texture living on top. The contrast is dramatic, and the top can be styled soft or spiky depending on your mood. It also showcases earrings and makeup beautifully.
 
 This one suits confident wearers and very thick hair that benefits from serious weight removal. Ask for shaved sides with a textured top, and discuss exactly how high the shave rises — that line decides the whole look. Budget for tidy-ups every 2 to 3 weeks if you want the shave crisp, or let it soften into an undercut between cuts.
 
 ## 12. Grown-Out Textured Pixie
 
+
+<figure class="article-image"><img src="/images/articles/textured-pixie-cuts/textured-pixie-cuts-12.webp" alt="Grown-out textured pixie cut with longer shaggy layers covering the ears" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A few months past a fresh cut, a textured pixie becomes something else: longer, softer, a little shaggy, with the choppy ends now creating a relaxed, romantic shape. Many people like this stage as much as the original cut — texture grows out kindly, with no blunt lines to look wrong.
 
 Wear it as a deliberate style by asking for a "reshape, not a restart": clean the nape and around the ears, refresh the ends, keep the length. Growing toward a bob, this stage bridges into the softer shapes in [feminine pixie cuts](/hairstyles/bangs-bobs/feminine-pixie-cuts/). Styling is the easiest here — a little cream, air-dry, done.

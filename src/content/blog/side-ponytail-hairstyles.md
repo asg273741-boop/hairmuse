@@ -68,36 +68,48 @@ Gather and secure a side ponytail, then add elastics every two to three inches d
 
 ## 7. Low Side Ponytail
 
+
+<figure class="article-image"><img src="/images/articles/side-ponytail-hairstyles/side-ponytail-hairstyles-07.webp" alt="Low side ponytail gathered at the nape with a wrapped base and smooth dark brown tail over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The elegant end of the spectrum: gathered at the nape and swept over one shoulder, it keeps the calm polish of a low ponytail while framing the collarbone. It pairs beautifully with off-shoulder necklines and slip dresses, and it is gentle on the hairline because there is almost no tension.
 
 Brush hair back and toward one side, gather at the nape slightly off-center, and secure with a fabric elastic matching your hair color. Drape the tail over the shoulder and smooth flyaways with a touch of pomade. For maximum polish, wrap a thin strand around the elastic and pin it underneath so the base disappears.
 
 ## 8. High Side Ponytail
 
+
+<figure class="article-image"><img src="/images/articles/side-ponytail-hairstyles/side-ponytail-hairstyles-08.webp" alt="High side ponytail lifted toward the crown with a bouncy curled dark tail falling over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Lift the base toward the crown and angle it to one side, and the mood flips from romantic to energetic. The high side ponytail has a retro, playful bounce — eighties references with modern polish — and shows off length dramatically as the tail falls from height over the shoulder. Thick hair wears it best.
 
 Gather hair high and to one side, above and behind the ear, tilting your head toward that side as you secure it so the base sits tight. A second elastic or crossed pins stop the height sagging. Curl the tail for bounce or flat-iron it sleek; for the centered version, see [high ponytail hairstyles](/hairstyles/updos-buns/high-ponytail-hairstyles/).
 
 ## 9. Side Ponytail With Face-Framing Strands
 
+
+<figure class="article-image"><img src="/images/articles/side-ponytail-hairstyles/side-ponytail-hairstyles-09.webp" alt="Side ponytail with two wispy face-framing strands and a wavy chestnut tail over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Two soft strands left loose at the front make a side ponytail feel styled rather than merely tied. They soften the jawline, balance the asymmetry of the sweep, and blend with curtain bangs or grown-out layers. It is the detail that makes the style work on round and square faces, where a scraped-back front can feel severe.
 
 Before gathering, separate a small section at each temple and clip them forward. Secure the ponytail, release the strands, and shape them with a flat iron — a slight bend away from the face flatters most. Keep them fine and wispy: chunky front sections look unfinished, delicate ones look intentional.
 
 ## 10. Side Ponytail With a Ribbon or Scarf
 
+
+<figure class="article-image"><img src="/images/articles/side-ponytail-hairstyles/side-ponytail-hairstyles-10.webp" alt="Side ponytail tied with a black velvet ribbon bow at the base over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A ribbon or silk scarf at the base turns the simplest side ponytail into a finished hairstyle — and because the base sits near the ear, the bow shows from the front, not hidden at the back. Black velvet reads classic, satin feels dressy, and a printed scarf adds color to a plain outfit.
 
 Secure the ponytail first with an elastic — the ribbon is decoration, not structure — then tie the bow over the band, loops angled slightly forward. For a scarf, loop it through the elastic before knotting and let the ends fall alongside the tail. Keep the hair smooth or softly waved so the accessory stays the focal point.
 
 ## 11. Wedding-Guest Side Ponytail
 
+
+<figure class="article-image"><img src="/images/articles/side-ponytail-hairstyles/side-ponytail-hairstyles-11.webp" alt="Wedding-guest side ponytail with polished dark waves and a pearl pin at the base" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 For weddings and formal events, the side ponytail is a genuine updo alternative: it looks dressed, photographs from the front, and will not compete with a neckline or earrings. The formula is soft crown volume, a low sweep over one shoulder, polished waves, and a wrapped or jeweled base. It also survives dancing better than a half-up style.
 
 Tease the crown lightly, sweep hair to one side keeping the front soft, and secure low behind the ear. Wave the tail with a large-barrel iron, separate the bends with your fingers, and wrap the base with hair or add a pearl pin. Set with flexible-hold spray and crossed pins at the base.
 
 ## 12. Side Ponytail for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/side-ponytail-hairstyles/side-ponytail-hairstyles-12.webp" alt="Loose side ponytail for fine ash-blonde hair with soft crown volume and a waved tail over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair benefits from the side placement: over one shoulder, the tail reads fuller from the front than down the back, and the diagonal sweep creates an illusion of density. The counter-moves are crown volume, texture in the tail, and never pulling tight, which exposes the scalp and flattens everything.
 
 Start with dry shampoo or volumizing powder at the roots, tease the crown lightly, and gather loosely to one side. Wave the tail, or choose the bubble version (style 6), which manufactures volume section by section. A wrapped base hides a thin elastic, and a [rope braid ponytail](/hairstyles/braids/rope-braid-ponytail/) twist makes fine strands look twice as thick.

@@ -68,36 +68,48 @@ It suits anyone whose hair already has movement and who wants a cut that works w
 
 ## 7. Kitty Cut for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/kitty-cut/kitty-cut-07.webp" alt="Kitty cut for fine hair with face-framing layers and full lengths" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine hair is where the kitty cut beats its sister: a wolf cut's heavy layering can leave fine ends looking stringy, but the kitty cut keeps fullness through the lengths and layers mostly around the face. The result is movement and lift without sacrificing density.
 
 Ask for face-framing layers and light layering through the ends only, with no razor and minimal thinning shears — say it plainly, because over-thinning is the one way this cut fails on fine hair. Style with volumizing mousse at the roots and a round-brush blowout; keep heavy oils and creams away from the ends.
 
 ## 8. Kitty Cut for Thick Hair
 
+
+<figure class="article-image"><img src="/images/articles/kitty-cut/kitty-cut-08.webp" alt="Kitty cut for thick hair with deep soft layers and feathered flipped ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Thick hair gets the opposite treatment: here the layers can go deeper, removing weight through the interior so the shape falls softly instead of puffing out. The kitty cut's longer layers suit thick hair better than a blunt cut, which tends to form a heavy triangle.
 
 Ask your stylist to remove internal bulk while keeping the surface smooth, and to feather the ends so they flip rather than sit blunt. Styling is a smoothing cream and a blow-dry with the brush pulling down and out at the ends. Trims every 8 weeks stop the shape widening as it grows.
 
 ## 9. Kitty Cut With Layers
 
+
+<figure class="article-image"><img src="/images/articles/kitty-cut/kitty-cut-09.webp" alt="Kitty cut with distinct blended layer tiers and curtain bangs" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This version turns the layering up — still blended and soft, but with more distinct tiers through the lengths, closer to the layered look of the [butterfly haircut](/hairstyles/haircuts/butterfly-haircut/). It has the most movement and bounce of any style here and shows off a blowout beautifully.
 
 It suits medium to thick hair best, since finer hair can lose fullness with this many tiers. Ask for graduated layers starting at the chin, blended so there are no shelves. Style with a round brush, rolling each section under and releasing, or use a large-barrel iron on the front layers only for a faster finish.
 
 ## 10. 90s Blowout Kitty Cut
 
+
+<figure class="article-image"><img src="/images/articles/kitty-cut/kitty-cut-10.webp" alt="90s blowout kitty cut with big root volume and outward-flipped ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The kitty cut's flipped ends and curtain bangs descend directly from the 90s supermodel blowout, and this version leans all the way in: big, bouncy layers, maximum volume at the roots, and ends curled outward with intention. It is glamorous rather than undone.
 
 It suits medium and long hair with some natural body, and occasions where you want the hair to be the outfit. Ask for long layers with the face-framing pieces cut to flip at the cheekbones. Styling is the full routine — mousse, round-brush blowout section by section, velcro rollers while it cools. Not an everyday five minutes, but worth it when it counts.
 
 ## 11. Kitty Cut Bob-Length
 
+
+<figure class="article-image"><img src="/images/articles/kitty-cut/kitty-cut-11.webp" alt="Bob-length kitty cut with curtain bangs and flipped ends" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 At bob length, the kitty cut becomes a soft, layered bob with curtain bangs and flipped ends — shorter and bouncier than the classic, but still recognizably the same family. It is a good entry point if you are growing out a bob or not ready for longer layers.
 
 It flatters oval and heart faces, and the face-framing pieces soften a strong jaw. Ask for a chin-to-jaw-length base with blended layers and curtain bangs. Styling is a quick blow-dry flipping the ends out; trims every 6 to 8 weeks keep the bob shape crisp as the layers grow.
 
 ## 12. Kitty Cut With Highlights
 
+
+<figure class="article-image"><img src="/images/articles/kitty-cut/kitty-cut-12.webp" alt="Kitty cut with a bright money piece and highlights through the layers" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Color makes the kitty cut's layers visible. Soft highlights or balayage through the face-framing pieces and ends catch the light exactly where the hair flips, which doubles the sense of movement. A brighter money piece at the front is the most popular version.
 
 It works on any base color — the key is placement along the layers rather than all-over lightening. Ask your colorist to paint the face-framing sections and tips, keeping the roots natural for a soft grow-out. Style as usual; a gloss treatment every few months keeps the highlighted ends shiny instead of straw-like.

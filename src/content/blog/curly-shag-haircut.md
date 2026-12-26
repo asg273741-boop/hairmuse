@@ -68,36 +68,48 @@ A slightly irregular edge is not a flaw, it is the whole point. This version sui
 
 ## 7. Curly Shag for Fine Hair
 
+
+<figure class="article-image"><img src="/images/articles/curly-shag-haircut/curly-shag-haircut-07.webp" alt="Woman wearing a curly shag for fine hair hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Fine curls need a lighter hand. Too many short layers can make fine hair look sparse at the ends, so the shag is adapted with longer, fewer layers concentrated around the face and crown, keeping the perimeter as full as possible. The lift comes from where the layers sit, not from how much hair is removed.
 
 Keep styling lightweight too, a foam or a little curl cream rather than heavy butters, and diffuse upside down briefly to lift the crown.
 
 ## 8. Curly Shag for 3C Curls
 
+
+<figure class="article-image"><img src="/images/articles/curly-shag-haircut/curly-shag-haircut-08.webp" alt="Woman wearing a curly shag for 3C curls hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Tighter 3C curls shrink significantly, sometimes by a third or more of their stretched length, so this version is planned entirely around the dry shape. Layers are cut into the curl pattern itself, building a rounded, lifted silhouette where each curl has room to coil without being weighed down by the hair above it.
 
 The payoff is definition. When 3C curls are layered properly, they stop tangling into one mass and start forming distinct, springy clumps that hold their shape for days. Keep ends dusted regularly and refresh between washes with a water and leave-in mist.
 
 ## 9. Wolf-Leaning Curly Shag
 
+
+<figure class="article-image"><img src="/images/articles/curly-shag-haircut/curly-shag-haircut-09.webp" alt="Woman wearing a wolf-leaning curly shag hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The wolf cut and the shag are close cousins, and on curls the line between them blurs in the best way. A wolf-leaning curly shag pushes the contrast further: shorter, choppier layers through the crown and around the face, with noticeably longer, wispier lengths left underneath and at the back.
 
 Natural texture keeps it from looking severe: curls soften the transition so the shape moves as one. It suits anyone who wants edge up top without giving up length.
 
 ## 10. Curly Shag With Layered Crown
 
+
+<figure class="article-image"><img src="/images/articles/curly-shag-haircut/curly-shag-haircut-10.webp" alt="Woman wearing a curly shag with layered crown hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 If your main complaint is a flat top with all the volume at the ends, a layered crown is the fix to ask for by name. Shorter layers are concentrated at the crown so the curls there spring up and outward, balancing the width at the bottom and giving the whole cut a rounder, more lifted profile.
 
 A few root clips while drying, or diffusing with your head tipped to each side, sets the crown layers where you want them.
 
 ## 11. Curly Shag With Balayage
 
+
+<figure class="article-image"><img src="/images/articles/curly-shag-haircut/curly-shag-haircut-11.webp" alt="Woman wearing a curly shag with balayage hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Color and layering amplify each other on curls. Balayage painted through a curly shag catches the ends of each layer, so the tiers of the cut become visible and the curls look more dimensional, especially in photos. Lighter pieces around the face double as a highlight that brightens the whole shape.
 
 A good colorist paints following where curls fall when dry, not where they stretch when wet. Keep up moisture treatments so lightened ends stay glossy.
 
 ## 12. Curly Shag for Women Over 40
 
+
+<figure class="article-image"><img src="/images/articles/curly-shag-haircut/curly-shag-haircut-12.webp" alt="Woman wearing a curly shag for women over 40 hairstyle" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A curly shag is one of the most flattering cuts at any age, and over 40 it solves several things at once. The layers lift hair away from the face, the softness around the cheekbones and jaw is forgiving, and natural curls need far less heat styling than a sleek cut, which matters more as hair texture changes.
 
 A medium shag with curtain bangs is polished for work and easy on weekends; a shorter version is wash-and-go. If your pattern or density has shifted over time, tell your stylist so layers follow the hair you have now.

@@ -68,36 +68,48 @@ Ask your stylist for a bob shape first, then pixie-style layering through the cr
 
 ## 7. Tapered Curly Crop
 
+
+<figure class="article-image"><img src="/images/articles/short-curly-hairstyles/short-curly-hairstyles-07.webp" alt="Woman with a tapered curly crop, short sides and curly top" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The tapered crop keeps tight, neat sides and a fuller, shaped top, letting your natural coil pattern become the whole statement. It is made for 3C to 4C hair and strong features, and it grows out gracefully because the silhouette is built into the cut.
 
 Ask for clipper or scissor tapering at the sides with the top shaped while dry. Styling effort is the lowest on this list: a moisturizing leave-in and a soft brush or sponge for texture, plus regular trims to keep the taper crisp.
 
 ## 8. Curly Undercut
 
+
+<figure class="article-image"><img src="/images/articles/short-curly-hairstyles/short-curly-hairstyles-08.webp" alt="Woman with voluminous curls on top and a shaved curly undercut side" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A curly undercut removes the hair at the nape or sides while the top stays long enough to tumble over. It is ideal for very thick 3A to 4B curls that feel bulky when short, and it gives square and round faces a longer, leaner outline.
 
 Ask for the undercut to be hidden or visible depending on how bold you want it, and have the top cut dry. Styling focuses only on the top section, which means less product, faster drying and far less heat trapped at the neck in summer.
 
 ## 9. Curly A-Line Bob
 
+
+<figure class="article-image"><img src="/images/articles/short-curly-hairstyles/short-curly-hairstyles-09.webp" alt="Woman with a curly A-line bob, shorter back and longer front" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The A-line bob is shorter at the back and angles down toward longer pieces at the front, creating a polished, deliberate shape. It suits 2B to 3B curls and round or full faces, because the longer front visually lengthens the face.
 
 Ask for a graduated back with the front corners kept soft, never stringy. Effort is moderate: the angle looks best with defined curls, so plan on a gel or mousse for hold and a diffuser to set the shape without frizz.
 
 ## 10. Curly Bob With Curtain Bangs
 
+
+<figure class="article-image"><img src="/images/articles/short-curly-hairstyles/short-curly-hairstyles-10.webp" alt="Woman with a chin-length curly bob and curly curtain bangs" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Adding curtain bangs to a chin or jaw-length bob frames the eyes and cheekbones and makes a familiar cut feel new without losing length. It works for 2A to 3B patterns, since looser curls sweep to the sides most easily, and it flatters long and oval faces.
 
 Ask for the bangs cut dry and longer than you think, since curls spring up as they dry. On days when you want a break from heat styling altogether, these [heatless curls for short hair](/hairstyles/waves-curls/heatless-curls-for-short-hair/) pair well with a fringe refresh. Bangs need a quick daily restyle, but the rest of the cut stays low effort.
 
 ## 11. Curly Faux Hawk
 
+
+<figure class="article-image"><img src="/images/articles/short-curly-hairstyles/short-curly-hairstyles-11.webp" alt="Woman with a curly faux hawk and tapered sides" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The curly faux hawk keeps the sides shorter and directs the top curls upward and toward the center for an edgy, lifted shape. It suits confident 3A to 4C curl patterns and oval or angular faces, and it is surprisingly versatile: smoothed down, it reads almost like a pixie.
 
 Ask for tapered sides with maximum length and density left through the middle. Styling takes a few extra minutes and a firmer gel or foam, but the payoff is height and personality that a flat cut cannot match.
 
 ## 12. Asymmetrical Curly Bob
 
+
+<figure class="article-image"><img src="/images/articles/short-curly-hairstyles/short-curly-hairstyles-12.webp" alt="Woman with an asymmetrical copper curly bob, one side longer" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 An asymmetrical bob keeps one side noticeably longer than the other, turning a classic shape into something editorial. It suits 2C to 3C curls and is a clever balancer for faces with a stronger side or a feature you want to draw the eye toward.
 
 Ask for the asymmetry to be cut dry so both sides sit exactly where they will live. If you like the drama of uneven lengths, the layered movement in a [curly butterfly cut](/hairstyles/haircuts/curly-butterfly-cut/) shows a softer, longer take on the same idea. Daily effort is low: define the longer side, tuck the shorter one, and go.

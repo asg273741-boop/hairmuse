@@ -68,36 +68,48 @@ The one risk is a cap line: a faint crease where the cap's edge pressed for hour
 
 ## 7. Soft Curls with Flattened Crown
 
+
+<figure class="article-image"><img src="/images/articles/graduation-hairstyles/graduation-hairstyles-07.webp" alt="Graduation hairstyle with a smooth flattened crown and soft curls through the lengths" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 This style is built specifically for the cap problem. Curl the hair from mid-length down as generously as you like, but deliberately style the crown smooth and flat. The cap sits perfectly, and because the curls begin below its edge, they spring back untouched when it comes off.
 
 Set the curls with pins while they cool, because the lengths carry the whole look. The contrast looks intentional, not crushed, which makes this a great choice for photo-heavy days. It lasts five to seven hours. DIY difficulty is moderate; keeping the crown smooth while curling the rest takes some sectioning discipline.
 
 ## 8. Braided Crown (Worn Low)
 
+
+<figure class="article-image"><img src="/images/articles/graduation-hairstyles/graduation-hairstyles-08.webp" alt="Low braided crown wrapped around the back of the head for graduation" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A braided crown sounds like the worst possible cap hairstyle, and the classic high version is: a braid circling the top of the head leaves no flat surface for the cap. The graduation version moves the braid down, wrapping around the back of the head at or below the cap's edge, like a low halo. From the front you see a smooth crown; from the back, all the detail.
 
 This is the most advanced style on the list. It lasts exceptionally well, easily a full day, because braids do not wilt. But be honest about DIY difficulty: it is high. Most people will want a friend or a stylist for this one.
 
 ## 9. Low Chignon
 
+
+<figure class="article-image"><img src="/images/articles/graduation-hairstyles/graduation-hairstyles-09.webp" alt="Elegant low chignon twisted into a smooth knot at the nape" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The chignon is the low bun's more elegant cousin: hair twisted or rolled into a smooth knot at the nape. Like the low bun, it sits entirely below the cap, so the ceremony cannot touch it, and it pairs beautifully with an open-back or detailed dress because the neckline stays clear.
 
 Build it over a low ponytail base for security, twist the length around the base, and pin thoroughly. It lasts eight hours or more. DIY difficulty is moderate: the shape is simple, but getting it smooth at the back of your own head takes a mirror setup and patience.
 
 ## 10. Waterfall Braid
 
+
+<figure class="article-image"><img src="/images/articles/graduation-hairstyles/graduation-hairstyles-10.webp" alt="Low waterfall braid with strands cascading into soft waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A waterfall braid runs horizontally around the back of the head, with strands cascading through it, and for graduation it must run low, beneath the cap's back edge. Worn at that height it frames the loose hair underneath and survives the cap completely, because the cap never touches it.
 
 Keep the hair below the braid wavy for the full effect, and secure the end discreetly behind the ear. Expect five to six hours before the cascading strands blend into the rest of the hair. DIY difficulty is moderate to high: the technique is fiddly on your own head, so recruit a helpful friend. For more braided inspiration, see our [homecoming hairstyles](https://hairmusedaily.com/hairstyles/occasion-hairstyles/homecoming-hairstyles/) ideas.
 
 ## 11. Glossy Hollywood Waves
 
+
+<figure class="article-image"><img src="/images/articles/graduation-hairstyles/graduation-hairstyles-11.webp" alt="Glossy Hollywood waves with a smooth crown and sculpted S-curves below the ears" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Hollywood waves, those deep, uniform, glossy S-curves, are the glamorous option, and they can work with a cap under one rule: keep the crown smooth and let the sculpted waves begin below the ears. The result reads formal and expensive in photos.
 
 This is the highest-maintenance style here. Humidity is the enemy, and at its best it lasts four to five hours. DIY difficulty is high; if you love this look, our full [Hollywood glamour waves](https://hairmusedaily.com/hairstyles/waves-curls/hollywood-glamour-waves/) tutorial walks through the setting pattern step by step.
 
 ## 12. Natural Curls Shaped for a Cap
 
+
+<figure class="article-image"><img src="/images/articles/graduation-hairstyles/graduation-hairstyles-12.webp" alt="Defined natural curls with a gently flattened crown shaped to fit under a graduation cap" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Curly hair and mortarboards have a reputation for not getting along, but the issue is shape, not texture. Define your curls as usual, then gently flatten just the crown area where the cap sits, using a light gel and a silk scarf pressed over the top for fifteen minutes while the rest of the curls stay free. 
 
 Do not brush the crown flat when dry, which creates frizz; shape it while damp instead, and pin the cap through the flattened section only, never the curled lengths. The style lasts five to seven hours, and a small spray bottle of water and conditioner revives it after the cap comes off. DIY difficulty is moderate.

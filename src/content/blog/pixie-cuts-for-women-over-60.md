@@ -74,14 +74,20 @@ A fringe is fine hair's friend: it creates a strong front edge that makes the wh
 
 ## 10. Long Pixie with Face Framing
 
+
+<figure class="article-image"><img src="/images/articles/pixie-cuts-for-women-over-60/pixie-cuts-for-women-over-60-61.webp" alt="Woman over 60 with a silver long pixie and face-framing front pieces" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The longer pixie — fringe and front pieces kept at cheekbone length — is the least drastic short cut and a kind one to mature features, because soft length near the face blurs and flatters. It is covered in full, with a dozen variations, in our [long pixie cuts guide](/hairstyles/bangs-bobs/long-pixie-cuts/).
 
 ## 11. Textured Crop with a Soft Fringe
 
+
+<figure class="article-image"><img src="/images/articles/pixie-cuts-for-women-over-60/pixie-cuts-for-women-over-60-62.webp" alt="Woman over 60 with a salt-and-pepper textured crop and soft fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Short all over with choppy texture on top and a short, soft fringe: this is the lowest-maintenance option on the list. It suits wiry grey hair particularly well, because the texture works with the wiry quality instead of trying to smooth it away. Style by pushing the top in different directions with a fingertip of matte cream.
 
 ## 12. Curly or Wavy Pixie After 60
 
+
+<figure class="article-image"><img src="/images/articles/pixie-cuts-for-women-over-60/pixie-cuts-for-women-over-60-63.webp" alt="Woman over 60 with a curly silver-white pixie cut" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Natural waves and curls add the volume fine mature hair often lacks, and a pixie releases them beautifully. The cut must be shaped dry around the curl pattern — the full method, including shrinkage planning, is in our [curly pixie cuts guide](/hairstyles/bangs-bobs/curly-pixie-cuts/).
 
 ## What Changes After 60 — and How the Cut Answers

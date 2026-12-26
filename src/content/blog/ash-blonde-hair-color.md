@@ -58,26 +58,38 @@ Ash pushed into metal: a grey-blonde with a genuine silver cast, the shade that 
 
 ## 7. Mushroom Ash Blonde
 
+
+<figure class="article-image"><img src="/images/articles/ash-blonde-hair-color/ash-blonde-hair-color-07.webp" alt="Woman with mushroom ash blonde hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Named for the fungus, worn like a compliment: a muted, taupe-leaning ash built on brown-grey rather than blue-grey, sitting somewhere between dark ash and beige. Mushroom blonde is the most forgiving ash for neutral and even slightly warm skin, because its earthiness keeps a thread of softness that blue-based ashes strip out. It is usually placed as a melt or low-contrast highlights over a brunette base, so the grow-out is gentle, and it is the ash least likely to throw green. Upkeep is moderate: a gloss every eight weeks or so. Ask for mushroom or taupe ash by name.
 
 ## 8. Ash Blonde with a Shadow Root
 
+
+<figure class="article-image"><img src="/images/articles/ash-blonde-hair-color/ash-blonde-hair-color-08.webp" alt="Woman with ash blonde with a shadow root hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 All the brightness of ash through the lengths, but with a deliberately deeper, smudged root that buys you weeks between appointments. The shadow root does two jobs: it removes the regrowth line, and it adds depth at the scalp that makes the ash lengths look brighter and the hair itself thicker. It is especially kind if your natural roots grow through dark and cool — the shadow bridges your base and the ash instead of letting them argue. Upkeep is low by ash standards: the lengths need toning, but there is no root line to correct. Ask for the shadow blended two to three centimetres down and mixed cool.
 
 ## 9. Ash Ombre
 
+
+<figure class="article-image"><img src="/images/articles/ash-blonde-hair-color/ash-blonde-hair-color-09.webp" alt="Woman with ash ombre hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The gradient version: your darker base, kept through the top third, dissolving into ash ends with the transition placed around the cheekbones or jaw. Ombre is the boldest framing of ash on this list — the cool ends do all the talking — and the kindest to your calendar, because nothing at the root needs maintaining at all. It suits medium and long hair best, and it is a good route for dark bases, since only the ends take the heavy lift. The one technical demand is the blend: a hard line where base meets ash ruins it. Ask for the transition soft and high enough that the ash starts where light would naturally catch.
 
 ## 10. Ash Blonde Money Piece
 
+
+<figure class="article-image"><img src="/images/articles/ash-blonde-hair-color/ash-blonde-hair-color-10.webp" alt="Woman with ash blonde money piece hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The smallest dose of ash: just the two face-framing sections, lightened and toned cool, against your own base colour. Because the front sections sit against your skin, an ash money piece is the most honest test of whether ash suits you — it will either make your complexion look clear and bright or slightly drained, and you will know within a day. It is also the cheapest, quickest way into the family, and the easiest piece to refresh alone. It suits cool undertones best. Ask for the ash two levels lighter than your base, blended at the root.
 
 ## 11. Icy Ash Blonde
 
+
+<figure class="article-image"><img src="/images/articles/ash-blonde-hair-color/ash-blonde-hair-color-11.webp" alt="Woman with icy ash blonde hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The palest ash of all: near-white lengths with the warmth not just cancelled but absent, a shade closer to glacier than to smoke. Icy ash is a project, not an appointment — from anything darker than dark blonde it takes staged sessions, because hair pushed to near-white in one sitting is hair that breaks. The payoff is the most dramatic cool blonde there is, luminous on fair, cool skin and a high-contrast statement on deeper skin. Upkeep is the highest on this page: toners every four weeks, and ends that need genuine care. Ask your colourist for a session plan, not a promise — how many visits, spaced how far apart, and what your hair will look like in between.
 
 ## 12. Ash Beige Blonde
 
+
+<figure class="article-image"><img src="/images/articles/ash-blonde-hair-color/ash-blonde-hair-color-12.webp" alt="Woman with ash beige blonde hair colour" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The bridge shade, and the one to choose if pure ash frightens you slightly: ash softened with just enough beige warmth that the result reads neutral-cool rather than grey. Ash beige is where the two blonde temperatures meet — if [honey blonde hair color](/hairstyles/hair-color/honey-blonde-hair-color/) is the warm pole and silver ash the cold one, this sits in the civilised middle. It flatters the widest range of skin on this page, including neutral undertones and warm skin that wants to cool down without going full smoke. It is also the gentlest ash to maintain, because a whisper of warmth in the formula means the fade stays pretty instead of tipping brassy overnight. Upkeep is moderate: a gloss every six to eight weeks.
 
 ---
