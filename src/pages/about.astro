@@ -3,27 +3,75 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { NAV_CATEGORIES, SITE } from '../consts';
 import { categoryPath } from '../utils';
 ---
-<BaseLayout title="About" description="Learn about HairMuse, an editorial hairstyle journal with practical guides, expert color input, clear image disclosure and published editorial standards.">
+<BaseLayout title="About" description="Learn who HairMuse is for, how its hairstyle guides and tools are researched and updated, who contributes expert color input, and how corrections, images and advertising are handled.">
   <section class="wrap">
     <div class="page-head"><span class="kicker">About HairMuse</span><h1>Good hair ideas, <em style="color:var(--accent)">clear steps</em></h1><p class="lede">HairMuse helps you compare hairstyles, understand what each one asks of your hair, and walk into a salon or start styling at home with better questions.</p></div>
     <div class="prose">
+      <h2>Why HairMuse exists</h2>
+      <p>A hairstyle photo can show the finish, but it rarely explains the work behind it. It does not tell you how long the cut takes to style, whether fine or thick hair changes the shape, how often a color needs refreshing, or which words help a stylist understand the result you want. HairMuse exists to fill that gap.</p>
+      <p>Our guides connect inspiration with practical detail: the shape of a cut, the order of styling steps, suitable hair lengths and textures, tools, upkeep, grow-out and common mistakes. The aim is not to promise that every look will work for every person. It is to help you judge the trade-offs before you book an appointment, buy a tool or start practicing at home.</p>
+
       <h2>What we publish</h2>
-      <p>We publish guides for specific looks, from a simple braid to a polished updo and from a first fringe to a full color change. A useful guide should explain the shape, the tools, the order of the steps, who the style may suit, how much upkeep it needs and how it grows out.</p>
+      <p>We publish guides for specific looks, from a simple braid to a polished updo and from a first fringe to a full color change. A useful guide should explain who the style may suit, where it may be harder to maintain, and how the result can change as hair grows.</p>
       <ul>{NAV_CATEGORIES.map((c) => (<li><a href={categoryPath(c)}>{c}</a>: guides and styling ideas focused on this category.</li>))}</ul>
-      <h2>How we work</h2>
-      <p>Guides are published under the HairMuse editorial name. We research salon terminology, common reader questions, hair-type differences and maintenance needs, then write in plain language. We do not invent salon experience or product testing. Named contributors are listed only with their permission, and their role is stated clearly.</p>
-      <p>Our full standards for research, expert review, corrections, photo rights, advertising and updates are in the <a href="/editorial-policy/">Editorial Policy</a>.</p>
+      <p>You can also browse the full collection in the <a href="/hairstyles/">blog</a> or start with a decision tool below.</p>
+
+      <h2>Tools that help you decide</h2>
+      <p>Some questions are easier to answer by narrowing choices than by reading another long list. Our <a href="/tools/">hair tools</a> turn common salon decisions into short, structured starting points:</p>
+      <ul>
+        <li><a href="/tools/haircut-finder/">Haircut Finder</a> for matching length, texture, density, face shape and upkeep.</li>
+        <li><a href="/tools/face-shape-fringe-finder/">Face Shape and Fringe Finder</a> for comparing proportions and fringe goals.</li>
+        <li><a href="/tools/hair-color-shade-finder/">Hair Color Shade Finder</a> for thinking through undertone, current color, maintenance and hair history.</li>
+        <li><a href="/tools/salon-brief-builder/">Salon Brief Builder</a> for preparing a clear checklist to discuss with a stylist.</li>
+      </ul>
+      <p>Tool results are guidance, not a diagnosis or a guarantee. They are designed to give you better options and better questions, while the final decision still depends on your hair history and an in-person assessment where needed.</p>
+
+      <h2>The HairMuse editorial team</h2>
+      <p>Guides are published under the HairMuse editorial name. The editorial team plans topics, researches terminology and reader questions, writes and edits guides, prepares illustrations, checks internal links and updates pages when guidance needs clarification.</p>
+      <p>We do not present the editorial team as licensed stylists, colorists or medical professionals. We also do not invent salon experience, product testing, reader results or credentials. When a named contributor takes part, that person is listed only with permission and the limits of the role are stated.</p>
+
       <h2>Expert contributor</h2>
       <h3>Olivia Thompson</h3>
-      <p><strong>Blonde and hair color expert contributor and reviewer.</strong> Olivia Thompson is a hair professional known online as <a href="https://www.instagram.com/omgartistry" target="_blank" rel="noopener noreferrer">@omgartistry</a>. Her professional focus is blonde hair, highlights and balayage, along with the upkeep and day-to-day care that color-treated hair needs after a salon visit.</p>
-      <p>Olivia has agreed to contribute to HairMuse and act as an expert reviewer for blonde and hair color topics. In that role, her input helps us frame shade choices, maintenance expectations and questions to raise with a colorist in practical, salon-aware terms. Her listing here does not mean she has reviewed every HairMuse guide. When she reviews a specific guide, that page will name her and state the scope of her review.</p>
-      <h2>About the images</h2>
-      <p>Unless a page states otherwise, cover and inline images are original AI-generated illustrations created for HairMuse. They show the hairstyle, length, texture or shade discussed in the article. They are not photographs of tutorial steps, editors or clients. Your result will depend on your hair, tools and technique, so use the images as references to discuss with a stylist.</p>
-      <h2>What HairMuse is not</h2>
-      <p>HairMuse is not a salon and does not provide personal medical, dermatology or chemical-service advice. Hair loss, scalp irritation, pain, allergic reactions and sudden shedding need a qualified medical professional. Major cuts and color changes deserve an in-person consultation. See our <a href="/disclaimer/">Disclaimer</a>.</p>
-      <h2>Get in touch</h2>
-      <p>Send corrections, topic ideas, privacy questions or image-rights requests through the <a href="/contact/">Contact page</a>. Find us on <a href={SITE.pinterest} target="_blank" rel="noopener noreferrer">Pinterest</a> at {SITE.pinterestHandle}, or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+      <p><strong>Blonde and hair color expert contributor and reviewer.</strong> Olivia Thompson is a hair professional known online as <a href="https://www.instagram.com/omgartistry" target="_blank" rel="noopener noreferrer">@omgartistry</a> on Instagram. Her professional focus is blonde hair, highlights and balayage, along with the upkeep and day-to-day care that color-treated hair needs after a salon visit.</p>
+      <p>Olivia has agreed to contribute to HairMuse and act as an expert reviewer for blonde and hair color topics. Her input is used to check whether shade language, maintenance expectations, aftercare and consultation questions reflect practical salon considerations. She is not listed as the author or reviewer of every HairMuse guide or tool. When she reviews a specific page, that page will name her and explain what she reviewed.</p>
+
+      <h2>How guides are researched</h2>
+      <p>We begin with a reader decision, such as choosing a bob for fine hair, understanding whether curtain bangs need daily styling, or comparing balayage with highlights. Research then looks at salon terminology, hair-type differences, styling sequence, maintenance, grow-out and the points where a look can fail.</p>
+      <p>During writing, we separate three things that are often blurred together: what the finished style looks like, how it is created, and what it takes to keep it looking that way. We avoid guaranteed outcomes and unsupported health claims. A numbered title is used only when the guide actually covers that number of ideas, and related guides are linked so readers can compare nearby choices.</p>
+      <p>The full standards are published in our <a href="/editorial-policy/">Editorial Policy</a>.</p>
+
+      <h2>How guides are updated</h2>
+      <p>Hair trends change, but the more important reason to update a guide is accuracy. We revise pages when terminology is unclear, a step is missing, maintenance advice needs more context, an image does not match its section, or a correction shows that readers could misunderstand the guidance.</p>
+      <p>Substantive revisions are reflected in the updated date shown on a guide. Small spelling, formatting or link fixes may be made without changing that date. Updating a page does not mean every statement has been newly expert reviewed; expert review is claimed only where the page says so.</p>
+
+      <h2>Images and AI disclosure</h2>
+      <p>Unless a page states otherwise, cover and inline images are original AI-generated illustrations created for HairMuse. They are made to show the hairstyle, length, texture, shape or shade discussed in the surrounding text. They are not photographs of editors, clients, salon work or step-by-step results.</p>
+      <p>Use the images as visual references, not as proof of an identical outcome. Lighting, hair history, density, natural movement, tools and technique can all change the finish. Bringing a reference image to a consultation is useful, but a stylist still needs to assess your hair before recommending a cut or color service.</p>
+
+      <h2>Photo rights and takedown requests</h2>
+      <p>We aim to publish illustrations created for HairMuse and material we have the right to use. If you own the rights to an image you believe appears here without permission, contact us with the page address, a description of the image and evidence or a link showing your rights.</p>
+      <p>We will review the request and correct credit, replace the image or remove material where appropriate. Sending a complete request helps us identify the exact image quickly. See the <a href="/contact/">Contact page</a> for what to include.</p>
+
+      <h2>Corrections</h2>
+      <p>Readers and professionals can report errors through the <a href="/contact/">Contact page</a>. The most helpful correction includes the page address, the exact statement or image in question, and the reason it may be wrong.</p>
+      <p>We review material errors and update the guide where needed. If a correction changes the meaning of a recommendation, the page updated date is revised. We would rather make a clear correction than leave a polished but misleading guide online.</p>
+
+      <h2>Advertising and commercial disclosure</h2>
+      <p>HairMuse may display advertising, including Google AdSense. Advertising helps support the site, but advertisers do not choose our topics, write our guides or approve our conclusions.</p>
+      <p>If sponsored content or affiliate links are introduced, the commercial relationship will be disclosed on the relevant page. A product or service mention should not be read as personal testing unless the page explicitly and accurately says so. More detail is available in the <a href="/editorial-policy/">Editorial Policy</a> and <a href="/privacy-policy/">Privacy Policy</a>.</p>
+
+      <h2>Medical and salon limitations</h2>
+      <p>HairMuse is an editorial publication, not a salon, clinic or substitute for personal professional advice. We do not diagnose hair loss, scalp conditions or allergic reactions, and we do not provide personal chemical-service instructions by email.</p>
+      <p>For pain, sores, irritation, allergic reactions, sudden shedding or persistent scalp symptoms, seek a qualified medical professional. For major cuts, bleach, corrective color or a service that depends on previous chemical history, get an in-person consultation with a licensed stylist or colorist. Please read the <a href="/disclaimer/">Disclaimer</a> before acting on general guidance.</p>
+
+      <h2>Privacy and site rules</h2>
+      <p>Our <a href="/privacy-policy/">Privacy Policy</a> explains how site data, cookies and advertising technology are handled. The <a href="/terms/">Terms of Use</a> set out the rules for using HairMuse content and tools. The <a href="/editorial-policy/">Editorial Policy</a> explains research, review, corrections, image rights and advertising standards in more detail.</p>
+
+      <h2>Contact and response expectations</h2>
+      <p>Send corrections, topic ideas, privacy questions, business inquiries or image-rights requests through the <a href="/contact/">Contact page</a>, or email <a href={`mailto:${SITE.email}`}>{SITE.email}</a>. A clear subject line and the relevant page address help us route the message.</p>
+      <p>We read messages for editorial, rights, privacy and business purposes, but we cannot promise a personal reply to every general styling question. We also cannot diagnose a condition or recommend a personal chemical treatment by email. Please do not send passwords, payment details or other sensitive personal information.</p>
+      <p>Find hairstyle ideas on <a href={SITE.pinterest} target="_blank" rel="noopener noreferrer">Pinterest</a> at {SITE.pinterestHandle}.</p>
     </div>
-    <div class="cta-band"><h2>Explore the guides</h2><p>Start with a look you like, then follow the steps at your own pace.</p><a class="btn" href="/hairstyles/">Browse the blog</a></div>
+    <div class="cta-band"><h2>Start with a decision</h2><p>Use a tool to narrow the choices, then read the matching guide before your next styling session or salon visit.</p><a class="btn" href="/tools/">Explore the tools</a></div>
   </section>
 </BaseLayout>
