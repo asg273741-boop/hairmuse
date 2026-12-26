@@ -1,0 +1,23 @@
+name: Unpack HairMuse images
+on:
+  push:
+    branches: [fix/remaining-9-images-2026-12-26]
+    paths: [remaining-images.zip]
+permissions:
+  contents: write
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fix/remaining-9-images-2026-12-26
+      - name: Unpack images
+        run: |
+          unzip -o remaining-images.zip
+          rm remaining-images.zip .github/workflows/unpack-hairmuse-images.yml
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/images/articles remaining-images.zip .github/workflows/unpack-hairmuse-images.yml
+          git commit -m "Add remaining nine post section images"
+          git push origin HEAD:fix/remaining-9-images-2026-12-26
