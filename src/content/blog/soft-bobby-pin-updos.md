@@ -28,6 +28,8 @@ Work with manageable sections and place pins through both the tucked hair and th
 ## Five Soft Updo Options
 
 ### 1. The Gibson Tuck
+
+<figure class="article-image"><img src="/images/articles/soft-bobby-pin-updos/soft-bobby-pin-updos-01.webp" alt="Soft Gibson tuck updo secured with hidden bobby pins" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 The Gibson tuck folds a low ponytail into a pocket above its elastic for a soft, rounded shape.
 
 1. Gather hair into a loose low ponytail at the nape and fasten with a thin elastic band.
@@ -38,6 +40,8 @@ The Gibson tuck folds a low ponytail into a pocket above its elastic for a soft,
 ---
 
 ### 2. The Twisted Rope Chignon
+
+<figure class="article-image"><img src="/images/articles/soft-bobby-pin-updos/soft-bobby-pin-updos-02.webp" alt="Twisted rope chignon low bun soft updo" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 * Divide your hair down the center into two equal left and right sections.
 * Twist both sections inward toward the nape of your neck like two ropes.
 * Tie the two twisted ropes into a simple half-knot at the base of your skull.
@@ -46,6 +50,8 @@ The Gibson tuck folds a low ponytail into a pocket above its elastic for a soft,
 ---
 
 ### 3. The Sectioned Pin-and-Tuck Updo (Best for Short & Shoulder-Length Hair)
+
+<figure class="article-image"><img src="/images/articles/soft-bobby-pin-updos/soft-bobby-pin-updos-03.webp" alt="Sectioned pin-and-tuck updo for shoulder-length hair" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 If your hair is too short to reach into a single ponytail, this layered pinning technique collects shorter pieces effortlessly:
 
 1. Divide hair horizontally into three stacked tiers (Top, Middle, Lower Nape).
@@ -57,6 +63,8 @@ If your hair is too short to reach into a single ponytail, this layered pinning 
 ---
 
 ### 4. The Criss-Cross Half-Updo
+
+<figure class="article-image"><img src="/images/articles/soft-bobby-pin-updos/soft-bobby-pin-updos-04.webp" alt="Criss-cross half-updo with crossed bobby pins" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 * Take a 1.5-inch section of hair from above your left ear, drape it smoothly across the back of your head, and pin it flat on the right side with one bobby pin.
 * Take a matching section from above your right ear, drape it across to the left (covering the first pin), and pin securely.
 * Repeat with one more pair of alternating strands for a gorgeous woven basket effect.
@@ -64,6 +72,8 @@ If your hair is too short to reach into a single ponytail, this layered pinning 
 ---
 
 ### 5. The French Twist Roll with Decorative Pins
+
+<figure class="article-image"><img src="/images/articles/soft-bobby-pin-updos/soft-bobby-pin-updos-05.webp" alt="French twist roll finished with decorative pearl bobby pins" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 * Sweep all hair to the left side of your head and insert a vertical row of bobby pins from the nape upward.
 * Roll the hair back over the pins to the right in a clean cylinder.
 * Slide pins horizontally into the seam of the roll to lock the shape.

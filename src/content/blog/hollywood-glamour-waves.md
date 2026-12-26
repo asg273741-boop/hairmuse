@@ -41,26 +41,36 @@ Keep the curling direction consistent across each side of the head. Changing dir
 ## The Step-by-Step Hollywood Wave System
 
 ### Step 1: Establish the Architecture
+
+<figure class="article-image"><img src="/images/articles/hollywood-glamour-waves/hollywood-glamour-waves-01.webp" alt="Deep side part and smooth top section before Hollywood waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 Create an exaggerated deep side part aligned directly with the arch of your eyebrow. Section off the heavy side (the front volume panel) and clip the bottom layers free.
 
 ### Step 2: Consistent Directional Curling
+
+<figure class="article-image"><img src="/images/articles/hollywood-glamour-waves/hollywood-glamour-waves-02.webp" alt="Curling long hair in one consistent direction for Hollywood waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 * Take 1-inch thick, 2-inch wide **horizontal** subsections starting from the bottom of your neckline.
 * Hold your curling iron completely horizontal (parallel to the floor).
 * Wrap the hair around the barrel, rolling **downward and toward your face**.
 * Hold for 8–10 seconds under medium heat.
 
 ### Step 3: The Critical Clip & Cool Set
+
+<figure class="article-image"><img src="/images/articles/hollywood-glamour-waves/hollywood-glamour-waves-03.webp" alt="Hollywood wave curls pinned with clips while cooling" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 As you release the hot curl from the barrel, catch the coiled circle in the palm of your hand without letting it stretch out. Slide a metal duckbill clip flat against your scalp to hold the coil tightly in place.
 
 > **Crucial Rule:** Curls are shaped by heat, but they are **set by cooling**. If you drop hot curls immediately, gravity elongates the pattern and ruins the wave ridges. Leave all clips in place for a full 15 to 20 minutes until the hair is cool to the touch.
 
 ### Step 4: The Unification Brush-Out
+
+<figure class="article-image"><img src="/images/articles/hollywood-glamour-waves/hollywood-glamour-waves-04.webp" alt="Brushing set curls into unified Hollywood S waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 1. Once completely cool, remove all duckbill clips one by one. Your hair will look like tight vintage ringlets—don't panic.
 2. Mist your boar bristle cushion brush lightly with flexible-hold hairspray.
 3. Gently brush through your hair from roots to ends. As you brush, the individual ringlets will magnetically snap together into synchronized S-shaped troughs and crests.
 4. Support the curves with the side of your hand as you brush down the length.
 
 ### Step 5: Setting the Ridges & Adding Mirror Shine
+
+<figure class="article-image"><img src="/images/articles/hollywood-glamour-waves/hollywood-glamour-waves-05.webp" alt="Finished glossy Hollywood glamour S waves" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 To give the wave ridges extra crisp definition:
 * Place creaseless setting clips horizontally into the indentations (troughs) of the wave along your face.
 * Apply a fine veil of strong-hold hairspray.

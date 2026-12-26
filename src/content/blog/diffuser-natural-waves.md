@@ -19,6 +19,8 @@ Waves in the 2a to 2c range are easily weighed down by heavy products, yet lose 
 
 ## Set the waves before drying
 
+<figure class="article-image"><img src="/images/articles/diffuser-natural-waves/diffuser-natural-waves-01.webp" alt="Wet natural waves scrunched into defined clumps before diffusing" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 1. **Remove excess water gently.** Squeeze the ends upward with the towel. Avoid rubbing the hair back and forth, which separates the strands before they can form clumps.
 2. **Apply one styling product.** Spread a modest amount between your palms, then smooth it over the lengths and scrunch upward from the ends. Keep heavy creams away from fine roots.
 3. **Choose your part.** Once drying begins, moving the part repeatedly can break the shape you just set.
@@ -26,6 +28,8 @@ Waves in the 2a to 2c range are easily weighed down by heavy products, yet lose 
 How wet the hair is matters. Products spread and clump best on hair that is still dripping or very damp; applied to towel-dried hair, mousse tends to sit in patches and dry unevenly. If your hair dries quickly, re-wet sections with a spray bottle as you go.
 
 ## Layering products for 2a to 2c waves
+
+<figure class="article-image"><img src="/images/articles/diffuser-natural-waves/diffuser-natural-waves-02.webp" alt="Applying styling product to damp wavy hair in sections" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 Two layers are plenty for most wavy hair: a light leave-in or a little curl cream for moisture, then a holding product — mousse or gel — for definition.
 
@@ -36,6 +40,8 @@ Two layers are plenty for most wavy hair: a light leave-in or a little curl crea
 Apply each layer to wet hair, smoothing with flat palms (praying hands), then scrunch upward so the strands regroup; raking with spread fingers separates clumps. [Heatless curls overnight](/hairstyles/waves-curls/heatless-curls-overnight/) applies the same damp-hair principles with no heat.
 
 ## Use the diffuser in two stages
+
+<figure class="article-image"><img src="/images/articles/diffuser-natural-waves/diffuser-natural-waves-03.webp" alt="Hover diffusing wavy roots with a bowl diffuser" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 **First, hover at the roots.** Set the dryer to low airflow and low or medium heat. Hold the diffuser a short distance from the scalp and move around the head without pushing the hair around. This starts drying the roots while the lengths keep their shape.
 
@@ -49,9 +55,13 @@ Settings matter more than the dryer's power. Fast airflow is the main frizz culp
 
 ## Definition or volume: the trade-off
 
+<figure class="article-image"><img src="/images/articles/diffuser-natural-waves/diffuser-natural-waves-04.webp" alt="Cupping wavy hair ends upward in a diffuser bowl" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 You cannot fully maximise both at once, so decide which matters more before you start. For definition, prioritise hovering, keep each section still, dry with your head upright, and let the final stage air-dry untouched. For volume, cup the sections, dry with your head tipped side to side or briefly upside down, and lift the roots with your fingertips once fully dry. Upside-down drying can leave the back of longer hair less defined, so side-to-side tipping is the usual compromise.
 
 ## Finish without flattening
+
+<figure class="article-image"><img src="/images/articles/diffuser-natural-waves/diffuser-natural-waves-05.webp" alt="Finished defined natural waves with soft root volume" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 If a gel leaves a firm cast, wait until the hair is fully dry before scrunching it gently with clean hands. Lift the roots with your fingertips for volume, but avoid brushing through the finished waves unless you want a softer, less defined result.
 

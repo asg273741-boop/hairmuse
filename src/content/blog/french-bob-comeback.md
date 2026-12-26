@@ -20,6 +20,8 @@ The cut has its roots in 1920s Paris, where it signalled modernity and independe
 
 ## Key Details of a French Bob
 
+<figure class="article-image"><img src="/images/articles/french-bob-comeback/french-bob-comeback-01.webp" alt="Classic chin-length French bob with a soft fringe" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 Bring reference images to your stylist and discuss these details before the cut:
 
 * **The Length:** Traditionally hits between the bottom of the earlobe and the corner of the jawline. Grazing the mouth line creates maximum vintage charm.
@@ -53,6 +55,8 @@ Two decisions shape the whole cut, and both should be made against your face sha
 ## 3 Low-Effort Ways to Style It
 
 ### 1. The Air-Dried Parisian Texture (Zero Hot Tools)
+
+<figure class="article-image"><img src="/images/articles/french-bob-comeback/french-bob-comeback-02.webp" alt="Air-dried textured French bob with natural movement" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 A French bob can be styled with little heat if the cut works with your natural texture.
 
 * Towel-dry hair thoroughly using a microfiber towel or cotton t-shirt.
@@ -63,6 +67,8 @@ A French bob can be styled with little heat if the cut works with your natural t
 ---
 
 ### 2. The Soft Polished Wave
+
+<figure class="article-image"><img src="/images/articles/french-bob-comeback/french-bob-comeback-03.webp" alt="Soft polished wave styled French bob" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 For evening events or professional settings where you want defined movement:
 
 1. Take a 1-inch flat iron and clamp 2-inch vertical sections.
@@ -73,6 +79,8 @@ For evening events or professional settings where you want defined movement:
 ---
 
 ### 3. The 60s Tuck
+
+<figure class="article-image"><img src="/images/articles/french-bob-comeback/french-bob-comeback-04.webp" alt="French bob with tucked ends in a 1960s style" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 For retro French girl energy:
 
 * Blow-dry with a medium paddle brush, gently beveling the ends inward toward your jawline.

@@ -29,11 +29,15 @@ Work with your natural growth pattern where possible. You may need a small amoun
 
 ## 1. The side-swept clip
 
+<figure class="article-image"><img src="/images/articles/growing-out-bangs/growing-out-bangs-01.webp" alt="Growing-out bangs swept to the side and held with a small clip" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 Make a slightly deeper side part than usual. Comb the fringe across the forehead and secure it just above the opposite temple with a slim barrette. If the ends stick out, mist them lightly and smooth them under the longer side hair before clipping. This works especially well when the fringe reaches the outer corner of your eye.
 
 Train the direction while the hair is damp: a fringe blow-dried straight down for months will try to fall forward, but two or three weeks of drying it to the side while wet retrains the roots. Keep a spare clip in your bag for windy days.
 
 ## 2. A soft middle-part sweep
+
+<figure class="article-image"><img src="/images/articles/growing-out-bangs/growing-out-bangs-02.webp" alt="Growing-out bangs styled in a soft middle-part sweep" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 Wet only the front section. Split it roughly in the middle, then direct each side away from the face while drying on low heat. A small round brush can give the ends a gentle bend; your fingers work if you want a looser shape. Let the hair cool in place before touching it. This encourages a curtain-like shape without requiring a new cut.
 
@@ -41,11 +45,15 @@ If this is the look you are growing towards, read up on [how curtain bangs are c
 
 ## 3. Two small twists
 
+<figure class="article-image"><img src="/images/articles/growing-out-bangs/growing-out-bangs-03.webp" alt="Two small front twists pinning growing-out bangs back" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 Part the front section where it naturally wants to separate. Take a narrow piece on one side, twist it away from the face and add a little hair from just behind the fringe. Secure the twist with a bobby pin above the ear. Repeat on the other side. Including a little longer hair gives each pin more to hold than the fringe alone.
 
 At cheekbone length, a small braid along the hairline works the same way and holds even better — a three-strand plait that picks up hair as it goes absorbs the fringe completely. New to braiding your own hairline? This guide to the [different types of braids](/hairstyles/braids/types-of-braids/) covers the basics, and a Dutch-style plait hides the join where fringe meets longer hair.
 
 ## 4. A comfortable headband
+
+<figure class="article-image"><img src="/images/articles/growing-out-bangs/growing-out-bangs-04.webp" alt="Headband holding growing-out bangs back from the face" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 Place a soft band a short distance behind the hairline rather than pushing every short piece straight back. Pull a few longer face-framing strands forward if you like a less severe shape. If the band slides, try one with a fabric or comb grip instead of tightening it against your scalp.
 

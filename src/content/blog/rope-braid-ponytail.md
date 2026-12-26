@@ -19,9 +19,13 @@ Of all the styles in our [guide to the different types of braids](/hairstyles/br
 
 ## Prep the hair for grip
 
+<figure class="article-image"><img src="/images/articles/rope-braid-ponytail/rope-braid-ponytail-01.webp" alt="Sleek ponytail prepared with texture for a rope braid" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 A rope braid holds best on hair with some texture, so this is an ideal second-day style: freshly washed, silky hair slides out of the twists. On clean hair, work texturising spray or dry shampoo through the lengths first, and avoid heavy oils or serums. Detangle thoroughly and brush the ponytail smooth, because any knot left in the lengths shows up as a bump in the spiral. Very slightly damp hair twists more obediently, but never braid wet hair and leave it — the style relaxes as it dries.
 
 ## Make the braid
+
+<figure class="article-image"><img src="/images/articles/rope-braid-ponytail/rope-braid-ponytail-02.webp" alt="Hands twisting two hair strands into a rope braid ponytail" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 1. **Tie a stable ponytail.** Brush the hair into a mid-height or low ponytail. Secure the base with an elastic. Starting from a ponytail lets you focus on the rope pattern before trying a version that begins at the scalp.
 2. **Split it evenly.** Divide the ponytail into a left and a right section. Keep one section in each hand.
@@ -43,7 +47,17 @@ If the rope curls sideways as it grows, one section is being twisted tighter tha
 
 ## Four ways to wear a rope braid ponytail
 
-The technique stays the same at any height; only the finish changes. A **high ponytail** gives the most dramatic spiral and suits a sleek finish: smooth the roots, and keep the crossings tight. A **low ponytail** at the nape is softer and more polished, and the most office- or event-appropriate. A **side ponytail** over one shoulder shows the spiral off best: loosen a few face-framing pieces first, then pancake gently once secured. If you enjoy ponytail-based styles, [bubble braids](/hairstyles/braids/bubble-braids/) start from the same ponytail with a completely different finish.
+The technique stays the same at any height; only the finish changes. **High ponytail.** A high ponytail gives the most dramatic spiral and suits a sleek finish: smooth the roots, and keep the crossings tight.
+
+<figure class="article-image"><img src="/images/articles/rope-braid-ponytail/rope-braid-ponytail-03.webp" alt="High sleek rope braid ponytail with a clear spiral" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
+**Low ponytail.** A low ponytail at the nape is softer and more polished, and the most office- or event-appropriate.
+
+<figure class="article-image"><img src="/images/articles/rope-braid-ponytail/rope-braid-ponytail-04.webp" alt="Low rope braid ponytail at the nape with a polished finish" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
+**Side ponytail.** A side ponytail over one shoulder shows the spiral off best: loosen a few face-framing pieces first, then pancake gently once secured.
+
+<figure class="article-image"><img src="/images/articles/rope-braid-ponytail/rope-braid-ponytail-05.webp" alt="Side rope braid ponytail worn over one shoulder" width="896" height="1200" loading="lazy" decoding="async" /></figure> If you enjoy ponytail-based styles, [bubble braids](/hairstyles/braids/bubble-braids/) start from the same ponytail with a completely different finish.
 
 ## Adjusting for your hair type and length
 

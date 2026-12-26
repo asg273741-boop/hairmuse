@@ -25,6 +25,8 @@ As a rough guide, fine or shoulder-length hair usually suits a medium clip aroun
 
 ## Build the twist
 
+<figure class="article-image"><img src="/images/articles/claw-clip-french-twist/claw-clip-french-twist-01.webp" alt="Classic French twist secured with a large tortoiseshell claw clip, back view" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 1. **Gather hair low.** Brush the hair back with your hands, leaving the front as smooth or loose as you prefer. Hold the length at the nape as though you were about to make a low ponytail. Gather it a fraction off-centre, on the side you find most comfortable; the twist will roll inward and finish in the middle.
 2. **Turn the length upward.** Twist the ponytail toward the crown two or three times. Keep one hand at the base so the twist stays close to your head. Always twist in the same direction, rolling the hair inward toward the centre back; twisting outward makes the seam unravel as soon as you let go. It should feel snug but never tight enough to pull at the hairline.
 3. **Fold in the ends.** Bring the free ends back down alongside the twist and tuck them underneath it. Long hair may need a second fold; keep the bulk of the fold in the centre rather than piling it at the top. Aim for a flat pocket of folded hair running down the seam, with the ends lying flat along the twist rather than sticking out.
@@ -53,9 +55,15 @@ Very thick hair often does better with two clips than one oversized one. Place t
 
 **Low twist.** Gather the hair at the very bottom of the nape and keep the fold shorter, so the twist sits like a neat roll just above the neckline. This is the softest version and the most forgiving on shorter hair.
 
+<figure class="article-image"><img src="/images/articles/claw-clip-french-twist/claw-clip-french-twist-02.webp" alt="Low claw clip French twist roll sitting at the nape" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 **Side twist.** Gather the hair over one shoulder, twist upward on that side and clip the seam diagonally. The off-centre finish suits anyone who finds a centred seam shows the clip too clearly.
 
+<figure class="article-image"><img src="/images/articles/claw-clip-french-twist/claw-clip-french-twist-03.webp" alt="Side claw clip French twist with diagonal clip placement" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 **Half-up twist.** Take only the top half of the hair, twist and clip it at the back of the crown, and leave the rest loose. It gives the same polished front view with none of the tension, and makes a good practice version while you learn the fold. For more ways to wear the shape, see our [half-up half-down hairstyles](/hairstyles/updos-buns/half-up-half-down-hairstyles/) ideas.
+
+<figure class="article-image"><img src="/images/articles/claw-clip-french-twist/claw-clip-french-twist-04.webp" alt="Half-up claw clip twist at the crown with loose waves below" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 ## If the clip keeps sliding
 

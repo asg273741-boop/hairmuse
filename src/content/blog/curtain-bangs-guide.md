@@ -19,6 +19,8 @@ Because they part softly in the middle and sweep outward toward the temples, cur
 
 ## Who Do Curtain Bangs Suit?
 
+<figure class="article-image"><img src="/images/articles/curtain-bangs-guide/curtain-bangs-guide-01.webp" alt="Soft curtain bangs parted in the center and framing the face" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 Almost everyone — which is precisely why the cut needs adjusting rather than copying. The shape is a starting point; the shortest point, the wing length and how much weight comes out should all shift with your face and hair type.
 
 * **Oval faces** can wear the classic version exactly as photographed: centre pinch at the nose bridge, wings to the cheekbones.
@@ -51,6 +53,8 @@ Curtain bangs are often easier to direct while they are still damp. If they dry 
 
 ### The Round Brush Technique
 
+<figure class="article-image"><img src="/images/articles/curtain-bangs-guide/curtain-bangs-guide-02.webp" alt="Styling curtain bangs with a round brush and hair dryer" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 1. **Dampen & Protect:** Spritz bangs lightly with a thermal heat protectant and lightweight blow-dry primer.
 2. **Blow-Dry Forward First:** Place a 1.5-inch round ceramic brush behind your bangs, directing airflow forward over your forehead toward your nose. This resets any stubborn root cowlicks.
 3. **Roll Up and Back:** Once the roots are dry, place the brush on top of your bangs, rolling the hair up and away from your face while rolling the brush toward the crown.
@@ -61,6 +65,8 @@ Curtain bangs are often easier to direct while they are still damp. If they dry 
 
 ### The No-Heat Velcro Roller Method
 
+<figure class="article-image"><img src="/images/articles/curtain-bangs-guide/curtain-bangs-guide-03.webp" alt="Curtain bangs set with velcro rollers at the front" width="896" height="1200" loading="lazy" decoding="async" /></figure>
+
 If you prefer avoiding hot tools in the morning:
 
 * While hair is slightly damp after washing, roll your curtain bangs forward and upward around a medium velcro roller (1.5–2 inch diameter).
@@ -70,6 +76,8 @@ If you prefer avoiding hot tools in the morning:
 ---
 
 ### The Flat-Iron Flick (Two-Minute Method)
+
+<figure class="article-image"><img src="/images/articles/curtain-bangs-guide/curtain-bangs-guide-04.webp" alt="Flat iron flicking curtain bang ends outward" width="896" height="1200" loading="lazy" decoding="async" /></figure>
 
 On mornings when the fringe has dried in the wrong direction overnight, a straightener is faster than re-wetting and starting again. Clamp each half of the fringe at the root, pull the iron forward and slightly down, then flick the ends up and outward as you release — as if you were drawing a small tick shape on each side. Work in two sections per side, keep the iron moving so the fine fringe hair is never held under heat, and finish by pushing both sides back with your fingers rather than combing them into place. The result is slightly sleeker and less bouncy than the round-brush finish, which suits shorter curtain bangs worn with a bob or pixie.
 
