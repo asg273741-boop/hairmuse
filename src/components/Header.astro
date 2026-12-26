@@ -1,10 +1,10 @@
 ---
-import { NAV_CATEGORIES } from '../consts';
+import { HEADER_CATEGORIES } from '../consts';
 import { categoryPath } from '../utils';
 
 const path = Astro.url.pathname;
 
-const activeCat = NAV_CATEGORIES.find((c) => path.startsWith(categoryPath(c)));
+const activeCat = HEADER_CATEGORIES.find((c) => path.startsWith(categoryPath(c)));
 ---
 
 <header class="site-header">
@@ -19,10 +19,8 @@ const activeCat = NAV_CATEGORIES.find((c) => path.startsWith(categoryPath(c)));
     </label>
 
     <nav class="site-nav" aria-label="Main navigation">
-      <a href="/" aria-current={path === '/' ? 'page' : undefined}>Home</a>
-      <a href="/hairstyles/" aria-current={path === '/hairstyles/' ? 'page' : undefined}>All Posts</a>
       {
-        NAV_CATEGORIES.map((c) => (
+        HEADER_CATEGORIES.map((c) => (
           <a href={categoryPath(c)} aria-current={activeCat === c ? 'page' : undefined}>
             {c}
           </a>
