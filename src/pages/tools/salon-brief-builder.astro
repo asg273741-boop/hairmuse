@@ -1,0 +1,103 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { SITE } from '../../consts';
+const schema = [{ '@context': 'https://schema.org', '@type': 'WebApplication', name: 'Salon Brief Builder', url: `${SITE.url}/tools/salon-brief-builder/`, applicationCategory: 'LifestyleApplication', operatingSystem: 'Web browser' }];
+---
+<BaseLayout title="Salon Brief Builder: Copyable Haircut and Color Checklist" description="Build a clear salon brief with your goal, limits, styling time, hair history, maintenance and questions for your stylist." schema={schema}>
+  <section class="wrap">
+    <div class="page-head tool-head">
+      <span class="kicker">Hair tools</span>
+      <h1>Salon Brief Builder</h1>
+      <p class="lede">A good brief explains the result you want, the limits that matter and the routine the style must fit. Build yours, then copy or print it.</p>
+    </div>
+    <div class="tool-layout">
+      <section class="tool-panel" aria-labelledby="brief-form-heading">
+        <h2 id="brief-form-heading">Your appointment details</h2>
+        <form class="tool-form" id="brief-form">
+          <div class="tool-row">
+            <div class="tool-field"><label for="service">Service</label><select id="service" name="service"><option>Haircut</option><option>Haircut and color</option><option>Color only</option><option>Fringe trim or reshape</option><option>Consultation</option></select></div>
+            <div class="tool-field"><label for="goal">Main goal</label><input id="goal" name="goal" type="text" value="Keep length, add soft movement around the face"></div>
+          </div>
+          <div class="tool-field"><label for="keep">Must keep</label><input id="keep" name="keep" type="text" value="Enough length for a ponytail"></div>
+          <div class="tool-field"><label for="avoid">Must avoid</label><input id="avoid" name="avoid" type="text" value="Very short layers at the crown"></div>
+          <div class="tool-row">
+            <div class="tool-field"><label for="styling">Daily styling time</label><select id="styling" name="styling"><option>Under 10 minutes</option><option selected>10 to 20 minutes</option><option>20 minutes or more</option></select></div>
+            <div class="tool-field"><label for="tools">Tools I actually use</label><input id="tools" name="tools" type="text" value="Blow dryer and round brush"></div>
+          </div>
+          <div class="tool-field"><label for="history">Hair history to disclose</label><textarea id="history" name="history">Permanent color six months ago. No bleach. Heat styling twice a week.</textarea><small>Include bleach, box dye, henna, keratin, relaxer, extensions and breakage concerns.</small></div>
+          <div class="tool-row">
+            <div class="tool-field"><label for="maintenance">Maintenance I accept</label><select id="maintenance" name="maintenance"><option>Salon every 12 weeks or more</option><option selected>Salon every 6 to 10 weeks</option><option>Salon every 3 to 6 weeks</option></select></div>
+            <div class="tool-field"><label for="budget">Budget note</label><input id="budget" name="budget" type="text" placeholder="Optional, example: keep service under 150"></div>
+          </div>
+          <div class="tool-field"><label for="photos">Reference photos</label><select id="photos" name="photos"><option selected>I have front, side and back references</option><option>I have one or two references</option><option>I need help choosing references</option></select></div>
+          <div class="tool-actions"><button class="btn" type="submit">Build my brief</button><a class="btn btn-ghost" href="/tools/haircut-finder/">Haircut Finder</a></div>
+        </form>
+      </section>
+      <section class="tool-result" aria-labelledby="brief-result-heading" aria-live="polite">
+        <span class="tool-meta">Ready to take</span>
+        <h2 id="brief-result-heading">Your salon brief</h2>
+        <div class="brief-output" id="brief-output" tabindex="0"></div>
+        <div class="tool-actions">
+          <button class="btn" type="button" id="copy-brief">Copy brief</button>
+          <button class="btn btn-ghost" type="button" id="print-brief">Print brief</button>
+        </div>
+        <p id="copy-status" role="status"></p>
+        <p class="tool-disclaimer">Bring reference photos separately. Tell your stylist about allergies, scalp sensitivity and every chemical service you remember, even if it was years ago.</p>
+      </section>
+    </div>
+  </section>
+  <script is:inline>
+    function clean(value, fallback) { return String(value || '').trim() || fallback; }
+    function buildBrief() {
+      const input = Object.fromEntries(new FormData(document.querySelector('#brief-form')).entries());
+      const lines = [
+        'HAIRMUSE SALON BRIEF',
+        '',
+        `Service: ${input.service}`,
+        `Main goal: ${clean(input.goal, 'Discuss options that suit my hair and routine')}`,
+        `Must keep: ${clean(input.keep, 'No fixed length limit discussed yet')}`,
+        `Must avoid: ${clean(input.avoid, 'Nothing specified yet')}`,
+        '',
+        'MY ROUTINE',
+        `Daily styling time: ${input.styling}`,
+        `Tools I actually use: ${clean(input.tools, 'No regular heat tools')}`,
+        `Maintenance I accept: ${input.maintenance}`,
+        '',
+        'HAIR HISTORY',
+        clean(input.history, 'No chemical history provided. Please ask me before color or lightening.'),
+        '',
+        'REFERENCES',
+        input.photos,
+        'What I like in my references: shape, fringe length, layer start, end weight and finish.',
+        '',
+        'QUESTIONS FOR MY STYLIST',
+        '1. Will this shape work with my texture, density and growth pattern?',
+        '2. How will it grow out, and when should I return?',
+        '3. What is the simplest way to style it at home?',
+        '4. What should I avoid between appointments?',
+        '5. Can we check the dry finish in daylight before I leave?'
+      ];
+      if (clean(input.budget, '')) lines.splice(8, 0, `Budget note: ${input.budget}`);
+      document.querySelector('#brief-output').textContent = lines.join('\n');
+      document.querySelector('#copy-status').textContent = '';
+    }
+    document.querySelector('#brief-form').addEventListener('submit', (event) => { event.preventDefault(); buildBrief(); });
+    document.querySelector('#brief-form').addEventListener('input', buildBrief);
+    document.querySelector('#copy-brief').addEventListener('click', async () => {
+      const text = document.querySelector('#brief-output').textContent;
+      try {
+        await navigator.clipboard.writeText(text);
+        document.querySelector('#copy-status').textContent = 'Brief copied.';
+      } catch {
+        const range = document.createRange();
+        range.selectNodeContents(document.querySelector('#brief-output'));
+        const selection = window.getSelection();
+        selection.removeAllRanges();
+        selection.addRange(range);
+        document.querySelector('#copy-status').textContent = 'Brief selected. Copy it with your keyboard.';
+      }
+    });
+    document.querySelector('#print-brief').addEventListener('click', () => window.print());
+    buildBrief();
+  </script>
+</BaseLayout>
