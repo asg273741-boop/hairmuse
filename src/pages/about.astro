@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { NAV_CATEGORIES, SITE } from '../consts';
 import { categoryPath } from '../utils';
 ---
-<BaseLayout title="About" description="Learn about HairMuse, an editorial hairstyle journal with practical guides, clear image disclosure and published editorial standards.">
+<BaseLayout title="About" description="Learn about HairMuse, an editorial hairstyle journal with practical guides, expert color input, clear image disclosure and published editorial standards.">
   <section class="wrap">
     <div class="page-head"><span class="kicker">About HairMuse</span><h1>Good hair ideas, <em style="color:var(--accent)">clear steps</em></h1><p class="lede">HairMuse helps you compare hairstyles, understand what each one asks of your hair, and walk into a salon or start styling at home with better questions.</p></div>
     <div class="prose">
@@ -11,8 +11,12 @@ import { categoryPath } from '../utils';
       <p>We publish guides for specific looks, from a simple braid to a polished updo and from a first fringe to a full color change. A useful guide should explain the shape, the tools, the order of the steps, who the style may suit, how much upkeep it needs and how it grows out.</p>
       <ul>{NAV_CATEGORIES.map((c) => (<li><a href={categoryPath(c)}>{c}</a>: guides and styling ideas focused on this category.</li>))}</ul>
       <h2>How we work</h2>
-      <p>Guides are published under the HairMuse editorial name. We research salon terminology, common reader questions, hair-type differences and maintenance needs, then write in plain language. We do not invent named experts, salon experience or product testing. If an expert contributor or reviewer is added to a guide in future, their name and role will be stated clearly.</p>
-      <p>Our full standards for research, corrections, photo rights, advertising and updates are in the <a href="/editorial-policy/">Editorial Policy</a>.</p>
+      <p>Guides are published under the HairMuse editorial name. We research salon terminology, common reader questions, hair-type differences and maintenance needs, then write in plain language. We do not invent salon experience or product testing. Named contributors are listed only with their permission, and their role is stated clearly.</p>
+      <p>Our full standards for research, expert review, corrections, photo rights, advertising and updates are in the <a href="/editorial-policy/">Editorial Policy</a>.</p>
+      <h2>Expert contributor</h2>
+      <h3>Olivia Thompson</h3>
+      <p><strong>Blonde and hair color expert contributor and reviewer.</strong> Olivia Thompson is a hair professional known online as <a href="https://www.instagram.com/omgartistry" target="_blank" rel="noopener noreferrer">@omgartistry</a>. Her professional focus is blonde hair, highlights and balayage, along with the upkeep and day-to-day care that color-treated hair needs after a salon visit.</p>
+      <p>Olivia has agreed to contribute to HairMuse and act as an expert reviewer for blonde and hair color topics. In that role, her input helps us frame shade choices, maintenance expectations and questions to raise with a colorist in practical, salon-aware terms. Her listing here does not mean she has reviewed every HairMuse guide. When she reviews a specific guide, that page will name her and state the scope of her review.</p>
       <h2>About the images</h2>
       <p>Unless a page states otherwise, cover and inline images are original AI-generated illustrations created for HairMuse. They show the hairstyle, length, texture or shade discussed in the article. They are not photographs of tutorial steps, editors or clients. Your result will depend on your hair, tools and technique, so use the images as references to discuss with a stylist.</p>
       <h2>What HairMuse is not</h2>
